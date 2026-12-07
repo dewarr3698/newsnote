@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:16:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:00:23 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -412,6 +412,14 @@
       <category>股票与经济</category>
       <guid>feed:0b0a636c-e004-47f7-bd03-c3b3c540a2d1</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价回落，强美元让市场聚焦美联储会议</title>
+      <link>https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece</link>
+      <description>金价回落，强美元让市场聚焦美联储会议</description>
+      <category>股票与经济</category>
+      <guid>feed:9e62e8ea-0e1c-4704-a5de-9f6c3906bea2</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
