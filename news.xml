@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:14:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:44:46 +0000</lastBuildDate>
     <item>
       <title>美股延长交易时间，亚洲市场如何应对？</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml</link>
@@ -103,6 +103,14 @@
       <pubDate>Mon, 07 Dec 2026 15:02:55 +0000</pubDate>
     </item>
     <item>
+      <title>日本政府确认酷日本基金将于2028年解散</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533</link>
+      <guid isPermaLink="false">bn-8432e0eba7ce</guid>
+      <category>动漫</category>
+      <description>Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028</description>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>《哥斯拉-1.0》续作等多部影片获金球奖提名</title>
       <link>https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558</link>
       <guid isPermaLink="false">bn-e1704fb99809</guid>
@@ -119,20 +127,12 @@
       <pubDate>Mon, 07 Dec 2026 18:15:00 +0000</pubDate>
     </item>
     <item>
-      <title>《Free Fire：黎明》动画公布主演阵容</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-07/free-fire-daybreak-anime-reveals-main-cast/.244559</link>
-      <guid isPermaLink="false">bn-c83c0c5f6801</guid>
-      <category>动漫</category>
-      <description>Free Fire: Daybreak Anime Reveals Main Cast</description>
-      <pubDate>Mon, 07 Dec 2026 18:14:56 +0000</pubDate>
-    </item>
-    <item>
       <title>NASA新太空望远镜首发宇宙影像</title>
       <link>https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-a25e294a98f6</guid>
       <category>科学</category>
       <description>Nasa publishes first images of the Universe from new space telescope</description>
-      <pubDate>Mon, 07 Dec 2026 20:47:19 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 21:42:06 +0000</pubDate>
     </item>
     <item>
       <title>数据中心为何在苏格兰成焦点？</title>
@@ -151,6 +151,14 @@
       <pubDate>Mon, 07 Dec 2026 14:50:45 +0000</pubDate>
     </item>
     <item>
+      <title>英伟达与北京监管部门秘密协议助中国AI实验室追赶</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="false">bn-9b4ea3bd6d90</guid>
+      <category>科技</category>
+      <description>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</description>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
+    </item>
+    <item>
       <title>Suno成立新厂牌，重新定义AI生成音乐</title>
       <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
       <guid isPermaLink="false">bn-9c635c989ec3</guid>
@@ -165,14 +173,6 @@
       <category>科技</category>
       <description>Meet the quantum diamond microscope — it could soon peer inside your brain</description>
       <pubDate>Mon, 07 Dec 2026 19:56:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>无人机配送成主流，Wing与DoorDash加速布局</title>
-      <link>https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/</link>
-      <guid isPermaLink="false">bn-590c6f86615c</guid>
-      <category>科技</category>
-      <description>Wing and DoorDash ramp up as drone delivery goes mainstream</description>
-      <pubDate>Mon, 07 Dec 2026 18:39:09 +0000</pubDate>
     </item>
     <item>
       <title>Soho House艺术收藏走出俱乐部</title>
