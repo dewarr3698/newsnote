@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 04:47:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:17:19 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -292,6 +292,54 @@
       <category>新闻</category>
       <guid>feed:9d910962-b1db-41c2-be6d-afe259ab4602</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>MiniMax 股价随 M4 发布大涨</title>
+      <link>https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips</link>
+      <description>MiniMax 股价随 M4 发布大涨</description>
+      <category>人工智能</category>
+      <guid>feed:7123e88f-3509-4936-baaf-22aa39dd8741</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价跌超2%，科技股抛售抹去避险涨幅</title>
+      <link>https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367</link>
+      <description>金价跌超2%，科技股抛售抹去避险涨幅</description>
+      <category>股票与经济</category>
+      <guid>feed:40a7f42b-4cf9-4554-a354-598e662648d6</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Railway 试用期满后可免费续用</title>
+      <link>https://docs.railway.com/pricing/free-plan</link>
+      <description>Railway 试用期满后可免费续用</description>
+      <category>新闻</category>
+      <guid>feed:bad81af5-2e4e-4a72-966f-24de14a99eb9</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>印度央行：黄金贷款无系统性风险</title>
+      <link>https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/</link>
+      <description>印度央行：黄金贷款无系统性风险</description>
+      <category>股票与经济</category>
+      <guid>feed:4f1fb872-bd2a-4807-85e5-79943c66dce4</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>酷派 COOL X Wide 开卖，999 元起</title>
+      <link>https://spechunter.net/news/coolpad-cool-x-wide-launch-price-specs</link>
+      <description>酷派 COOL X Wide 开卖，999 元起</description>
+      <category>新闻</category>
+      <guid>feed:fae50df9-1328-44de-a859-02b07f392bfc</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>ScaleDown 十二月模型全免费</title>
+      <link>https://ai-today.com/news/4935b4a7-d253-4499-9bc6-fb2bcf7f691b?lang=en</link>
+      <description>ScaleDown 十二月模型全免费</description>
+      <category>新闻</category>
+      <guid>feed:b7af0eb5-e0d9-4bb3-b80a-13617cc54f82</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
