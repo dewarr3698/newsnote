@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:14:39 +0000</lastBuildDate>
     <item>
       <title>美股延长交易时间，亚洲市场如何应对？</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml</link>
@@ -31,6 +31,14 @@
       <pubDate>Mon, 07 Dec 2026 13:27:12 +0000</pubDate>
     </item>
     <item>
+      <title>“动画行业，没有工作了”</title>
+      <link>https://www.huxiu.com/article/4911647.html?f=rss</link>
+      <guid isPermaLink="false">bn-e6f63ccaa86c</guid>
+      <category>商业与金融</category>
+      <description>“动画行业，没有工作了”</description>
+      <pubDate>Mon, 07 Dec 2026 14:42:53 +0000</pubDate>
+    </item>
+    <item>
       <title>特斯拉与SpaceX合并谈崩，马斯克的AI大一统计划搁浅</title>
       <link>https://www.huxiu.com/article/4911637.html?f=rss</link>
       <guid isPermaLink="false">bn-f4a910b55420</guid>
@@ -47,60 +55,52 @@
       <pubDate>Mon, 07 Dec 2026 14:27:10 +0000</pubDate>
     </item>
     <item>
-      <title>对话何帆：AI会让更多人过上好日子吗</title>
-      <link>https://www.huxiu.com/article/4911642.html?f=rss</link>
-      <guid isPermaLink="false">bn-49ff4467dae3</guid>
-      <category>商业与金融</category>
-      <description>对话何帆：AI会让更多人过上好日子吗</description>
-      <pubDate>Mon, 07 Dec 2026 14:23:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>特斯拉与SpaceX因估值分歧终止合并</title>
-      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
-      <guid isPermaLink="false">bn-f2ab25699fe3</guid>
+      <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
+      <link>https://www.qbitai.com/2026/12/515849.html</link>
+      <guid isPermaLink="false">bn-18cd3fb0e4dd</guid>
       <category>人工智能</category>
-      <description>Tesla, SpaceX call off merger over disagreements on valuation</description>
-      <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
+      <description>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</description>
+      <pubDate>Mon, 07 Dec 2026 10:21:18 +0000</pubDate>
     </item>
     <item>
-      <title>Cohere升级开源转录模型并推出轻量版</title>
-      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
-      <guid isPermaLink="false">bn-db6646c43b59</guid>
+      <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
+      <link>https://www.qbitai.com/2026/12/515845.html</link>
+      <guid isPermaLink="false">bn-6fab677482ae</guid>
       <category>人工智能</category>
-      <description>Cohere updates its open-source transcription model, launches a nano version</description>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+      <description>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</description>
+      <pubDate>Mon, 07 Dec 2026 09:22:45 +0000</pubDate>
     </item>
     <item>
-      <title>QIZ Security获1900万美元A轮融资，主打更强加密</title>
-      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
-      <guid isPermaLink="false">bn-713b61aeaf80</guid>
+      <title>评测，正在成为端侧AI的“最后一公里”</title>
+      <link>https://www.qbitai.com/2026/12/515814.html</link>
+      <guid isPermaLink="false">bn-0df766f50b80</guid>
       <category>人工智能</category>
-      <description>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</description>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+      <description>评测，正在成为端侧AI的“最后一公里”</description>
+      <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
     </item>
     <item>
-      <title>第四届海峡两岸美食嘉年华活动在福建沙县启动</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml</link>
-      <guid isPermaLink="false">bn-d664708492ac</guid>
+      <title>中俄蒙将举行三国安全事务高级代表会晤</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml</link>
+      <guid isPermaLink="false">bn-d340fa9b6609</guid>
       <category>新闻</category>
-      <description>第四届海峡两岸美食嘉年华活动在福建沙县启动</description>
-      <pubDate>Mon, 07 Dec 2026 14:37:38 +0000</pubDate>
+      <description>中俄蒙将举行三国安全事务高级代表会晤</description>
+      <pubDate>Mon, 07 Dec 2026 15:02:55 +0000</pubDate>
     </item>
     <item>
-      <title>香港与白俄罗斯签署刑事事宜相互法律协助协定</title>
-      <link>https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml</link>
-      <guid isPermaLink="false">bn-25cc74cff8f8</guid>
+      <title>中俄将举行执法安全合作机制第十一次会议</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744576.shtml</link>
+      <guid isPermaLink="false">bn-fc845754a2e1</guid>
       <category>新闻</category>
-      <description>香港与白俄罗斯签署刑事事宜相互法律协助协定</description>
-      <pubDate>Mon, 07 Dec 2026 14:36:19 +0000</pubDate>
+      <description>中俄将举行执法安全合作机制第十一次会议</description>
+      <pubDate>Mon, 07 Dec 2026 15:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>2026年开放数据状况报告：个人选择及工作环境均影响数据共享</title>
-      <link>https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml</link>
-      <guid isPermaLink="false">bn-a84f148d0eba</guid>
+      <title>中俄将举行第二十一轮战略安全磋商</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744575.shtml</link>
+      <guid isPermaLink="false">bn-858e99458a73</guid>
       <category>新闻</category>
-      <description>2026年开放数据状况报告：个人选择及工作环境均影响数据共享</description>
-      <pubDate>Mon, 07 Dec 2026 14:32:17 +0000</pubDate>
+      <description>中俄将举行第二十一轮战略安全磋商</description>
+      <pubDate>Mon, 07 Dec 2026 15:00:19 +0000</pubDate>
     </item>
     <item>
       <title>韩国警方打击涉赌非法网漫网站并实施抓捕</title>
@@ -132,7 +132,7 @@
       <guid isPermaLink="false">bn-01549ef386cf</guid>
       <category>科学</category>
       <description>Elon Musk's Tesla and SpaceX call off talks over mega-merger</description>
-      <pubDate>Mon, 07 Dec 2026 13:04:24 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 14:50:45 +0000</pubDate>
     </item>
     <item>
       <title>水獭时隔50年重返威尔士河流</title>
@@ -151,28 +151,28 @@
       <pubDate>Mon, 07 Dec 2026 06:30:24 +0000</pubDate>
     </item>
     <item>
-      <title>纽约时报3.3亿美元收购影评平台Letterboxd</title>
-      <link>https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/</link>
-      <guid isPermaLink="false">bn-8b5ae2375708</guid>
+      <title>对话何帆：AI会让更多人过上好日子吗</title>
+      <link>https://www.huxiu.com/article/4911642.html?f=rss</link>
+      <guid isPermaLink="false">bn-49ff4467dae3</guid>
       <category>科技</category>
-      <description>The New York Times is acquiring Letterboxd for $330M</description>
-      <pubDate>Mon, 07 Dec 2026 14:35:25 +0000</pubDate>
+      <description>对话何帆：AI会让更多人过上好日子吗</description>
+      <pubDate>Mon, 07 Dec 2026 14:23:23 +0000</pubDate>
     </item>
     <item>
-      <title>DoorDash数据泄露，超2.73亿用户地址外泄</title>
-      <link>https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/</link>
-      <guid isPermaLink="false">bn-2f20601620fd</guid>
+      <title>这家商业航天龙头，OpenAI、英伟达投了</title>
+      <link>https://www.huxiu.com/article/4911636.html?f=rss</link>
+      <guid isPermaLink="false">bn-5c48c3ca6a54</guid>
       <category>科技</category>
-      <description>DoorDash data breach leaks over 273M users’ addresses</description>
-      <pubDate>Mon, 07 Dec 2026 14:33:53 +0000</pubDate>
+      <description>这家商业航天龙头，OpenAI、英伟达投了</description>
+      <pubDate>Mon, 07 Dec 2026 13:41:06 +0000</pubDate>
     </item>
     <item>
-      <title>LG电池业务遭网攻后部分恢复生产</title>
-      <link>https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/</link>
-      <guid isPermaLink="false">bn-a8cad609b240</guid>
+      <title>Anthropic，当代最邪恶的公司？</title>
+      <link>https://www.huxiu.com/article/4911634.html?f=rss</link>
+      <guid isPermaLink="false">bn-03ed280b6df9</guid>
       <category>科技</category>
-      <description>LG’s battery business resumes partial production after cyberattack</description>
-      <pubDate>Mon, 07 Dec 2026 14:18:44 +0000</pubDate>
+      <description>Anthropic，当代最邪恶的公司？</description>
+      <pubDate>Mon, 07 Dec 2026 13:38:30 +0000</pubDate>
     </item>
     <item>
       <title>佳士得前首席执行官获440万英镑离职补偿</title>
