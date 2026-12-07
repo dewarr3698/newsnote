@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 03:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:54:52 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -123,6 +123,166 @@
       <description>MiniMax 发布 M4，称其能破解部分加密方案</description>
       <category>人工智能</category>
       <guid>feed:0b38d3fc-aede-48d8-b5e5-c20098e33d0e</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>人民币中间价报6.7073，高于预估</title>
+      <link>https://www.fxstreet.com/news/pboc-sets-usd-cny-reference-rate-at-67073-vs-67050-previous-202612070115</link>
+      <description>人民币中间价报6.7073，高于预估</description>
+      <category>股票与经济</category>
+      <guid>feed:68e9d71b-1e8a-4777-9465-0988ba1d1f92</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Muse 现在能有自己的邮箱地址了</title>
+      <link>http://auranews.co/technology/metas-muse-can-now-run-on-a-dedicated-email-address</link>
+      <description>Muse 现在能有自己的邮箱地址了</description>
+      <category>人工智能</category>
+      <guid>feed:ba3c3430-4e3e-44d3-a4d9-b21b079caed5</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Meta 考虑推出 Muse 手机</title>
+      <link>https://www.mobileworldlive.com/devices/meta-opens-door-to-muse-powered-smartphone/</link>
+      <description>Meta 考虑推出 Muse 手机</description>
+      <category>新闻</category>
+      <guid>feed:944c8a48-bb29-443d-a5ae-8379783ee5d5</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美联储12月加息概率升至100%</title>
+      <link>https://en.coinotag.com/fed-rate-hike-december-fomc-25-basis-points</link>
+      <description>美联储12月加息概率升至100%</description>
+      <category>股票与经济</category>
+      <guid>feed:5b8bb4e5-5e8e-4dbf-9798-310fefbc49fe</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>亚马逊 Ergo 全跑在自家芯片上</title>
+      <link>https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/</link>
+      <description>亚马逊 Ergo 全跑在自家芯片上</description>
+      <category>人工智能</category>
+      <guid>feed:fc286aa8-556d-4aeb-9e42-7d179bb96569</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价收于3820美元迎接美联储周</title>
+      <link>https://nordfx.com/en-IN/market-news/forex-cryptocurrency-forecast-december-07-11-2026</link>
+      <description>金价收于3820美元迎接美联储周</description>
+      <category>股票与经济</category>
+      <guid>feed:c7874b92-9add-4992-81fe-1245dfeffa20</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>OPPO、荣耀、vivo、小米相继立项阔直板</title>
+      <link>https://www.sohu.com/a/1109347250_362225</link>
+      <description>OPPO、荣耀、vivo、小米相继立项阔直板</description>
+      <category>新闻</category>
+      <guid>feed:c46e1e28-fdc1-4c17-8604-ffc5c56ef35f</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Meta 或因 Facebook 诈骗广告面临欧盟巨额罚款</title>
+      <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
+      <description>Meta 或因 Facebook 诈骗广告面临欧盟巨额罚款</description>
+      <category>新闻</category>
+      <guid>feed:03893e62-7661-4316-8a53-b982a29a9721</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>白银一周涨5.83%，收于每盎司45.683美元</title>
+      <link>https://www.morningstar.com/news/dow-jones/202612046006/comex-silver-ends-the-week-583-higher-at-45683-data-talk</link>
+      <description>白银一周涨5.83%，收于每盎司45.683美元</description>
+      <category>股票与经济</category>
+      <guid>feed:84e3e95c-265f-4b6b-94b3-f291e23afdbb</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Qwen4 开放权重，单卡就能跑</title>
+      <link>https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/amp/</link>
+      <description>Qwen4 开放权重，单卡就能跑</description>
+      <category>人工智能</category>
+      <guid>feed:50292a91-c531-4cf1-9de4-604485171cba</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>人民币走弱，央行中间价却创四年多最强</title>
+      <link>https://m.economictimes.com/markets/us-stocks/news/yuan-weakens-against-dollar-despite-chinese-central-banks-strongest-midpoint-in-over-four-years/amp_articleshow/136442492.cms</link>
+      <description>人民币走弱，央行中间价却创四年多最强</description>
+      <category>股票与经济</category>
+      <guid>feed:9de8768e-8be8-4fcc-a551-d0cc2df2bfca</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>六家 AI 实验室须在 12 月 31 日前聘请安全审计员</title>
+      <link>https://timesof.ai/2026/12/white-house-ai-task-force-gives-labs-until-dec-31-to-hire-safety-auditors-semafor</link>
+      <description>六家 AI 实验室须在 12 月 31 日前聘请安全审计员</description>
+      <category>人工智能</category>
+      <guid>feed:e8b2944c-7983-4b58-a7c1-5bd626fe2069</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>比特币对黄金五年跌了65%</title>
+      <link>https://www.kriptofoni.com/en/peter-schiff-bitcoin-gold-65-percent-decline/</link>
+      <description>比特币对黄金五年跌了65%</description>
+      <category>股票与经济</category>
+      <guid>feed:8a44e81c-47e4-4050-bb86-060fa34cefa3</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>OpenAI Dots 向 ChatGPT Plus 开放</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <description>OpenAI Dots 向 ChatGPT Plus 开放</description>
+      <category>人工智能</category>
+      <guid>feed:09f119ac-9a9f-489b-bbf3-ab508072636e</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Cloudflare 将在 2027 年全面转向抗量子加密</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap</link>
+      <description>Cloudflare 将在 2027 年全面转向抗量子加密</description>
+      <category>新闻</category>
+      <guid>feed:9706c344-3585-49cd-85c6-9bfa11e7a041</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价反弹面临关键考验，美联储与通胀接连登场</title>
+      <link>https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage</link>
+      <description>金价反弹面临关键考验，美联储与通胀接连登场</description>
+      <category>股票与经济</category>
+      <guid>feed:0f746c44-3214-492f-ba47-442c3307ed38</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>弱非农后收益率回落，下周加息仍在路上</title>
+      <link>https://stockvolt.com/stories/treasury-yields-ease-after-weak-jobs-report-but-a-fed-rate-hike-is-still-expecte-87c6e9</link>
+      <description>弱非农后收益率回落，下周加息仍在路上</description>
+      <category>股票与经济</category>
+      <guid>feed:83095f32-769f-4dc4-8ebf-4a094dc06979</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>弱非农之后，金价收复3700美元</title>
+      <link>https://www.fxstreet.com/analysis/gold-bulls-get-the-weak-nonfarm-payrolls-report-they-wanted-as-jobs-fall-6-000-202612041653</link>
+      <description>弱非农之后，金价收复3700美元</description>
+      <category>股票与经济</category>
+      <guid>feed:1fd4288c-c6b2-4c9a-9926-ef1676b37567</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>非农爆冷也没拦住加息</title>
+      <link>https://www.tradingview.com/news/cnbctv:c2e5a7f87094b:0/</link>
+      <description>非农爆冷也没拦住加息</description>
+      <category>股票与经济</category>
+      <guid>feed:f0b58a93-0602-4a40-8c66-9de953e6eade</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国11月少了6000个岗位，金价从低位反弹</title>
+      <link>https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november</link>
+      <description>美国11月少了6000个岗位，金价从低位反弹</description>
+      <category>股票与经济</category>
+      <guid>feed:5e45c0ae-a5a3-4c33-abc9-0294020f0565</guid>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
