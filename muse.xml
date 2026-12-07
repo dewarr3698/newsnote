@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:17:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:16:35 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -339,6 +339,78 @@
       <description>ScaleDown 十二月模型全免费</description>
       <category>新闻</category>
       <guid>feed:b7af0eb5-e0d9-4bb3-b80a-13617cc54f82</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价回吐约1%，跌回3700美元</title>
+      <link>https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html</link>
+      <description>金价回吐约1%，跌回3700美元</description>
+      <category>股票与经济</category>
+      <guid>feed:d2c5a2ec-9d2a-4b36-963e-72f9fa982aae</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>AutoDL 上 RTX 4090 每小时 1.98 元</title>
+      <link>https://gpuprice.dev/en/platform/autodl</link>
+      <description>AutoDL 上 RTX 4090 每小时 1.98 元</description>
+      <category>人工智能</category>
+      <guid>feed:54edcd77-e716-4764-bbc3-6aaabb1bec1d</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美元剑指六连周涨</title>
+      <link>https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/</link>
+      <description>美元剑指六连周涨</description>
+      <category>股票与经济</category>
+      <guid>feed:21343e87-4e62-43cf-ab76-b788c5eeabce</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>MiniMax H3 能在中端显卡上本地运行了</title>
+      <link>https://maccus.fr/en/minimax-h3-ncnn-vulkan/</link>
+      <description>MiniMax H3 能在中端显卡上本地运行了</description>
+      <category>人工智能</category>
+      <guid>feed:d3e3e8c0-1a83-4304-bca9-51e28704c107</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>非农可能热过头了</title>
+      <link>https://www.forex.com/en-au/news-and-analysis/nfp-preview-is-the-us-economy-creating-too-many-jobs/</link>
+      <description>非农可能热过头了</description>
+      <category>新闻</category>
+      <guid>feed:341ade95-4f1f-47fd-a24b-0e625a21e36c</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价涨2.5%，加密抛售推升避险需求</title>
+      <link>https://www.fxleaders.com/news/2026/12/03/gold-price-forecast-xauusd-safe-haven-demand-crypto-selloff/</link>
+      <description>金价涨2.5%，加密抛售推升避险需求</description>
+      <category>股票与经济</category>
+      <guid>feed:7e05d84f-1219-46a6-8a7d-f3bb91743416</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>翻唱流水线里的两个模型各有分工</title>
+      <link>https://www.thegeeksclub.com/platforms/soulx-singer/</link>
+      <description>翻唱流水线里的两个模型各有分工</description>
+      <category>人工智能</category>
+      <guid>feed:1a203fbc-5819-4a86-88d5-79e24077df37</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>11月非农预计只增9万</title>
+      <link>https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey</link>
+      <description>11月非农预计只增9万</description>
+      <category>新闻</category>
+      <guid>feed:cd7c7d79-514c-4630-b391-b8c2cd67a544</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价跃升至两周高点</title>
+      <link>https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report</link>
+      <description>金价跃升至两周高点</description>
+      <category>股票与经济</category>
+      <guid>feed:0b0a636c-e004-47f7-bd03-c3b3c540a2d1</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
