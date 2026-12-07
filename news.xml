@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:14:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:44:58 +0000</lastBuildDate>
+    <item>
+      <title>美股延长交易时间，亚洲市场如何应对？</title>
+      <link>https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml</link>
+      <guid isPermaLink="false">bn-c453c85029f3</guid>
+      <category>股票与经济</category>
+      <description>美股延长交易时间，亚洲市场如何应对？</description>
+      <pubDate>Mon, 07 Dec 2026 14:19:23 +0000</pubDate>
+    </item>
     <item>
       <title>广东省首笔茶产业数据知识产权质押融资落地河源</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml</link>
@@ -23,84 +31,84 @@
       <pubDate>Mon, 07 Dec 2026 13:27:12 +0000</pubDate>
     </item>
     <item>
-      <title>专家学者聚贵州论纺织非遗：设计创新对接市场 科技赋能传承</title>
-      <link>https://www.chinanews.com.cn/cj/2026/12-07/10744532.shtml</link>
-      <guid isPermaLink="false">bn-6198e29e22a4</guid>
-      <category>股票与经济</category>
-      <description>专家学者聚贵州论纺织非遗：设计创新对接市场 科技赋能传承</description>
-      <pubDate>Mon, 07 Dec 2026 13:25:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>这家商业航天龙头，OpenAI、英伟达投了</title>
-      <link>https://www.huxiu.com/article/4911636.html?f=rss</link>
-      <guid isPermaLink="false">bn-5c48c3ca6a54</guid>
+      <title>特斯拉与SpaceX合并谈崩，马斯克的AI大一统计划搁浅</title>
+      <link>https://www.huxiu.com/article/4911637.html?f=rss</link>
+      <guid isPermaLink="false">bn-f4a910b55420</guid>
       <category>商业与金融</category>
-      <description>这家商业航天龙头，OpenAI、英伟达投了</description>
-      <pubDate>Mon, 07 Dec 2026 13:41:06 +0000</pubDate>
+      <description>特斯拉与SpaceX合并谈崩，马斯克的AI大一统计划搁浅</description>
+      <pubDate>Mon, 07 Dec 2026 14:34:23 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic，当代最邪恶的公司？</title>
-      <link>https://www.huxiu.com/article/4911634.html?f=rss</link>
-      <guid isPermaLink="false">bn-03ed280b6df9</guid>
+      <title>真实表述：伊朗从未离开谈判桌</title>
+      <link>https://www.huxiu.com/article/4911646.html?f=rss</link>
+      <guid isPermaLink="false">bn-cd7b620a8bb7</guid>
       <category>商业与金融</category>
-      <description>Anthropic，当代最邪恶的公司？</description>
-      <pubDate>Mon, 07 Dec 2026 13:38:30 +0000</pubDate>
+      <description>真实表述：伊朗从未离开谈判桌</description>
+      <pubDate>Mon, 07 Dec 2026 14:27:10 +0000</pubDate>
     </item>
     <item>
-      <title>华人厨师在纽约地铁遇害案，我排查了所有可能原因</title>
-      <link>https://www.huxiu.com/article/4911635.html?f=rss</link>
-      <guid isPermaLink="false">bn-7f6245f52c27</guid>
+      <title>对话何帆：AI会让更多人过上好日子吗</title>
+      <link>https://www.huxiu.com/article/4911642.html?f=rss</link>
+      <guid isPermaLink="false">bn-49ff4467dae3</guid>
       <category>商业与金融</category>
-      <description>华人厨师在纽约地铁遇害案，我排查了所有可能原因</description>
-      <pubDate>Mon, 07 Dec 2026 13:38:29 +0000</pubDate>
+      <description>对话何帆：AI会让更多人过上好日子吗</description>
+      <pubDate>Mon, 07 Dec 2026 14:23:23 +0000</pubDate>
     </item>
     <item>
-      <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
-      <link>https://www.qbitai.com/2026/12/515849.html</link>
-      <guid isPermaLink="false">bn-18cd3fb0e4dd</guid>
+      <title>特斯拉与SpaceX因估值分歧终止合并</title>
+      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
+      <guid isPermaLink="false">bn-f2ab25699fe3</guid>
       <category>人工智能</category>
-      <description>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</description>
-      <pubDate>Mon, 07 Dec 2026 10:21:18 +0000</pubDate>
+      <description>Tesla, SpaceX call off merger over disagreements on valuation</description>
+      <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
     </item>
     <item>
-      <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
-      <link>https://www.qbitai.com/2026/12/515845.html</link>
-      <guid isPermaLink="false">bn-6fab677482ae</guid>
+      <title>Cohere升级开源转录模型并推出轻量版</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid isPermaLink="false">bn-db6646c43b59</guid>
       <category>人工智能</category>
-      <description>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</description>
-      <pubDate>Mon, 07 Dec 2026 09:22:45 +0000</pubDate>
+      <description>Cohere updates its open-source transcription model, launches a nano version</description>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>评测，正在成为端侧AI的“最后一公里”</title>
-      <link>https://www.qbitai.com/2026/12/515814.html</link>
-      <guid isPermaLink="false">bn-0df766f50b80</guid>
+      <title>QIZ Security获1900万美元A轮融资，主打更强加密</title>
+      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
+      <guid isPermaLink="false">bn-713b61aeaf80</guid>
       <category>人工智能</category>
-      <description>评测，正在成为端侧AI的“最后一公里”</description>
-      <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
+      <description>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</description>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>全球在研商载最大货运无人机“亮相”中国航展</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml</link>
-      <guid isPermaLink="false">bn-af2cd6e4f31e</guid>
+      <title>第四届海峡两岸美食嘉年华活动在福建沙县启动</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml</link>
+      <guid isPermaLink="false">bn-d664708492ac</guid>
       <category>新闻</category>
-      <description>全球在研商载最大货运无人机“亮相”中国航展</description>
-      <pubDate>Mon, 07 Dec 2026 14:11:36 +0000</pubDate>
+      <description>第四届海峡两岸美食嘉年华活动在福建沙县启动</description>
+      <pubDate>Mon, 07 Dec 2026 14:37:38 +0000</pubDate>
     </item>
     <item>
-      <title>侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放</title>
-      <link>https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744564.shtml</link>
-      <guid isPermaLink="false">bn-e5ce7cdbf05e</guid>
+      <title>香港与白俄罗斯签署刑事事宜相互法律协助协定</title>
+      <link>https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml</link>
+      <guid isPermaLink="false">bn-25cc74cff8f8</guid>
       <category>新闻</category>
-      <description>侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放</description>
-      <pubDate>Mon, 07 Dec 2026 14:10:44 +0000</pubDate>
+      <description>香港与白俄罗斯签署刑事事宜相互法律协助协定</description>
+      <pubDate>Mon, 07 Dec 2026 14:36:19 +0000</pubDate>
     </item>
     <item>
-      <title>浙江12月最高气温纪录连续三天改写</title>
-      <link>https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml</link>
-      <guid isPermaLink="false">bn-252d661fd2f6</guid>
+      <title>2026年开放数据状况报告：个人选择及工作环境均影响数据共享</title>
+      <link>https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml</link>
+      <guid isPermaLink="false">bn-a84f148d0eba</guid>
       <category>新闻</category>
-      <description>浙江12月最高气温纪录连续三天改写</description>
-      <pubDate>Mon, 07 Dec 2026 14:07:22 +0000</pubDate>
+      <description>2026年开放数据状况报告：个人选择及工作环境均影响数据共享</description>
+      <pubDate>Mon, 07 Dec 2026 14:32:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>韩国警方打击涉赌非法网漫网站并实施抓捕</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-07/korean-police-make-arrests-in-crackdown-on-illegal-webtoon-sites-linked-to-gambling/.244395</link>
+      <guid isPermaLink="false">bn-27d762eb9e99</guid>
+      <category>动漫</category>
+      <description>Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling</description>
+      <pubDate>Mon, 07 Dec 2026 14:15:00 +0000</pubDate>
     </item>
     <item>
       <title>WEBTOON画布翻译测试扩展至7个地区</title>
@@ -117,14 +125,6 @@
       <category>动漫</category>
       <description>2026 World Webtoon Festival Draws More Than 30,000 Visitors</description>
       <pubDate>Mon, 07 Dec 2026 13:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>网漫《恶毒王后》将拍真人版</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-07/web-novel-webtoon-the-wicked-queen-gets-live-action-adaptation/.244545</link>
-      <guid isPermaLink="false">bn-e9fda103563f</guid>
-      <category>动漫</category>
-      <description>Web Novel, Webtoon The Wicked Queen Gets Live-Action Adaptation</description>
-      <pubDate>Mon, 07 Dec 2026 12:15:00 +0000</pubDate>
     </item>
     <item>
       <title>马斯克旗下特斯拉与SpaceX叫停合并谈判</title>
@@ -151,28 +151,28 @@
       <pubDate>Mon, 07 Dec 2026 06:30:24 +0000</pubDate>
     </item>
     <item>
-      <title>中美AI合作框架竞逐：硅和平与WAICO如何获国际认可</title>
-      <link>https://www.huxiu.com/article/4911631.html?f=rss</link>
-      <guid isPermaLink="false">bn-1289ab499370</guid>
+      <title>纽约时报3.3亿美元收购影评平台Letterboxd</title>
+      <link>https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/</link>
+      <guid isPermaLink="false">bn-8b5ae2375708</guid>
       <category>科技</category>
-      <description>中美AI合作框架竞逐：硅和平与WAICO如何获国际认可</description>
-      <pubDate>Mon, 07 Dec 2026 13:27:14 +0000</pubDate>
+      <description>The New York Times is acquiring Letterboxd for $330M</description>
+      <pubDate>Mon, 07 Dec 2026 14:35:25 +0000</pubDate>
     </item>
     <item>
-      <title>在斯里兰卡抓虫，被判百年重刑？这不离谱</title>
-      <link>https://www.huxiu.com/article/4911626.html?f=rss</link>
-      <guid isPermaLink="false">bn-f9721a631f80</guid>
+      <title>DoorDash数据泄露，超2.73亿用户地址外泄</title>
+      <link>https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/</link>
+      <guid isPermaLink="false">bn-2f20601620fd</guid>
       <category>科技</category>
-      <description>在斯里兰卡抓虫，被判百年重刑？这不离谱</description>
-      <pubDate>Mon, 07 Dec 2026 13:07:53 +0000</pubDate>
+      <description>DoorDash data breach leaks over 273M users’ addresses</description>
+      <pubDate>Mon, 07 Dec 2026 14:33:53 +0000</pubDate>
     </item>
     <item>
-      <title>徐伟钧：珍珠港事件85周年，高市政府正在动摇日本的无核承诺</title>
-      <link>https://www.huxiu.com/article/4911624.html?f=rss</link>
-      <guid isPermaLink="false">bn-e7383a7f266a</guid>
+      <title>LG电池业务遭网攻后部分恢复生产</title>
+      <link>https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/</link>
+      <guid isPermaLink="false">bn-a8cad609b240</guid>
       <category>科技</category>
-      <description>徐伟钧：珍珠港事件85周年，高市政府正在动摇日本的无核承诺</description>
-      <pubDate>Mon, 07 Dec 2026 13:03:36 +0000</pubDate>
+      <description>LG’s battery business resumes partial production after cyberattack</description>
+      <pubDate>Mon, 07 Dec 2026 14:18:44 +0000</pubDate>
     </item>
     <item>
       <title>佳士得前首席执行官获440万英镑离职补偿</title>
