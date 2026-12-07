@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:44:37 +0000</lastBuildDate>
     <item>
       <title>美股延长交易时间，亚洲市场如何应对？</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml</link>
@@ -79,6 +79,22 @@
       <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
     </item>
     <item>
+      <title>中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml</link>
+      <guid isPermaLink="false">bn-a590e46ee776</guid>
+      <category>新闻</category>
+      <description>中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议</description>
+      <pubDate>Mon, 07 Dec 2026 16:20:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>中俄蒙将举行三国安全事务高级代表会晤</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml</link>
+      <guid isPermaLink="false">bn-7ca62e560aef</guid>
+      <category>新闻</category>
+      <description>中俄蒙将举行三国安全事务高级代表会晤</description>
+      <pubDate>Mon, 07 Dec 2026 16:20:20 +0000</pubDate>
+    </item>
+    <item>
       <title>中俄蒙将举行三国安全事务高级代表会晤</title>
       <link>https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml</link>
       <guid isPermaLink="false">bn-d340fa9b6609</guid>
@@ -87,20 +103,12 @@
       <pubDate>Mon, 07 Dec 2026 15:02:55 +0000</pubDate>
     </item>
     <item>
-      <title>中俄将举行执法安全合作机制第十一次会议</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744576.shtml</link>
-      <guid isPermaLink="false">bn-fc845754a2e1</guid>
-      <category>新闻</category>
-      <description>中俄将举行执法安全合作机制第十一次会议</description>
-      <pubDate>Mon, 07 Dec 2026 15:01:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>中俄将举行第二十一轮战略安全磋商</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-07/10744575.shtml</link>
-      <guid isPermaLink="false">bn-858e99458a73</guid>
-      <category>新闻</category>
-      <description>中俄将举行第二十一轮战略安全磋商</description>
-      <pubDate>Mon, 07 Dec 2026 15:00:19 +0000</pubDate>
+      <title>日本动画电视收视排名：11月23日至29日</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-07/japanese-animation-tv-ranking-november-23-29/.244521</link>
+      <guid isPermaLink="false">bn-e87ead2391e6</guid>
+      <category>动漫</category>
+      <description>Japanese Animation TV Ranking, November 23-29</description>
+      <pubDate>Mon, 07 Dec 2026 16:15:00 +0000</pubDate>
     </item>
     <item>
       <title>日本游戏销量排行榜：11月23日至29日</title>
@@ -117,14 +125,6 @@
       <category>动漫</category>
       <description>Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling</description>
       <pubDate>Mon, 07 Dec 2026 14:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WEBTOON画布翻译测试扩展至7个地区</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544</link>
-      <guid isPermaLink="false">bn-3b07648dd5a0</guid>
-      <category>动漫</category>
-      <description>WEBTOON Expands CANVAS Translation Beta to 7 Regions</description>
-      <pubDate>Mon, 07 Dec 2026 13:45:00 +0000</pubDate>
     </item>
     <item>
       <title>数据中心为何在苏格兰成焦点？</title>
