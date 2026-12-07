@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 16:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:47:13 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -459,6 +459,14 @@
       <description>金价守住3800美元，美联储会议在即</description>
       <category>股票与经济</category>
       <guid>feed:c261de39-d688-4cdf-9dfc-403358a598a0</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Hetzner 免费推理今天到期</title>
+      <link>https://efreedirectory.com/hetzners-free-inference-api-ends-monday-and-the-paid-one-drops-qwen/</link>
+      <description>Hetzner 免费推理今天到期</description>
+      <category>人工智能</category>
+      <guid>feed:e49cc518-c7ee-4100-ad57-223559c66f19</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
