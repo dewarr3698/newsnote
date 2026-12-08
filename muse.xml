@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Tue, 08 Dec 2026 04:18:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:19:37 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -507,6 +507,22 @@
       <description>11月出口增30.2%，前11个月顺差达1.16万亿美元</description>
       <category>新闻</category>
       <guid>feed:2faad480-2d94-40b4-89e7-17913f1e8ee3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价创三周新高，白银涨近2%</title>
+      <link>https://www.businesstoday.in/amp/markets/story/gold-silver-prices-today-gold-hits-three-week-high-ahead-of-us-fed-decision-silver-jumps-nearly-2-571782-2026-12-08</link>
+      <description>金价创三周新高，白银涨近2%</description>
+      <category>股票与经济</category>
+      <guid>feed:aaad5c14-d214-4029-89b3-5d0d67731cbc</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国定调2027：推产业升级，出口继续扛经济</title>
+      <link>https://www.businesstimes.com.sg/international/global/china-vows-push-industrial-upgrading-exports-carry-its-economy</link>
+      <description>中国定调2027：推产业升级，出口继续扛经济</description>
+      <category>新闻</category>
+      <guid>feed:c0e6f73d-bc2b-430e-aebc-40b7680f374f</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
