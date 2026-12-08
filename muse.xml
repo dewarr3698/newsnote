@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:54:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:20:25 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -579,6 +579,14 @@
       <description>英伟达董事会考虑进一步推迟季报</description>
       <category>新闻</category>
       <guid>feed:dc35026d-1cbf-469f-929a-45f3acf20134</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>摩托罗拉 Signature 27 今天在印度发布</title>
+      <link>https://www.ndtvprofit.com/technology/motorola-signature-27-launch-200mp-periscope-camera-chipset-display-battery-and-expected-price-12427521</link>
+      <description>摩托罗拉 Signature 27 今天在印度发布</description>
+      <category>新闻</category>
+      <guid>feed:c528fad2-2668-497f-942c-983fbf626665</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
