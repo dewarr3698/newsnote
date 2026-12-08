@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:47:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:18:17 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -499,6 +499,14 @@
       <description>金价企稳，静待美联储决议</description>
       <category>股票与经济</category>
       <guid>feed:612bf22d-1b7f-4131-86f0-2da9a4b3758f</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>11月出口增30.2%，前11个月顺差达1.16万亿美元</title>
+      <link>https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/</link>
+      <description>11月出口增30.2%，前11个月顺差达1.16万亿美元</description>
+      <category>新闻</category>
+      <guid>feed:2faad480-2d94-40b4-89e7-17913f1e8ee3</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
