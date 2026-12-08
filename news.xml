@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:44:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:14:45 +0000</lastBuildDate>
     <item>
       <title>中船黄埔文冲签约建造第二艘万吨级大型海事巡逻船</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-08/10745219.shtml</link>
@@ -31,6 +31,14 @@
       <pubDate>Tue, 08 Dec 2026 15:18:36 +0000</pubDate>
     </item>
     <item>
+      <title>欧盟汽车新政瞄准中国，击中日本</title>
+      <link>https://www.huxiu.com/article/4911979.html?f=rss</link>
+      <guid isPermaLink="false">bn-55b361dc613e</guid>
+      <category>商业与金融</category>
+      <description>欧盟汽车新政瞄准中国，击中日本</description>
+      <pubDate>Tue, 08 Dec 2026 17:00:04 +0000</pubDate>
+    </item>
+    <item>
       <title>举报信撤回仅两天，上市房企董事长就“因健康原因无法履职”，更难的是股民⋯⋯</title>
       <link>https://www.huxiu.com/article/4911977.html?f=rss</link>
       <guid isPermaLink="false">bn-3f050bce421a</guid>
@@ -47,12 +55,12 @@
       <pubDate>Tue, 08 Dec 2026 16:13:18 +0000</pubDate>
     </item>
     <item>
-      <title>白领职场大分化：有人贷款辞职，有人刚毕业就以一当十</title>
-      <link>https://www.huxiu.com/article/4911975.html?f=rss</link>
-      <guid isPermaLink="false">bn-4b075e7f0ba9</guid>
-      <category>商业与金融</category>
-      <description>白领职场大分化：有人贷款辞职，有人刚毕业就以一当十</description>
-      <pubDate>Tue, 08 Dec 2026 16:13:05 +0000</pubDate>
+      <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
+      <link>https://www.qbitai.com/2026/12/516032.html</link>
+      <guid isPermaLink="false">bn-137d5263da91</guid>
+      <category>人工智能</category>
+      <description>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</description>
+      <pubDate>Tue, 08 Dec 2026 15:31:18 +0000</pubDate>
     </item>
     <item>
       <title>倒计时1天！明天一起MEET2027！</title>
@@ -61,22 +69,6 @@
       <category>人工智能</category>
       <description>倒计时1天！明天一起MEET2027！</description>
       <pubDate>Tue, 08 Dec 2026 10:33:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
-      <link>https://www.qbitai.com/2026/12/515980.html</link>
-      <guid isPermaLink="false">bn-cd6cb2a72245</guid>
-      <category>人工智能</category>
-      <description>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</description>
-      <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
-      <link>https://www.qbitai.com/2026/12/515954.html</link>
-      <guid isPermaLink="false">bn-148bcaa6503c</guid>
-      <category>人工智能</category>
-      <description>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</description>
-      <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
     </item>
     <item>
       <title>“露天电影院”续写中柬光影之约</title>
@@ -151,6 +143,14 @@
       <pubDate>Tue, 08 Dec 2026 11:07:32 +0000</pubDate>
     </item>
     <item>
+      <title>白领职场大分化：有人贷款辞职，有人刚毕业就以一当十</title>
+      <link>https://www.huxiu.com/article/4911975.html?f=rss</link>
+      <guid isPermaLink="false">bn-4b075e7f0ba9</guid>
+      <category>科技</category>
+      <description>白领职场大分化：有人贷款辞职，有人刚毕业就以一当十</description>
+      <pubDate>Tue, 08 Dec 2026 16:13:05 +0000</pubDate>
+    </item>
+    <item>
       <title>比特币，创史上最长下跌周期</title>
       <link>https://www.huxiu.com/article/4911973.html?f=rss</link>
       <guid isPermaLink="false">bn-df732da1a645</guid>
@@ -165,14 +165,6 @@
       <category>科技</category>
       <description>美国冲击波，正在酝酿一个天大的变量</description>
       <pubDate>Tue, 08 Dec 2026 16:09:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>加密天才融资3500万美元，破解AI网络安全难题</title>
-      <link>https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/</link>
-      <guid isPermaLink="false">bn-148490d6ff1e</guid>
-      <category>科技</category>
-      <description>A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem</description>
-      <pubDate>Tue, 08 Dec 2026 16:41:00 +0000</pubDate>
     </item>
     <item>
       <title>安特卫普博物馆重开，藏有世界最古老印刷机与鲁本斯名作</title>
