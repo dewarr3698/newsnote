@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Tue, 08 Dec 2026 00:46:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:47:05 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -491,6 +491,14 @@
       <description>17 家免费 AI 额度已核验</description>
       <category>人工智能</category>
       <guid>feed:9d9ee49d-e6e7-4e12-9a6d-e18364798967</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>金价企稳，静待美联储决议</title>
+      <link>https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-steady-investors-await-fed-decision</link>
+      <description>金价企稳，静待美联储决议</description>
+      <category>股票与经济</category>
+      <guid>feed:612bf22d-1b7f-4131-86f0-2da9a4b3758f</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
