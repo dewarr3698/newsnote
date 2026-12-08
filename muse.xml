@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:50:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:46:28 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -483,6 +483,14 @@
       <description>中国11月出口势头有望延续</description>
       <category>新闻</category>
       <guid>feed:1becfb90-8f90-4bc0-9279-6f7af70383be</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>17 家免费 AI 额度已核验</title>
+      <link>https://aicredits.tech/blog/free-ai-credits-claim-december-2026</link>
+      <description>17 家免费 AI 额度已核验</description>
+      <category>人工智能</category>
+      <guid>feed:9d9ee49d-e6e7-4e12-9a6d-e18364798967</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
