@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:44:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:14:41 +0000</lastBuildDate>
     <item>
       <title>中国提出到2028年制修订重点消费品国家标准400项以上</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-08/10745120.shtml</link>
@@ -31,6 +31,14 @@
       <pubDate>Tue, 08 Dec 2026 13:31:16 +0000</pubDate>
     </item>
     <item>
+      <title>字节系应用集体上线阿里新模型，价格战卷到“每秒3毛”</title>
+      <link>https://www.huxiu.com/article/4911964.html?f=rss</link>
+      <guid isPermaLink="false">bn-39ea2b69bf3b</guid>
+      <category>商业与金融</category>
+      <description>字节系应用集体上线阿里新模型，价格战卷到“每秒3毛”</description>
+      <pubDate>Tue, 08 Dec 2026 14:58:07 +0000</pubDate>
+    </item>
+    <item>
       <title>芯片大佬84亿争议并购，隐现南京国资的七年埋伏</title>
       <link>https://www.huxiu.com/article/4911960.html?f=rss</link>
       <guid isPermaLink="false">bn-567e745e97ab</guid>
@@ -45,14 +53,6 @@
       <category>商业与金融</category>
       <description>AI 发现加密弱点，后量子迁移被迫提速</description>
       <pubDate>Tue, 08 Dec 2026 14:17:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>没人反对智驾收费，但问题是凭什么</title>
-      <link>https://www.huxiu.com/article/4911957.html?f=rss</link>
-      <guid isPermaLink="false">bn-d0d38b903e8b</guid>
-      <category>商业与金融</category>
-      <description>没人反对智驾收费，但问题是凭什么</description>
-      <pubDate>Tue, 08 Dec 2026 14:17:36 +0000</pubDate>
     </item>
     <item>
       <title>倒计时1天！明天一起MEET2027！</title>
@@ -79,28 +79,28 @@
       <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
     </item>
     <item>
-      <title>第十六届中国航展首个专业观众日人气旺</title>
-      <link>https://www.chinanews.com.cn/tp/2026/12-08/10745163.shtml</link>
-      <guid isPermaLink="false">bn-3d7b5903a726</guid>
+      <title>“灵境星座”首批“九星工程”亮相中国航展</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-08/10745181.shtml</link>
+      <guid isPermaLink="false">bn-79b295ab4418</guid>
       <category>新闻</category>
-      <description>第十六届中国航展首个专业观众日人气旺</description>
-      <pubDate>Tue, 08 Dec 2026 14:24:01 +0000</pubDate>
+      <description>“灵境星座”首批“九星工程”亮相中国航展</description>
+      <pubDate>Tue, 08 Dec 2026 15:11:26 +0000</pubDate>
     </item>
     <item>
-      <title>浙江义乌：仿真花迎来出口旺季</title>
-      <link>https://www.chinanews.com.cn/tp/2026/12-08/10745153.shtml</link>
-      <guid isPermaLink="false">bn-c3773bd46505</guid>
+      <title>“欧盟皇家艺术团福建行”揭幕仪式在福州举行</title>
+      <link>https://www.chinanews.com.cn/cul/2026/12-08/10745180.shtml</link>
+      <guid isPermaLink="false">bn-1fe6d198e6c3</guid>
       <category>新闻</category>
-      <description>浙江义乌：仿真花迎来出口旺季</description>
-      <pubDate>Tue, 08 Dec 2026 14:22:31 +0000</pubDate>
+      <description>“欧盟皇家艺术团福建行”揭幕仪式在福州举行</description>
+      <pubDate>Tue, 08 Dec 2026 15:05:51 +0000</pubDate>
     </item>
     <item>
-      <title>千灯璀璨耀山城 市民沉浸式体验光影艺术</title>
-      <link>https://www.chinanews.com.cn/tp/2026/12-08/10745152.shtml</link>
-      <guid isPermaLink="false">bn-4a65a056a1b1</guid>
+      <title>簸箕当画案 画乡笔墨点亮沈阳市井风情</title>
+      <link>https://www.chinanews.com.cn/sh/2026/12-08/10745179.shtml</link>
+      <guid isPermaLink="false">bn-fcf87e383219</guid>
       <category>新闻</category>
-      <description>千灯璀璨耀山城 市民沉浸式体验光影艺术</description>
-      <pubDate>Tue, 08 Dec 2026 14:21:05 +0000</pubDate>
+      <description>簸箕当画案 画乡笔墨点亮沈阳市井风情</description>
+      <pubDate>Tue, 08 Dec 2026 15:00:23 +0000</pubDate>
     </item>
     <item>
       <title>宝可梦新剧场版第二支预告确认现实世界背景，2027年夏上映</title>
@@ -151,6 +151,14 @@
       <pubDate>Tue, 08 Dec 2026 06:08:56 +0000</pubDate>
     </item>
     <item>
+      <title>没人反对智驾收费，但问题是凭什么</title>
+      <link>https://www.huxiu.com/article/4911957.html?f=rss</link>
+      <guid isPermaLink="false">bn-d0d38b903e8b</guid>
+      <category>科技</category>
+      <description>没人反对智驾收费，但问题是凭什么</description>
+      <pubDate>Tue, 08 Dec 2026 14:17:36 +0000</pubDate>
+    </item>
+    <item>
       <title>字节重新排座：梁汝波的战争，90后支颖的上位</title>
       <link>https://www.huxiu.com/article/4911956.html?f=rss</link>
       <guid isPermaLink="false">bn-33bfb15a0d2e</guid>
@@ -165,14 +173,6 @@
       <category>科技</category>
       <description>“科技狼王”孙正义的悬崖时刻</description>
       <pubDate>Tue, 08 Dec 2026 14:12:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>创始人为何在上市时套现</title>
-      <link>https://www.huxiu.com/article/4911953.html?f=rss</link>
-      <guid isPermaLink="false">bn-45fe1007d3cb</guid>
-      <category>科技</category>
-      <description>创始人为何在上市时套现</description>
-      <pubDate>Tue, 08 Dec 2026 14:01:58 +0000</pubDate>
     </item>
     <item>
       <title>安特卫普博物馆重开，藏有世界最古老印刷机与鲁本斯名作</title>
