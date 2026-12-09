@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:44:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:23:12 +0000</lastBuildDate>
     <item>
       <title>全球集装箱为何“南来南往”？</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-09/10745254.shtml</link>
@@ -31,12 +31,20 @@
       <pubDate>Tue, 08 Dec 2026 15:59:58 +0000</pubDate>
     </item>
     <item>
-      <title>AI信贷：当“六个钱包”枯竭之后</title>
-      <link>https://www.huxiu.com/article/4912004.html?f=rss</link>
-      <guid isPermaLink="false">bn-b7510dfba456</guid>
+      <title>热搜里的南京大屠杀记忆</title>
+      <link>https://www.huxiu.com/article/4912011.html?f=rss</link>
+      <guid isPermaLink="false">bn-5be633413f6e</guid>
       <category>商业与金融</category>
-      <description>AI信贷：当“六个钱包”枯竭之后</description>
-      <pubDate>Wed, 09 Dec 2026 00:37:17 +0000</pubDate>
+      <description>热搜里的南京大屠杀记忆</description>
+      <pubDate>Wed, 09 Dec 2026 01:08:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>MiniMax，疯狂补课</title>
+      <link>https://www.huxiu.com/article/4912010.html?f=rss</link>
+      <guid isPermaLink="false">bn-80380cf9086e</guid>
+      <category>商业与金融</category>
+      <description>MiniMax，疯狂补课</description>
+      <pubDate>Wed, 09 Dec 2026 01:08:05 +0000</pubDate>
     </item>
     <item>
       <title>郑州零售调研：最好不要对阿里的线下零售抱有幻想</title>
@@ -44,15 +52,7 @@
       <guid isPermaLink="false">bn-d4fdaee561db</guid>
       <category>商业与金融</category>
       <description>郑州零售调研：最好不要对阿里的线下零售抱有幻想</description>
-      <pubDate>Wed, 09 Dec 2026 00:32:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>侵入式脑机接口最空的一层，在卖出去之后</title>
-      <link>https://www.huxiu.com/article/4912001.html?f=rss</link>
-      <guid isPermaLink="false">bn-f47a1180f610</guid>
-      <category>商业与金融</category>
-      <description>侵入式脑机接口最空的一层，在卖出去之后</description>
-      <pubDate>Wed, 09 Dec 2026 00:27:39 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 01:01:42 +0000</pubDate>
     </item>
     <item>
       <title>杭州黑马团队携超20万卡智算网络亮相迪拜</title>
@@ -79,28 +79,36 @@
       <pubDate>Tue, 08 Dec 2026 10:33:26 +0000</pubDate>
     </item>
     <item>
-      <title>一加热就起火！这些东西千万别放进微波炉</title>
-      <link>https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml</link>
-      <guid isPermaLink="false">bn-37c12431a08e</guid>
+      <title>公安机关侦破一起非法生产销售兽用麻醉剂案</title>
+      <link>https://www.chinanews.com.cn/fz/2026/12-09/10745270.shtml</link>
+      <guid isPermaLink="false">bn-3b020c80df80</guid>
       <category>新闻</category>
-      <description>一加热就起火！这些东西千万别放进微波炉</description>
-      <pubDate>Wed, 09 Dec 2026 00:42:37 +0000</pubDate>
+      <description>公安机关侦破一起非法生产销售兽用麻醉剂案</description>
+      <pubDate>Wed, 09 Dec 2026 01:12:39 +0000</pubDate>
     </item>
     <item>
-      <title>中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区</title>
-      <link>https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml</link>
-      <guid isPermaLink="false">bn-182a09ad16a4</guid>
+      <title>中国海警依法驱离日非法进入中国钓鱼岛领海船只</title>
+      <link>https://www.chinanews.com.cn/gn/2026/12-09/10745263.shtml</link>
+      <guid isPermaLink="false">bn-035014d1aa65</guid>
       <category>新闻</category>
-      <description>中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区</description>
-      <pubDate>Wed, 09 Dec 2026 00:39:47 +0000</pubDate>
+      <description>中国海警依法驱离日非法进入中国钓鱼岛领海船只</description>
+      <pubDate>Wed, 09 Dec 2026 01:10:41 +0000</pubDate>
     </item>
     <item>
-      <title>AI模特展示商品，消费者如何看见“真实”</title>
-      <link>https://www.chinanews.com.cn/sh/2026/12-09/10745259.shtml</link>
-      <guid isPermaLink="false">bn-416865ea3cb6</guid>
+      <title>U17世界杯9支亚足联球队全部结束征程 亚洲青训水平与世界顶尖体系仍存差距</title>
+      <link>https://www.chinanews.com.cn/ty/2026/12-09/10745271.shtml</link>
+      <guid isPermaLink="false">bn-1b58d1a81d2c</guid>
       <category>新闻</category>
-      <description>AI模特展示商品，消费者如何看见“真实”</description>
-      <pubDate>Wed, 09 Dec 2026 00:37:17 +0000</pubDate>
+      <description>U17世界杯9支亚足联球队全部结束征程 亚洲青训水平与世界顶尖体系仍存差距</description>
+      <pubDate>Wed, 09 Dec 2026 01:09:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>《尸体派对2：黑暗扭曲》延期至7月22日，新增Switch 2版</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603</link>
+      <guid isPermaLink="false">bn-4be8143b3ce7</guid>
+      <category>动漫</category>
+      <description>Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version</description>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>《透明人与未婚妻》作者开新漫画连载</title>
@@ -111,7 +119,7 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>智龙迷城首出PC衍生作《任务栏与龙》</title>
+      <title>《智龙迷城》首款PC衍生作《任务栏与龙》登场</title>
       <link>https://www.animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602</link>
       <guid isPermaLink="false">bn-54cfbad01349</guid>
       <category>动漫</category>
@@ -119,12 +127,12 @@
       <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>声优羽佐间道夫逝世，享年92岁</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573</link>
-      <guid isPermaLink="false">bn-a0e5d5aa0496</guid>
-      <category>动漫</category>
-      <description>Voice Actor Jun Hazumi Dies at 92</description>
-      <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+      <title>大肠杆菌超标，泰晤士河超级下水道净化效果遭质疑</title>
+      <link>https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-d4fde8835b4d</guid>
+      <category>科学</category>
+      <description>E.coli levels cast doubt on River Thames super sewer's clean-up claims</description>
+      <pubDate>Wed, 09 Dec 2026 01:21:51 +0000</pubDate>
     </item>
     <item>
       <title>树上结出的肥皂再度走红</title>
@@ -143,36 +151,28 @@
       <pubDate>Tue, 08 Dec 2026 18:33:33 +0000</pubDate>
     </item>
     <item>
-      <title>河面大片泡沫系自然形成</title>
-      <link>https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-3fb36c6c82b8</guid>
-      <category>科学</category>
-      <description>Huge clouds of river foam 'occurred naturally'</description>
-      <pubDate>Tue, 08 Dec 2026 16:16:32 +0000</pubDate>
+      <title>办公软件正在经历新一轮轻量替代</title>
+      <link>https://www.huxiu.com/article/4912008.html?f=rss</link>
+      <guid isPermaLink="false">bn-0a31ef252eac</guid>
+      <category>科技</category>
+      <description>办公软件正在经历新一轮轻量替代</description>
+      <pubDate>Wed, 09 Dec 2026 00:47:32 +0000</pubDate>
     </item>
     <item>
-      <title>华强北外国客商日均破万，比去年同期多五成，凭什么？</title>
-      <link>https://www.huxiu.com/article/4911998.html?f=rss</link>
-      <guid isPermaLink="false">bn-3555143384d1</guid>
+      <title>知名AI公司，被破产拍卖</title>
+      <link>https://www.huxiu.com/article/4912007.html?f=rss</link>
+      <guid isPermaLink="false">bn-ca14a0088dab</guid>
       <category>科技</category>
-      <description>华强北外国客商日均破万，比去年同期多五成，凭什么？</description>
-      <pubDate>Wed, 09 Dec 2026 00:18:41 +0000</pubDate>
+      <description>知名AI公司，被破产拍卖</description>
+      <pubDate>Wed, 09 Dec 2026 00:45:05 +0000</pubDate>
     </item>
     <item>
-      <title>零售药店转型的日本模式镜鉴</title>
-      <link>https://www.huxiu.com/article/4911997.html?f=rss</link>
-      <guid isPermaLink="false">bn-458219553018</guid>
+      <title>在美务工的中国厨师，倒在回家过年之前</title>
+      <link>https://www.huxiu.com/article/4912005.html?f=rss</link>
+      <guid isPermaLink="false">bn-2acbb75a269b</guid>
       <category>科技</category>
-      <description>零售药店转型的日本模式镜鉴</description>
-      <pubDate>Wed, 09 Dec 2026 00:14:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>第三代半导体降温？</title>
-      <link>https://www.huxiu.com/article/4911996.html?f=rss</link>
-      <guid isPermaLink="false">bn-f17972818596</guid>
-      <category>科技</category>
-      <description>第三代半导体降温？</description>
-      <pubDate>Wed, 09 Dec 2026 00:14:01 +0000</pubDate>
+      <description>在美务工的中国厨师，倒在回家过年之前</description>
+      <pubDate>Wed, 09 Dec 2026 00:41:49 +0000</pubDate>
     </item>
     <item>
       <title>布鲁克林艺术中心将捐出Palantir派对租金</title>
