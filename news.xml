@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:45:44 +0000</lastBuildDate>
     <item>
       <title>亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml</link>
@@ -31,6 +31,14 @@
       <pubDate>Wed, 09 Dec 2026 14:37:02 +0000</pubDate>
     </item>
     <item>
+      <title>充1000送200背后：谁该做预充值，谁不该被“划算”套住</title>
+      <link>https://www.huxiu.com/article/4912302.html?f=rss</link>
+      <guid isPermaLink="false">bn-7f32897a1893</guid>
+      <category>商业与金融</category>
+      <description>充1000送200背后：谁该做预充值，谁不该被“划算”套住</description>
+      <pubDate>Wed, 09 Dec 2026 16:14:05 +0000</pubDate>
+    </item>
+    <item>
       <title>汽车供应商，利润为何集体失速？</title>
       <link>https://www.huxiu.com/article/4912299.html?f=rss</link>
       <guid isPermaLink="false">bn-1a9c2ac14702</guid>
@@ -45,14 +53,6 @@
       <category>商业与金融</category>
       <description>入世25年，世界改变中国，中国改变世界</description>
       <pubDate>Wed, 09 Dec 2026 16:10:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>国际水务巨头为何接连收购中国膜企？</title>
-      <link>https://www.huxiu.com/article/4912301.html?f=rss</link>
-      <guid isPermaLink="false">bn-14ccfe18ffec</guid>
-      <category>商业与金融</category>
-      <description>国际水务巨头为何接连收购中国膜企？</description>
-      <pubDate>Wed, 09 Dec 2026 16:08:47 +0000</pubDate>
     </item>
     <item>
       <title>AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027</title>
@@ -87,6 +87,14 @@
       <pubDate>Wed, 09 Dec 2026 15:19:27 +0000</pubDate>
     </item>
     <item>
+      <title>猫粮广告镜头对准女性裙底，品牌致歉称AI生成</title>
+      <link>https://www.chinanews.com.cn/sh/2026/12-09/10745863.shtml</link>
+      <guid isPermaLink="false">bn-d91206b379c9</guid>
+      <category>新闻</category>
+      <description>猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”</description>
+      <pubDate>Wed, 09 Dec 2026 15:07:54 +0000</pubDate>
+    </item>
+    <item>
       <title>香港特区政府成立“香港五年规划督导委员会”</title>
       <link>https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml</link>
       <guid isPermaLink="false">bn-aa8162c90dd0</guid>
@@ -119,6 +127,14 @@
       <pubDate>Wed, 09 Dec 2026 15:19:00 +0000</pubDate>
     </item>
     <item>
+      <title>大象墓地罕见揭示早期人类生活</title>
+      <link>https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-afc36c8b62df</guid>
+      <category>科学</category>
+      <description>Elephant grave offers rare glimpse into life of early humans</description>
+      <pubDate>Wed, 09 Dec 2026 16:15:16 +0000</pubDate>
+    </item>
+    <item>
       <title>微小足迹发现榛睡鼠新巢穴</title>
       <link>https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-d9a8e8a907b5</guid>
@@ -135,12 +151,12 @@
       <pubDate>Wed, 09 Dec 2026 01:21:51 +0000</pubDate>
     </item>
     <item>
-      <title>树上结出的肥皂再度走红</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-d5f7e6f13e49</guid>
-      <category>科学</category>
-      <description>A resurgence for the soap that grows on trees</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:08 +0000</pubDate>
+      <title>国际水务巨头为何接连收购中国膜企？</title>
+      <link>https://www.huxiu.com/article/4912301.html?f=rss</link>
+      <guid isPermaLink="false">bn-14ccfe18ffec</guid>
+      <category>科技</category>
+      <description>国际水务巨头为何接连收购中国膜企？</description>
+      <pubDate>Wed, 09 Dec 2026 16:08:47 +0000</pubDate>
     </item>
     <item>
       <title>第一次被一句话震撼到了</title>
@@ -151,20 +167,12 @@
       <pubDate>Wed, 09 Dec 2026 16:07:20 +0000</pubDate>
     </item>
     <item>
-      <title>AgentPhone融资450万美元，给AI智能体配手机号</title>
-      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
-      <guid isPermaLink="false">bn-dce2acad49b2</guid>
+      <title>红杉支持Astrocade押注AI生成游戏，谷歌等也在布局</title>
+      <link>https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/</link>
+      <guid isPermaLink="false">bn-c2f601a9ae57</guid>
       <category>科技</category>
-      <description>AgentPhone raises $4.5M to give AI agents their own phone numbers</description>
-      <pubDate>Wed, 09 Dec 2026 15:25:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>谷歌推出Gemini迷你助手，帮你打理工作</title>
-      <link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
-      <guid isPermaLink="false">bn-b3f11b2dc030</guid>
-      <category>科技</category>
-      <description>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</description>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+      <description>Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals</description>
+      <pubDate>Wed, 09 Dec 2026 16:33:45 +0000</pubDate>
     </item>
     <item>
       <title>宾大博物馆古埃及展区大改造亮相</title>
