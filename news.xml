@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:14:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:45:09 +0000</lastBuildDate>
     <item>
       <title>亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml</link>
@@ -79,6 +79,22 @@
       <pubDate>Wed, 09 Dec 2026 10:24:25 +0000</pubDate>
     </item>
     <item>
+      <title>美联储主席：通胀水平依然过高 给美民众带来沉重负担</title>
+      <link>https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml</link>
+      <guid isPermaLink="false">bn-2e5c7ce76e52</guid>
+      <category>新闻</category>
+      <description>美联储主席：通胀水平依然过高 给美民众带来沉重负担</description>
+      <pubDate>Wed, 09 Dec 2026 22:17:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>巴西一输电塔倒塌 造成6人死亡</title>
+      <link>https://www.chinanews.com.cn/gj/2026/12-10/10745875.shtml</link>
+      <guid isPermaLink="false">bn-ca18667f6366</guid>
+      <category>新闻</category>
+      <description>巴西一输电塔倒塌 造成6人死亡</description>
+      <pubDate>Wed, 09 Dec 2026 22:12:51 +0000</pubDate>
+    </item>
+    <item>
       <title>俄法院延长涉间谍案日本记者羁押期至明年3月</title>
       <link>https://www.chinanews.com.cn/gj/2026/12-10/10745874.shtml</link>
       <guid isPermaLink="false">bn-a963d52852eb</guid>
@@ -87,20 +103,20 @@
       <pubDate>Wed, 09 Dec 2026 22:03:27 +0000</pubDate>
     </item>
     <item>
-      <title>美联储宣布加息25个基点</title>
-      <link>https://www.chinanews.com.cn/gj/2026/12-10/10745872.shtml</link>
-      <guid isPermaLink="false">bn-c012346296bd</guid>
-      <category>新闻</category>
-      <description>美联储宣布加息25个基点</description>
-      <pubDate>Wed, 09 Dec 2026 21:56:15 +0000</pubDate>
+      <title>柳内大树推出新漫画《Gaaaaaap!!!》</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606</link>
+      <guid isPermaLink="false">bn-90543bc8d11d</guid>
+      <category>动漫</category>
+      <description>Daiju Yanauchi Launches New Gaaaaaap!!! Manga</description>
+      <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>中印尼合建电动汽车电池工厂投产</title>
-      <link>https://www.chinanews.com.cn/gj/2026/12-10/10745871.shtml</link>
-      <guid isPermaLink="false">bn-9011a8aadd80</guid>
-      <category>新闻</category>
-      <description>中印尼合建电动汽车电池工厂投产</description>
-      <pubDate>Wed, 09 Dec 2026 21:54:04 +0000</pubDate>
+      <title>J-Novel Club宣布多部轻小说纸质版发售</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629</link>
+      <guid isPermaLink="false">bn-fe7ba17fec4d</guid>
+      <category>动漫</category>
+      <description>J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles</description>
+      <pubDate>Wed, 09 Dec 2026 21:30:34 +0000</pubDate>
     </item>
     <item>
       <title>纽约动画首映节将首映《新黎明》</title>
@@ -109,22 +125,6 @@
       <category>动漫</category>
       <description>L'Alliance New York's Animation First 2027 Fest Screens U.S. Premiere of A New Dawn Anime Film on February 6</description>
       <pubDate>Wed, 09 Dec 2026 18:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>魔法骑士第二季1月6日开播</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626</link>
-      <guid isPermaLink="false">bn-1cdf57db5084</guid>
-      <category>动漫</category>
-      <description>Magic Knight Rayearth Anime's 2nd Part Airs on January 6</description>
-      <pubDate>Wed, 09 Dec 2026 17:01:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>《杀手寓言》第二季主预告公开主题曲</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616</link>
-      <guid isPermaLink="false">bn-32500f992f38</guid>
-      <category>动漫</category>
-      <description>The Fable Season 2 Anime's Main Trailer Reveals Opening Theme Song</description>
-      <pubDate>Wed, 09 Dec 2026 15:02:59 +0000</pubDate>
     </item>
     <item>
       <title>大象墓地罕见揭示早期人类生活</title>
@@ -167,12 +167,12 @@
       <pubDate>Wed, 09 Dec 2026 16:07:20 +0000</pubDate>
     </item>
     <item>
-      <title>英伟达将CEO黄仁勋年薪降至1美元</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
-      <guid isPermaLink="false">bn-151246065bbc</guid>
+      <title>X前产品负责人创立信任基建初创Foil</title>
+      <link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</link>
+      <guid isPermaLink="false">bn-a0d5e8bba767</guid>
       <category>科技</category>
-      <description>Nvidia has reduced CEO Jensen Huang’s salary to $1</description>
-      <pubDate>Wed, 09 Dec 2026 21:48:56 +0000</pubDate>
+      <description>Former product chief at X launches trust infrastructure startup called Foil</description>
+      <pubDate>Wed, 09 Dec 2026 22:26:39 +0000</pubDate>
     </item>
     <item>
       <title>宾大博物馆古埃及展区大改造亮相</title>
