@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Wed, 09 Dec 2026 18:26:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:20:33 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -675,6 +675,14 @@
       <description>ChatGPT Dots 有了 @dotmail.com 邮箱</description>
       <category>人工智能</category>
       <guid>feed:fa3da593-bda5-48ff-b27e-fa001824adac</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美联储加息，2027年还要再加</title>
+      <link>https://asia.nikkei.com/economy/fed-raises-rates-sees-multiple-hikes-in-2027</link>
+      <description>美联储加息，2027年还要再加</description>
+      <category>股票与经济</category>
+      <guid>feed:4c85bd5b-9613-42d5-901a-7e1c93f73f0a</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
