@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Thu, 10 Dec 2026 04:21:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:53:17 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -707,6 +707,14 @@
       <description>金价从三周高点回落</description>
       <category>股票与经济</category>
       <guid>feed:26bbf2bb-260d-441c-a3ea-2cd8bbcdb5a7</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>博通AI芯片销售额飙升245%，再超预期</title>
+      <link>https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/</link>
+      <description>博通AI芯片销售额飙升245%，再超预期</description>
+      <category>新闻</category>
+      <guid>feed:a02ed30a-1251-4921-825a-dbc8582372a5</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
