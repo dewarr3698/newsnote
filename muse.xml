@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Thu, 10 Dec 2026 08:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:20:58 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -724,6 +724,54 @@
       <category>新闻</category>
       <guid>feed:c3174b58-5a6d-4d95-b029-1741a47e4a49</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>人民币中间价定在6.7053</title>
+      <link>https://markets.capital/article/pboc-sets-usdcny-midpoint-at-6-7053</link>
+      <description>人民币中间价定在6.7053</description>
+      <category>股票与经济</category>
+      <guid>feed:389c8eee-77b6-41e4-8699-77059d695dd3</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>核心通胀降温，金价反而下跌</title>
+      <link>https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252</link>
+      <description>核心通胀降温，金价反而下跌</description>
+      <category>新闻</category>
+      <guid>feed:ec129d26-c55c-4b29-8208-afd42b3eb261</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>港台韩新上线当天，测试称 @muse.ai 已能领</title>
+      <link>https://bricksub.com/en/guides/meta-muse-mail-guide/</link>
+      <description>港台韩新上线当天，测试称 @muse.ai 已能领</description>
+      <category>人工智能</category>
+      <guid>feed:9500cac5-22c1-4698-bda9-05c3387818e7</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>道指跌超1000点，通胀仍高</title>
+      <link>https://asia.nikkei.com/business/markets/dow-drops-1-000-points-after-inflation-stays-high-in-latest-data</link>
+      <description>道指跌超1000点，通胀仍高</description>
+      <category>新闻</category>
+      <guid>feed:6ef59c34-9591-44b7-89cd-310c228d4b93</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>CPI符合预期，金价仍跌至3770美元附近</title>
+      <link>https://fxsable.com/blog/gold-us-cpi-november-2026/</link>
+      <description>CPI符合预期，金价仍跌至3770美元附近</description>
+      <category>股票与经济</category>
+      <guid>feed:02b0cd74-9c90-4aa7-88c1-7d6132e53197</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Nscale 的 Anthropic 数据中心暂停建设</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <description>Nscale 的 Anthropic 数据中心暂停建设</description>
+      <category>人工智能</category>
+      <guid>feed:c437a2b2-a2f2-49c0-8505-d0058103a5f0</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
