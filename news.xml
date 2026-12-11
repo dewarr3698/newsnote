@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:44:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:14:43 +0000</lastBuildDate>
     <item>
       <title>A股多个指数样本调整 新经济权重抬升</title>
       <link>https://www.chinanews.com.cn/cj/2026/12-11/10746786.shtml</link>
@@ -31,6 +31,14 @@
       <pubDate>Fri, 11 Dec 2026 03:44:42 +0000</pubDate>
     </item>
     <item>
+      <title>人类世到底算不算新纪元？地质学家还在吵个不休</title>
+      <link>https://www.huxiu.com/article/4912711.html?f=rss</link>
+      <guid isPermaLink="false">bn-f8da9d9517e7</guid>
+      <category>商业与金融</category>
+      <description>人类世到底算不算新纪元？地质学家还在吵个不休</description>
+      <pubDate>Fri, 11 Dec 2026 04:50:40 +0000</pubDate>
+    </item>
+    <item>
       <title>阿莫迪当选“时代”唯一年度人物</title>
       <link>https://www.huxiu.com/article/4912704.html?f=rss</link>
       <guid isPermaLink="false">bn-1daa872f75dc</guid>
@@ -45,14 +53,6 @@
       <category>商业与金融</category>
       <description>我叫墨索里尼，但我只想好好踢球</description>
       <pubDate>Fri, 11 Dec 2026 04:19:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>红海内卷之下，商业航天还要不要星辰大海？</title>
-      <link>https://www.huxiu.com/article/4912701.html?f=rss</link>
-      <guid isPermaLink="false">bn-ac9078dc3073</guid>
-      <category>商业与金融</category>
-      <description>红海内卷之下，商业航天还要不要星辰大海？</description>
-      <pubDate>Fri, 11 Dec 2026 04:15:24 +0000</pubDate>
     </item>
     <item>
       <title>21位AI一线大牛在北京分享的年度认知，已被300万人围观</title>
@@ -71,28 +71,44 @@
       <pubDate>Thu, 10 Dec 2026 09:09:23 +0000</pubDate>
     </item>
     <item>
-      <title>中国科研团队探索塑料“负碳”回收新路径</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-11/10746784.shtml</link>
-      <guid isPermaLink="false">bn-411c3c12065e</guid>
-      <category>新闻</category>
-      <description>中国科研团队探索塑料“负碳”回收新路径</description>
-      <pubDate>Fri, 11 Dec 2026 04:30:44 +0000</pubDate>
+      <title>国产触觉灵巧操作模型全栈开源，四大榜单登顶</title>
+      <link>https://www.qbitai.com/2026/12/516393.html</link>
+      <guid isPermaLink="false">bn-fd74f962158c</guid>
+      <category>人工智能</category>
+      <description>四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2</description>
+      <pubDate>Thu, 10 Dec 2026 08:54:39 +0000</pubDate>
     </item>
     <item>
-      <title>第十六届中国航展迎来首个公众开放日 兵器馆内“顶流”人气旺</title>
-      <link>https://www.chinanews.com.cn/gn/2026/12-11/10746785.shtml</link>
-      <guid isPermaLink="false">bn-6146c9eddd5e</guid>
+      <title>（走进中国乡村）千年橘乡丰收 台州涌泉拉长产业链致富</title>
+      <link>https://www.chinanews.com.cn/sh/2026/12-11/10746790.shtml</link>
+      <guid isPermaLink="false">bn-6c4a4234798a</guid>
       <category>新闻</category>
-      <description>第十六届中国航展迎来首个公众开放日 兵器馆内“顶流”人气旺</description>
-      <pubDate>Fri, 11 Dec 2026 04:19:44 +0000</pubDate>
+      <description>（走进中国乡村）千年橘乡丰收 台州涌泉拉长产业链致富</description>
+      <pubDate>Fri, 11 Dec 2026 04:49:23 +0000</pubDate>
     </item>
     <item>
-      <title>15岁小将周苡竹单板U池世界杯首秀即夺冠</title>
-      <link>https://www.chinanews.com.cn/ty/2026/12-11/10746783.shtml</link>
-      <guid isPermaLink="false">bn-3f8da3e00ab4</guid>
+      <title>（走进中国乡村）“最佳旅游乡村”安徽西溪南：湿地会轮休 流量能共享</title>
+      <link>https://www.chinanews.com.cn/sh/2026/12-11/10746788.shtml</link>
+      <guid isPermaLink="false">bn-25d307cec567</guid>
       <category>新闻</category>
-      <description>15岁小将周苡竹单板U池世界杯首秀即夺冠</description>
-      <pubDate>Fri, 11 Dec 2026 04:11:01 +0000</pubDate>
+      <description>（走进中国乡村）“最佳旅游乡村”安徽西溪南：湿地会轮休 流量能共享</description>
+      <pubDate>Fri, 11 Dec 2026 04:48:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制</title>
+      <link>https://www.chinanews.com.cn/sh/2026/12-11/10746789.shtml</link>
+      <guid isPermaLink="false">bn-3e5b1fc91f4a</guid>
+      <category>新闻</category>
+      <description>浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制</description>
+      <pubDate>Fri, 11 Dec 2026 04:39:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>卡普空公布《逆转裁判：新篇章》</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685</link>
+      <guid isPermaLink="false">bn-10e5229f39a6</guid>
+      <category>动漫</category>
+      <description>Capcom Reveals Ace Attorney: Next Chapter Game</description>
+      <pubDate>Fri, 11 Dec 2026 05:01:01 +0000</pubDate>
     </item>
     <item>
       <title>生化危机动画选集公布，MAPPA等三家工作室参与制作</title>
@@ -109,14 +125,6 @@
       <category>动漫</category>
       <description>The Fake Alchemist Anime Reveals Visuals, 2027 Debut</description>
       <pubDate>Fri, 11 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>卡普空公布《丧尸围城》系列新作</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-10/capcom-reveals-dead-rising-wreckoning-game/.244670</link>
-      <guid isPermaLink="false">bn-a53052632925</guid>
-      <category>动漫</category>
-      <description>Capcom Reveals Dead Rising Wreckoning Game</description>
-      <pubDate>Fri, 11 Dec 2026 02:20:47 +0000</pubDate>
     </item>
     <item>
       <title>BBC《走近科学》：本周科学热点</title>
@@ -143,6 +151,14 @@
       <pubDate>Thu, 10 Dec 2026 11:22:42 +0000</pubDate>
     </item>
     <item>
+      <title>红海内卷之下，商业航天还要不要星辰大海？</title>
+      <link>https://www.huxiu.com/article/4912701.html?f=rss</link>
+      <guid isPermaLink="false">bn-ac9078dc3073</guid>
+      <category>科技</category>
+      <description>红海内卷之下，商业航天还要不要星辰大海？</description>
+      <pubDate>Fri, 11 Dec 2026 04:15:24 +0000</pubDate>
+    </item>
+    <item>
       <title>DroidDeck：手机玩3A 的时代，终于到来</title>
       <link>https://www.huxiu.com/article/4912700.html?f=rss</link>
       <guid isPermaLink="false">bn-9f2f17ec2131</guid>
@@ -157,14 +173,6 @@
       <category>科技</category>
       <description>鱼油一瓶贵了100元，厄尔尼诺把小鱼怎么了？</description>
       <pubDate>Fri, 11 Dec 2026 04:09:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>科研实验室里的机器人学徒</title>
-      <link>https://www.huxiu.com/article/4912698.html?f=rss</link>
-      <guid isPermaLink="false">bn-33600694aabf</guid>
-      <category>科技</category>
-      <description>科研实验室里的机器人学徒</description>
-      <pubDate>Fri, 11 Dec 2026 04:07:25 +0000</pubDate>
     </item>
     <item>
       <title>西蒙·巴克利获2026年特纳奖</title>
