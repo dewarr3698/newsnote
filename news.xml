@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:34:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:14:35 +0000</lastBuildDate>
     <item>
       <title>海外观察：美国服务员说衰退已到，数据却没跟上</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-12.md</link>
@@ -13,14 +13,6 @@
       <category>新闻</category>
       <description>美国服务员说衰退已到，数据却没跟上</description>
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我试着用10周把生理年龄降10岁</title>
-      <link>https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-ff063bb10151</guid>
-      <category>新闻</category>
-      <description>I tried to lower my biological age by 10 years in 10 weeks - here's how</description>
-      <pubDate>Sat, 12 Dec 2026 02:03:00 +0000</pubDate>
     </item>
     <item>
       <title>IMF批准12亿美元贷款援助巴基斯坦</title>
@@ -31,36 +23,20 @@
       <pubDate>Sat, 12 Dec 2026 01:21:50 +0000</pubDate>
     </item>
     <item>
+      <title>清真寺枪击嫌疑人曾是安静的高中摔跤手</title>
+      <link>https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html</link>
+      <guid isPermaLink="false">bn-756cc933b5a9</guid>
+      <category>新闻</category>
+      <description>What We Know About the Suspect in the Mosque Shooting</description>
+      <pubDate>Sat, 12 Dec 2026 03:50:51 +0000</pubDate>
+    </item>
+    <item>
       <title>美国新审批法将催生更多电线与管道</title>
       <link>https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html</link>
       <guid isPermaLink="false">bn-5dcafa6779a7</guid>
       <category>股票与经济</category>
       <description>New Permitting Law Will Lead to More Power Lines and Pipelines</description>
       <pubDate>Sat, 12 Dec 2026 01:42:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>清真寺枪击嫌疑人曾是安静的高中摔跤手</title>
-      <link>https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html</link>
-      <guid isPermaLink="false">bn-756cc933b5a9</guid>
-      <category>新闻</category>
-      <description>Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler</description>
-      <pubDate>Sat, 12 Dec 2026 01:33:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>世界经济论坛：如何避开AI 的知识债务陷阱</title>
-      <link>https://www.huxiu.com/article/4912913.html?f=rss</link>
-      <guid isPermaLink="false">bn-749adcf46c0f</guid>
-      <category>商业与金融</category>
-      <description>世界经济论坛：如何避开AI 的知识债务陷阱</description>
-      <pubDate>Sat, 12 Dec 2026 02:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>谁来传承1937年的记忆？</title>
-      <link>https://www.huxiu.com/article/4912927.html?f=rss</link>
-      <guid isPermaLink="false">bn-e46b1c11e29e</guid>
-      <category>商业与金融</category>
-      <description>谁来传承1937年的记忆？</description>
-      <pubDate>Sat, 12 Dec 2026 02:10:37 +0000</pubDate>
     </item>
     <item>
       <title>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</title>
