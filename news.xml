@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:14:41 +0000</lastBuildDate>
     <item>
       <title>海外观察：美国服务员说衰退已到，数据却没跟上</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-12.md</link>
@@ -13,14 +13,6 @@
       <category>新闻</category>
       <description>美国服务员说衰退已到，数据却没跟上</description>
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>IMF批准12亿美元贷款援助巴基斯坦</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances</link>
-      <guid isPermaLink="false">bn-edbdf4686532</guid>
-      <category>股票与经济</category>
-      <description>IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances</description>
-      <pubDate>Sat, 12 Dec 2026 01:21:50 +0000</pubDate>
     </item>
     <item>
       <title>清真寺枪击嫌疑人曾是安静的高中摔跤手</title>
@@ -55,20 +47,20 @@
       <pubDate>Fri, 11 Dec 2026 23:01:13 +0000</pubDate>
     </item>
     <item>
-      <title>琼斯与斯皮尔斯酝酿35年的喜剧首曝</title>
-      <link>https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-bff451eb92c6</guid>
-      <category>艺术</category>
-      <description>First look at Ruth Jones and Steve Speirs comedy '35 years in the making'</description>
-      <pubDate>Fri, 11 Dec 2026 18:08:17 +0000</pubDate>
-    </item>
-    <item>
       <title>瑞安航空数据泄露，波及五十万乘客</title>
       <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
       <category>科技</category>
       <description>Ryanair reports data breach, affecting half a million passengers</description>
       <pubDate>Sat, 12 Dec 2026 00:28:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>琼斯与斯皮尔斯酝酿35年的喜剧首曝</title>
+      <link>https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-bff451eb92c6</guid>
+      <category>艺术</category>
+      <description>First look at Ruth Jones and Steve Speirs comedy '35 years in the making'</description>
+      <pubDate>Fri, 11 Dec 2026 18:08:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
