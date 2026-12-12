@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sat, 12 Dec 2026 02:16:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:45:07 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -827,6 +827,14 @@
       <description>纳指和标普周五反弹</description>
       <category>新闻</category>
       <guid>feed:94e75af3-7aa7-4906-9bae-1aa143c10068</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>德州动用应急基金买入5亿美元金条</title>
+      <link>https://www.moneycontrol.com/news/business/texas-buys-500-million-of-gold-bars-with-rainy-day-fund-14101306.html</link>
+      <description>德州动用应急基金买入5亿美元金条</description>
+      <category>股票与经济</category>
+      <guid>feed:677d5de6-cdd7-43cf-a6ef-14949d83c627</guid>
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
