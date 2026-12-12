@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:14:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:34:06 +0000</lastBuildDate>
+    <item>
+      <title>海外观察：美国服务员说衰退已到，数据却没跟上</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-12.md</link>
+      <guid isPermaLink="false">bn-7c18b2bbaa28</guid>
+      <category>新闻</category>
+      <description>美国服务员说衰退已到，数据却没跟上</description>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>我试着用10周把生理年龄降10岁</title>
       <link>https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -63,14 +71,6 @@
       <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
     </item>
     <item>
-      <title>瑞安航空数据泄露，波及五十万乘客</title>
-      <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
-      <category>科技</category>
-      <description>Ryanair reports data breach, affecting half a million passengers</description>
-      <pubDate>Sat, 12 Dec 2026 00:28:04 +0000</pubDate>
-    </item>
-    <item>
       <title>稀有蝙蝠获26万英镑栖息地翻修保护</title>
       <link>https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-4652ccbe00ff</guid>
@@ -85,6 +85,14 @@
       <category>艺术</category>
       <description>First look at Ruth Jones and Steve Speirs comedy '35 years in the making'</description>
       <pubDate>Fri, 11 Dec 2026 18:08:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>瑞安航空数据泄露，波及五十万乘客</title>
+      <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
+      <category>科技</category>
+      <description>Ryanair reports data breach, affecting half a million passengers</description>
+      <pubDate>Sat, 12 Dec 2026 00:28:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
