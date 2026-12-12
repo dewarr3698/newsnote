@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:44:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:54:31 +0000</lastBuildDate>
+    <item>
+      <title>AI或带来前所未有的收入不平等</title>
+      <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
+      <guid isPermaLink="false">bn-43cc46385e18</guid>
+      <category>股票与经济</category>
+      <description>AI is about to bestow income inequality we’ve never seen before</description>
+      <pubDate>Fri, 11 Dec 2026 11:00:04 +0000</pubDate>
+    </item>
     <item>
       <title>瑞安航空数据泄露，波及五十万乘客</title>
       <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -15,20 +23,20 @@
       <pubDate>Sat, 12 Dec 2026 00:28:04 +0000</pubDate>
     </item>
     <item>
-      <title>黄仁勋不清楚自己有没有安全许可？</title>
-      <link>https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-569f924ae073</guid>
+      <title>美国新审批法将催生更多电线与管道</title>
+      <link>https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html</link>
+      <guid isPermaLink="false">bn-5dcafa6779a7</guid>
       <category>股票与经济</category>
-      <description>Jensen Huang was unsure if he had security clearance. How is that possible?</description>
-      <pubDate>Fri, 11 Dec 2026 21:49:15 +0000</pubDate>
+      <description>New Permitting Law Will Lead to More Power Lines and Pipelines</description>
+      <pubDate>Sat, 12 Dec 2026 01:42:15 +0000</pubDate>
     </item>
     <item>
-      <title>英国部分地区油价每升贵出12便士</title>
-      <link>https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-c10f545a6aae</guid>
-      <category>股票与经济</category>
-      <description>Drivers charged up to 12p more per litre for petrol in 'blackspots'</description>
-      <pubDate>Fri, 11 Dec 2026 13:47:05 +0000</pubDate>
+      <title>一场直播卖六亿，“女装界泡泡玛特”成新顶流</title>
+      <link>https://www.huxiu.com/article/4912922.html?f=rss</link>
+      <guid isPermaLink="false">bn-c52f31110394</guid>
+      <category>商业与金融</category>
+      <description>一场直播卖六亿，“女装界泡泡玛特”成新顶流</description>
+      <pubDate>Sat, 12 Dec 2026 01:43:22 +0000</pubDate>
     </item>
     <item>
       <title>什么叫舱门卡死打不开？</title>
@@ -45,14 +53,6 @@
       <category>商业与金融</category>
       <description>当减重变成长期治疗，谁来支付这张账单？</description>
       <pubDate>Sat, 12 Dec 2026 00:46:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>美妆的“战国时刻”：还在抄作业的品牌将面临淘汰</title>
-      <link>https://www.huxiu.com/article/4912912.html?f=rss</link>
-      <guid isPermaLink="false">bn-8e37ffeacbed</guid>
-      <category>商业与金融</category>
-      <description>美妆的“战国时刻”：还在抄作业的品牌将面临淘汰</description>
-      <pubDate>Sat, 12 Dec 2026 00:31:38 +0000</pubDate>
     </item>
     <item>
       <title>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的</title>
@@ -79,28 +79,28 @@
       <pubDate>Fri, 11 Dec 2026 10:59:39 +0000</pubDate>
     </item>
     <item>
-      <title>密尔沃基清真寺遇袭，一人死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-aa10e84e6671</guid>
+      <title>紐約地鐵有多少罪案？</title>
+      <link>https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-aaaf43b94c1d</guid>
       <category>新闻</category>
-      <description>One person killed in 'targeted attack on Muslim community' at Milwaukee mosque</description>
-      <pubDate>Sat, 12 Dec 2026 01:25:30 +0000</pubDate>
+      <description>紐約地鐵有多少罪案？</description>
+      <pubDate>Fri, 11 Dec 2026 13:49:05 +0000</pubDate>
     </item>
     <item>
-      <title>英国部长被敦促整顿养生保健行业</title>
-      <link>https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-5eef5e64f27f</guid>
+      <title>中央經濟工作會議定調2027：就業躍升為最大關切</title>
+      <link>https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-2ffad98512bb</guid>
       <category>新闻</category>
-      <description>Ministers urged to 'get a grip' on wellness industry</description>
-      <pubDate>Sat, 12 Dec 2026 01:24:32 +0000</pubDate>
+      <description>中央經濟工作會議定調2027：就業躍升為最大關切</description>
+      <pubDate>Fri, 11 Dec 2026 11:19:33 +0000</pubDate>
     </item>
     <item>
-      <title>英国迎来异常暖冬，气温或达17度</title>
-      <link>https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-c7cadbdc1e7c</guid>
+      <title>「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間</title>
+      <link>https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-8b78c84c1914</guid>
       <category>新闻</category>
-      <description>Temperatures could reach 17C as exceptionally mild weather heads for the UK</description>
-      <pubDate>Sat, 12 Dec 2026 01:03:27 +0000</pubDate>
+      <description>「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間</description>
+      <pubDate>Fri, 11 Dec 2026 09:01:26 +0000</pubDate>
     </item>
     <item>
       <title>北美动漫漫画12月6日至12日新发一览</title>
@@ -151,6 +151,14 @@
       <pubDate>Fri, 11 Dec 2026 09:28:48 +0000</pubDate>
     </item>
     <item>
+      <title>美妆的“战国时刻”：还在抄作业的品牌将面临淘汰</title>
+      <link>https://www.huxiu.com/article/4912912.html?f=rss</link>
+      <guid isPermaLink="false">bn-8e37ffeacbed</guid>
+      <category>科技</category>
+      <description>美妆的“战国时刻”：还在抄作业的品牌将面临淘汰</description>
+      <pubDate>Sat, 12 Dec 2026 00:31:38 +0000</pubDate>
+    </item>
+    <item>
       <title>强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年</title>
       <link>https://www.huxiu.com/article/4912911.html?f=rss</link>
       <guid isPermaLink="false">bn-73e2690642bd</guid>
@@ -165,14 +173,6 @@
       <category>科技</category>
       <description>创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？</description>
       <pubDate>Sat, 12 Dec 2026 00:07:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>微信小微的真问题是还没有找到真需求</title>
-      <link>https://www.huxiu.com/article/4912907.html?f=rss</link>
-      <guid isPermaLink="false">bn-a4ce5c95a99a</guid>
-      <category>科技</category>
-      <description>微信小微的真问题是还没有找到真需求</description>
-      <pubDate>Fri, 11 Dec 2026 23:11:26 +0000</pubDate>
     </item>
     <item>
       <title>慈善法审查值得肯定，但难影响帕特农大理石</title>
