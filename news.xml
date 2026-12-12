@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:16:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:27:21 +0000</lastBuildDate>
+    <item>
+      <title>我试着用10周把生理年龄降10岁</title>
+      <link>https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-ff063bb10151</guid>
+      <category>新闻</category>
+      <description>I tried to lower my biological age by 10 years in 10 weeks - here's how</description>
+      <pubDate>Sat, 12 Dec 2026 02:03:00 +0000</pubDate>
+    </item>
     <item>
       <title>IMF批准12亿美元贷款援助巴基斯坦</title>
       <link>https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances</link>
@@ -23,12 +31,20 @@
       <pubDate>Sat, 12 Dec 2026 01:42:15 +0000</pubDate>
     </item>
     <item>
-      <title>莫迪出访谋求重大贸易协议</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on</link>
-      <guid isPermaLink="false">bn-27a7c458f347</guid>
-      <category>股票与经济</category>
-      <description>Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On</description>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+      <title>清真寺枪击嫌疑人曾是安静的高中摔跤手</title>
+      <link>https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html</link>
+      <guid isPermaLink="false">bn-756cc933b5a9</guid>
+      <category>新闻</category>
+      <description>Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler</description>
+      <pubDate>Sat, 12 Dec 2026 01:33:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>世界经济论坛：如何避开AI 的知识债务陷阱</title>
+      <link>https://www.huxiu.com/article/4912913.html?f=rss</link>
+      <guid isPermaLink="false">bn-749adcf46c0f</guid>
+      <category>商业与金融</category>
+      <description>世界经济论坛：如何避开AI 的知识债务陷阱</description>
+      <pubDate>Sat, 12 Dec 2026 02:19:00 +0000</pubDate>
     </item>
     <item>
       <title>谁来传承1937年的记忆？</title>
@@ -39,116 +55,12 @@
       <pubDate>Sat, 12 Dec 2026 02:10:37 +0000</pubDate>
     </item>
     <item>
-      <title>被挤压的中腰部茶饮：坚守已是胜利</title>
-      <link>https://www.huxiu.com/article/4912925.html?f=rss</link>
-      <guid isPermaLink="false">bn-417a065c7933</guid>
-      <category>商业与金融</category>
-      <description>被挤压的中腰部茶饮：坚守已是胜利</description>
-      <pubDate>Sat, 12 Dec 2026 01:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>梁杰财与吴继明</title>
-      <link>https://www.huxiu.com/article/4912901.html?f=rss</link>
-      <guid isPermaLink="false">bn-470ba461c8cd</guid>
-      <category>商业与金融</category>
-      <description>梁杰财与吴继明</description>
-      <pubDate>Sat, 12 Dec 2026 01:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的</title>
-      <link>https://www.qbitai.com/2026/12/516661.html</link>
-      <guid isPermaLink="false">bn-d857315e05b9</guid>
+      <title>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</title>
+      <link>https://www.qbitai.com/2026/12/516554.html</link>
+      <guid isPermaLink="false">bn-51d5108110b9</guid>
       <category>人工智能</category>
-      <description>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的</description>
-      <pubDate>Fri, 11 Dec 2026 14:12:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜</title>
-      <link>https://www.qbitai.com/2026/12/516571.html</link>
-      <guid isPermaLink="false">bn-c7cf57931213</guid>
-      <category>人工智能</category>
-      <description>刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜</description>
-      <pubDate>Fri, 11 Dec 2026 13:53:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>MiniMax还有高手！内部模型MIM，今起向科研机构分级开放</title>
-      <link>https://www.qbitai.com/2026/12/516558.html</link>
-      <guid isPermaLink="false">bn-141e939dbc39</guid>
-      <category>人工智能</category>
-      <description>MiniMax还有高手！内部模型MIM，今起向科研机构分级开放</description>
-      <pubDate>Fri, 11 Dec 2026 10:59:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>清真寺枪击嫌疑人曾是安静的高中摔跤手</title>
-      <link>https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html</link>
-      <guid isPermaLink="false">bn-756cc933b5a9</guid>
-      <category>新闻</category>
-      <description>Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler</description>
-      <pubDate>Sat, 12 Dec 2026 01:33:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>我试着用10周把生理年龄降10岁</title>
-      <link>https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-ff063bb10151</guid>
-      <category>新闻</category>
-      <description>I tried to lower my biological age by 10 years in 10 weeks - here's how</description>
-      <pubDate>Sat, 12 Dec 2026 02:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>地铁袭击案少女继续被羁押</title>
-      <link>https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html</link>
-      <guid isPermaLink="false">bn-2a4fdaa78100</guid>
-      <category>新闻</category>
-      <description>Judge Keeps Teen Girl Charged in Subway Attack in Custody</description>
-      <pubDate>Sat, 12 Dec 2026 01:21:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>北美动漫漫画12月6日至12日新发一览</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568</link>
-      <guid isPermaLink="false">bn-df471a0b8fe5</guid>
-      <category>动漫</category>
-      <description>North American Anime, Manga Releases, December 6-12</description>
-      <pubDate>Fri, 11 Dec 2026 22:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>《魔法少女小圆》新剧场版1月9日洛杉矶首映</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705</link>
-      <guid isPermaLink="false">bn-c000e0fe2256</guid>
-      <category>动漫</category>
-      <description>Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9</description>
-      <pubDate>Fri, 11 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>《魔法使之夜》剧场版公布英文配音预告与阵容</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704</link>
-      <guid isPermaLink="false">bn-9a48c3d434a5</guid>
-      <category>动漫</category>
-      <description>Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast</description>
-      <pubDate>Fri, 11 Dec 2026 19:15:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>稀有蝙蝠获26万英镑栖息地翻修保护</title>
-      <link>https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4652ccbe00ff</guid>
-      <category>科学</category>
-      <description>Rare bats get £260k home renovation to protect species</description>
-      <pubDate>Fri, 11 Dec 2026 23:01:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>双子座流星雨极大期能遇上晴空吗？</title>
-      <link>https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-aed6a4f2b2cd</guid>
-      <category>科学</category>
-      <description>Will there be clear skies for the peak of the Geminid meteor shower?</description>
-      <pubDate>Fri, 11 Dec 2026 17:06:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>河岸志愿者拔除入侵植物称极有满足感</title>
-      <link>https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-1868b6f8237f</guid>
-      <category>科学</category>
-      <description>Riverbank hero finds pulling up invasive plants 'extremely satisfying'</description>
-      <pubDate>Fri, 11 Dec 2026 09:28:48 +0000</pubDate>
+      <description>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</description>
+      <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
     </item>
     <item>
       <title>瑞安航空数据泄露，波及五十万乘客</title>
@@ -159,12 +71,12 @@
       <pubDate>Sat, 12 Dec 2026 00:28:04 +0000</pubDate>
     </item>
     <item>
-      <title>黄仁勋不清楚自己有没有安全许可？</title>
-      <link>https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-569f924ae073</guid>
-      <category>科技</category>
-      <description>Jensen Huang was unsure if he had security clearance. How is that possible?</description>
-      <pubDate>Fri, 11 Dec 2026 21:49:15 +0000</pubDate>
+      <title>稀有蝙蝠获26万英镑栖息地翻修保护</title>
+      <link>https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4652ccbe00ff</guid>
+      <category>科学</category>
+      <description>Rare bats get £260k home renovation to protect species</description>
+      <pubDate>Fri, 11 Dec 2026 23:01:13 +0000</pubDate>
     </item>
     <item>
       <title>琼斯与斯皮尔斯酝酿35年的喜剧首曝</title>
@@ -173,22 +85,6 @@
       <category>艺术</category>
       <description>First look at Ruth Jones and Steve Speirs comedy '35 years in the making'</description>
       <pubDate>Fri, 11 Dec 2026 18:08:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>亨尼福德：霍姆斯离世如失亲人</title>
-      <link>https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4c6c4359c1eb</guid>
-      <category>艺术</category>
-      <description>Eamonn Holmes death like losing a member of my family, says Hunniford</description>
-      <pubDate>Fri, 11 Dec 2026 17:07:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>《美国派》背后的真实含义</title>
-      <link>https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-99060cc0d915</guid>
-      <category>艺术</category>
-      <description>God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie</description>
-      <pubDate>Fri, 11 Dec 2026 14:55:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
