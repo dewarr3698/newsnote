@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:14:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:15:02 +0000</lastBuildDate>
     <item>
       <title>海外观察：美国服务员说衰退已到，数据却没跟上</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-12.md</link>
@@ -15,12 +15,12 @@
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>美国新审批法将催生更多电线与管道</title>
-      <link>https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html</link>
-      <guid isPermaLink="false">bn-5dcafa6779a7</guid>
-      <category>股票与经济</category>
-      <description>New Permitting Law Will Lead to More Power Lines and Pipelines</description>
-      <pubDate>Sat, 12 Dec 2026 01:42:15 +0000</pubDate>
+      <title>瑞安航空数据泄露，波及五十万乘客</title>
+      <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
+      <category>科技</category>
+      <description>Ryanair and Jet2 hit by data breach on 575,000 passengers</description>
+      <pubDate>Sat, 12 Dec 2026 07:37:42 +0000</pubDate>
     </item>
     <item>
       <title>稀有蝙蝠获26万英镑栖息地翻修保护</title>
@@ -37,22 +37,6 @@
       <category>人工智能</category>
       <description>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</description>
       <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>瑞安航空数据泄露，波及五十万乘客</title>
-      <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
-      <category>科技</category>
-      <description>Ryanair and Jet2 hit by data breach on 575,000 passengers</description>
-      <pubDate>Sat, 12 Dec 2026 07:37:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>琼斯与斯皮尔斯酝酿35年的喜剧首曝</title>
-      <link>https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-bff451eb92c6</guid>
-      <category>艺术</category>
-      <description>First look at Ruth Jones and Steve Speirs comedy '35 years in the making'</description>
-      <pubDate>Fri, 11 Dec 2026 18:08:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
