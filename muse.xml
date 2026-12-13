@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sun, 13 Dec 2026 04:17:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:16:39 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -923,6 +923,14 @@
       <description>Cloudflare 免费档不用买服务器也能跑全栈</description>
       <category>新闻</category>
       <guid>feed:3d3548df-78de-4fc5-9c53-279a6ea617ae</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Alist-TV 把 AList 核心装进了电视盒子</title>
+      <link>https://alistgo.com/guide/install/android-tv.html</link>
+      <description>Alist-TV 把 AList 核心装进了电视盒子</description>
+      <category>新闻</category>
+      <guid>feed:e4771d7b-a6c9-4a19-af97-d5dbdbdd2bd3</guid>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
