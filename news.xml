@@ -5,15 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:15:18 +0000</lastBuildDate>
-    <item>
-      <title>一座跟不上时代的电网</title>
-      <link>https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html</link>
-      <guid isPermaLink="false">bn-4de51fe17542</guid>
-      <category>股票与经济</category>
-      <description>The Electrical Grid That Couldn’t Stay Current</description>
-      <pubDate>Sat, 12 Dec 2026 21:22:22 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 10:15:29 +0000</lastBuildDate>
     <item>
       <title>22英镑鸽子帽折射英国博物馆新变化</title>
       <link>https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss</link>
@@ -23,20 +15,20 @@
       <pubDate>Sun, 13 Dec 2026 00:03:30 +0000</pubDate>
     </item>
     <item>
-      <title>Lacey Turner因伤退出《Strictly》</title>
-      <link>https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-2dd91a42e3e3</guid>
-      <category>艺术</category>
-      <description>Lacey Turner forced to withdraw from Strictly after injury</description>
-      <pubDate>Sat, 12 Dec 2026 21:06:55 +0000</pubDate>
-    </item>
-    <item>
       <title>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</title>
       <link>https://www.qbitai.com/2026/12/516713.html</link>
       <guid isPermaLink="false">bn-1f0b40ac3e39</guid>
       <category>人工智能</category>
       <description>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</description>
       <pubDate>Sat, 12 Dec 2026 04:21:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lacey Turner因伤退出《Strictly》</title>
+      <link>https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-2dd91a42e3e3</guid>
+      <category>艺术</category>
+      <description>Lacey Turner forced to withdraw from Strictly after injury</description>
+      <pubDate>Sat, 12 Dec 2026 21:06:55 +0000</pubDate>
     </item>
     <item>
       <title>Qwen-SVG离大谱，连声音都能Coding了</title>
