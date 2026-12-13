@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sat, 12 Dec 2026 10:15:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:18:02 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -860,6 +860,54 @@
       <category>新闻</category>
       <guid>feed:b411de97-0c12-43b9-9934-9661d3063ea0</guid>
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>丹麦监管机构下令网红删光孩子照片</title>
+      <link>https://phototradewire.com/articles/danish-regulator-orders-influencers-to-purge-kids-photos</link>
+      <description>丹麦监管机构下令网红删光孩子照片</description>
+      <category>新闻</category>
+      <guid>feed:9f518d84-a804-4e5f-8dff-ed2ae428e33b</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>算家云 RTX 4090 青春版标到 1.24 元/卡时</title>
+      <link>https://suanjiayun.com/news/6b1a6beb93c87166c0afcb30</link>
+      <description>算家云 RTX 4090 青春版标到 1.24 元/卡时</description>
+      <category>新闻</category>
+      <guid>feed:be806ecf-19a3-457b-b717-a94e85d33692</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 已在 GitHub Copilot 上线</title>
+      <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
+      <description>GPT-6.3 Astra 已在 GitHub Copilot 上线</description>
+      <category>新闻</category>
+      <guid>feed:45c3065d-ae01-4521-ad7b-b7b2ca4b11cb</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>iOS 27.3 预计周一12月14日发布</title>
+      <link>https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/</link>
+      <description>iOS 27.3 预计周一12月14日发布</description>
+      <category>新闻</category>
+      <guid>feed:30dc5994-efa1-4a72-8009-5913cc347348</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>泉州未来一周多阴雨，今明两天先下一轮</title>
+      <link>https://feng.ifeng.com/c/8ynFf9vcDMu</link>
+      <description>泉州未来一周多阴雨，今明两天先下一轮</description>
+      <category>新闻</category>
+      <guid>feed:aa80b0f4-8683-439f-bd6c-8ef65ee7ab24</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>工程师做出靠弹性波思考的机械计算机</title>
+      <link>https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive</link>
+      <description>工程师做出靠弹性波思考的机械计算机</description>
+      <category>新闻</category>
+      <guid>feed:6b45e57a-d382-435c-aebd-8959c2473ad6</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
