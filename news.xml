@@ -5,38 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:15:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:15:39 +0000</lastBuildDate>
     <item>
-      <title>海外观察：美国服务员说衰退已到，数据却没跟上</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-12.md</link>
-      <guid isPermaLink="false">bn-7c18b2bbaa28</guid>
+      <title>22英镑鸽子帽折射英国博物馆新变化</title>
+      <link>https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-25f248d78729</guid>
       <category>新闻</category>
-      <description>美国服务员说衰退已到，数据却没跟上</description>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+      <description>A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'</description>
+      <pubDate>Sun, 13 Dec 2026 00:03:30 +0000</pubDate>
     </item>
     <item>
-      <title>瑞安航空数据泄露，波及五十万乘客</title>
-      <link>https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-e8e0c96d4ee7</guid>
-      <category>科技</category>
-      <description>Ryanair and Jet2 hit by data breach on 575,000 passengers</description>
-      <pubDate>Sat, 12 Dec 2026 07:37:42 +0000</pubDate>
+      <title>遇害厨师蔡良杰家人呼吁团结，美国多地悼念</title>
+      <link>https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-02ecface52ef</guid>
+      <category>新闻</category>
+      <description>Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US</description>
+      <pubDate>Sun, 13 Dec 2026 00:13:23 +0000</pubDate>
     </item>
     <item>
-      <title>稀有蝙蝠获26万英镑栖息地翻修保护</title>
-      <link>https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4652ccbe00ff</guid>
-      <category>科学</category>
-      <description>Rare bats get £260,000 home renovation to protect species</description>
-      <pubDate>Sat, 12 Dec 2026 07:12:44 +0000</pubDate>
+      <title>2027：从狂热叙事到向残酷现实的回归</title>
+      <link>https://www.huxiu.com/article/4913058.html?f=rss</link>
+      <guid isPermaLink="false">bn-77936115a961</guid>
+      <category>商业与金融</category>
+      <description>2027：从狂热叙事到向残酷现实的回归</description>
+      <pubDate>Sat, 12 Dec 2026 23:41:39 +0000</pubDate>
     </item>
     <item>
-      <title>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</title>
-      <link>https://www.qbitai.com/2026/12/516554.html</link>
-      <guid isPermaLink="false">bn-51d5108110b9</guid>
+      <title>一座跟不上时代的电网</title>
+      <link>https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html</link>
+      <guid isPermaLink="false">bn-4de51fe17542</guid>
+      <category>股票与经济</category>
+      <description>The Electrical Grid That Couldn’t Stay Current</description>
+      <pubDate>Sat, 12 Dec 2026 21:22:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>秘鲁终止非正式矿工许可，给一年宽限期</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period</link>
+      <guid isPermaLink="false">bn-9e2da4898774</guid>
+      <category>股票与经济</category>
+      <description>Peru Ends Informal Miners’ Permit With One-Year Grace Period</description>
+      <pubDate>Sat, 12 Dec 2026 20:45:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>想“大闹天宫”的蔡磊，还在等脑机接口</title>
+      <link>https://www.huxiu.com/article/4913060.html?f=rss</link>
+      <guid isPermaLink="false">bn-0ad91d1936c8</guid>
+      <category>商业与金融</category>
+      <description>想“大闹天宫”的蔡磊，还在等脑机接口</description>
+      <pubDate>Sun, 13 Dec 2026 00:11:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/516713.html</link>
+      <guid isPermaLink="false">bn-1f0b40ac3e39</guid>
       <category>人工智能</category>
-      <description>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点</description>
-      <pubDate>Fri, 11 Dec 2026 08:36:54 +0000</pubDate>
+      <description>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</description>
+      <pubDate>Sat, 12 Dec 2026 04:21:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qwen-SVG离大谱，连声音都能Coding了</title>
+      <link>https://www.qbitai.com/2026/12/516721.html</link>
+      <guid isPermaLink="false">bn-184f8807af67</guid>
+      <category>人工智能</category>
+      <description>Qwen-SVG离大谱，连声音都能Coding了</description>
+      <pubDate>Sat, 12 Dec 2026 06:51:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lacey Turner因伤退出《Strictly》</title>
+      <link>https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-2dd91a42e3e3</guid>
+      <category>艺术</category>
+      <description>Lacey Turner forced to withdraw from Strictly after injury</description>
+      <pubDate>Sat, 12 Dec 2026 21:06:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Katherine Jenkins称宁愿唱威尔士国歌</title>
+      <link>https://www.bbc.co.uk/news/articles/cqn4enddgg4wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-ba029aa176b3</guid>
+      <category>艺术</category>
+      <description>I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua</description>
+      <pubDate>Sat, 12 Dec 2026 19:07:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
