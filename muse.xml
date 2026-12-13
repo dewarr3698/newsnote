@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sun, 13 Dec 2026 08:16:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:16:36 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -939,6 +939,14 @@
       <description>原味 QQ 企鹅重生在 Codex</description>
       <category>新闻</category>
       <guid>feed:128e6e6d-630e-4cdb-a19c-ca1334aa00e1</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>MyGo Music 有了 Apple Music 插件</title>
+      <link>https://github.com/LYJW131/mygo-music-apple-music</link>
+      <description>MyGo Music 有了 Apple Music 插件</description>
+      <category>新闻</category>
+      <guid>feed:d1298ca0-3353-4d69-9bd9-43d1ec2f46ac</guid>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
