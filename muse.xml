@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:18:03 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -907,6 +907,14 @@
       <description>工程师做出靠弹性波思考的机械计算机</description>
       <category>新闻</category>
       <guid>feed:6b45e57a-d382-435c-aebd-8959c2473ad6</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>ACE Studio 开放本地音乐模型 ACE Music v1 Flash</title>
+      <link>https://news.cnyes.com/news/id/6691839</link>
+      <description>ACE Studio 开放本地音乐模型 ACE Music v1 Flash</description>
+      <category>新闻</category>
+      <guid>feed:163f28ef-70d1-4126-9b91-01a6afad893f</guid>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
