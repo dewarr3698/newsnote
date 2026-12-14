@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 14 Dec 2026 00:16:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:17:29 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -995,6 +995,14 @@
       <description>FeedFuse v0.6.2 修复新文章检测和分页</description>
       <category>新闻</category>
       <guid>feed:c86dd6ce-c693-416c-ab5c-8e24fbb656b4</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Shopify 年付价以所在地页面为准</title>
+      <link>https://adigitalboom.com/guides/shopify-pricing/</link>
+      <description>Shopify 年付价以所在地页面为准</description>
+      <category>新闻</category>
+      <guid>feed:826d27de-cd75-468b-8b53-3d9ff1fd4d53</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
