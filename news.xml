@@ -5,7 +5,23 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:16:12 +0000</lastBuildDate>
+    <item>
+      <title>A股收评：超3700只个股飘红，三大指数集体收涨</title>
+      <link>https://quote.eastmoney.com/</link>
+      <guid isPermaLink="false">bn-92cadb3d2894</guid>
+      <category>股票与经济</category>
+      <description>上证指数3632.59点（+0.10%）；深证成指10748.88点（+0.60%）；创业板指2322.64点（+0.25%）；全市场3743只上涨、1672只下跌、166只平盘；沪深两市成交1.49万亿元。</description>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>海外观察：有了女儿，爸爸就会更支持男女平等吗</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-14.md</link>
+      <guid isPermaLink="false">bn-cb582c3eaccf</guid>
+      <category>新闻</category>
+      <description>有了女儿，爸爸就会更支持男女平等吗</description>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026年度AI十大趋势发布｜量子位智库</title>
       <link>https://www.qbitai.com/2026/12/516918.html</link>
@@ -13,14 +29,6 @@
       <category>人工智能</category>
       <description>2026年度AI十大趋势发布｜量子位智库</description>
       <pubDate>Sun, 13 Dec 2026 14:40:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI证明π与e代数独立，只用21页</title>
-      <link>https://www.qbitai.com/2026/12/516837.html</link>
-      <guid isPermaLink="false">bn-1bd890979664</guid>
-      <category>人工智能</category>
-      <description>OpenAI证明π与e代数独立，只用21页</description>
-      <pubDate>Sun, 13 Dec 2026 06:30:06 +0000</pubDate>
     </item>
     <item>
       <title>BBC台长谈全民出资与市政税设想</title>
@@ -37,6 +45,14 @@
       <category>艺术</category>
       <description>We have no money to keep national theatre going, says Michael Sheen</description>
       <pubDate>Sun, 13 Dec 2026 21:58:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI证明π与e代数独立，只用21页</title>
+      <link>https://www.qbitai.com/2026/12/516837.html</link>
+      <guid isPermaLink="false">bn-1bd890979664</guid>
+      <category>人工智能</category>
+      <description>OpenAI证明π与e代数独立，只用21页</description>
+      <pubDate>Sun, 13 Dec 2026 06:30:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
