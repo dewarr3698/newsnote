@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:05:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:15:24 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指-0.14%，深成指+0.21%，创业板指+0.28%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -31,14 +31,6 @@
       <pubDate>Mon, 14 Dec 2026 08:29:25 +0000</pubDate>
     </item>
     <item>
-      <title>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</title>
-      <link>https://www.qbitai.com/2026/12/517224.html</link>
-      <guid isPermaLink="false">bn-4ba7dcad9a36</guid>
-      <category>人工智能</category>
-      <description>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</description>
-      <pubDate>Mon, 14 Dec 2026 07:38:20 +0000</pubDate>
-    </item>
-    <item>
       <title>英伟达丑闻会帮到竞争对手吗</title>
       <link>https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-8f5298d21854</guid>
@@ -53,6 +45,14 @@
       <category>动漫</category>
       <description>Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</title>
+      <link>https://www.qbitai.com/2026/12/517224.html</link>
+      <guid isPermaLink="false">bn-4ba7dcad9a36</guid>
+      <category>人工智能</category>
+      <description>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</description>
+      <pubDate>Mon, 14 Dec 2026 07:38:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
