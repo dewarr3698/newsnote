@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:15:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:14:44 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指-0.14%，深成指+0.21%，创业板指+0.28%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -21,14 +21,6 @@
       <category>新闻</category>
       <description>17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang</description>
       <pubDate>Tue, 15 Dec 2026 03:09:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>2万+大学生涌入CANN开源社区搞开发</title>
-      <link>https://www.qbitai.com/2026/12/517230.html</link>
-      <guid isPermaLink="false">bn-11dd55c50593</guid>
-      <category>人工智能</category>
-      <description>2万+大学生涌入CANN开源社区搞开发</description>
-      <pubDate>Mon, 14 Dec 2026 08:29:25 +0000</pubDate>
     </item>
     <item>
       <title>英伟达丑闻会帮到竞争对手吗</title>
@@ -47,12 +39,12 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</title>
-      <link>https://www.qbitai.com/2026/12/517224.html</link>
-      <guid isPermaLink="false">bn-4ba7dcad9a36</guid>
+      <title>2万+大学生涌入CANN开源社区搞开发</title>
+      <link>https://www.qbitai.com/2026/12/517230.html</link>
+      <guid isPermaLink="false">bn-11dd55c50593</guid>
       <category>人工智能</category>
-      <description>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</description>
-      <pubDate>Mon, 14 Dec 2026 07:38:20 +0000</pubDate>
+      <description>2万+大学生涌入CANN开源社区搞开发</description>
+      <pubDate>Mon, 14 Dec 2026 08:29:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
