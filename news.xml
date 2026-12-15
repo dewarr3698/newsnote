@@ -5,54 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:16:30 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超3700只个股飘红，三大指数集体收涨</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-92cadb3d2894</guid>
-      <category>股票与经济</category>
-      <description>上证指数3632.59点（+0.10%）；深证成指10748.88点（+0.60%）；创业板指2322.64点（+0.25%）；全市场3743只上涨、1672只下跌、166只平盘；沪深两市成交1.49万亿元。</description>
-      <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>海外观察：有了女儿，爸爸就会更支持男女平等吗</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-14.md</link>
-      <guid isPermaLink="false">bn-cb582c3eaccf</guid>
+      <title>17岁少年否认纽约地铁谋杀指控</title>
+      <link>https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html</link>
+      <guid isPermaLink="false">bn-6e357a2c3fc0</guid>
       <category>新闻</category>
-      <description>有了女儿，爸爸就会更支持男女平等吗</description>
-      <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+      <description>17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang</description>
+      <pubDate>Mon, 14 Dec 2026 23:34:28 +0000</pubDate>
     </item>
     <item>
-      <title>2026年度AI十大趋势发布｜量子位智库</title>
-      <link>https://www.qbitai.com/2026/12/516918.html</link>
-      <guid isPermaLink="false">bn-ab4a661aebfb</guid>
+      <title>美元走强、加息预期升温，金价维持跌势</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes</link>
+      <guid isPermaLink="false">bn-661125e77d74</guid>
+      <category>股票与经济</category>
+      <description>Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes</description>
+      <pubDate>Tue, 15 Dec 2026 00:01:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>有观点呼吁中国放宽韩流限制</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video</link>
+      <guid isPermaLink="false">bn-a130403fe242</guid>
+      <category>股票与经济</category>
+      <description>China Needs to Give Up Its K-Pop Ban</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>探展2026珠海航展：真正被展示的，是一整套“不用看别人脸色”的体系</title>
+      <link>https://www.huxiu.com/article/4912828.html?f=rss</link>
+      <guid isPermaLink="false">bn-2f889ee0b38c</guid>
+      <category>商业与金融</category>
+      <description>探展2026珠海航展：真正被展示的，是一整套“不用看别人脸色”的体系</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>国家医保局表态，个账可以买商保了，1.5万亿元的个账资金能给健康险放量多少？</title>
+      <link>https://www.huxiu.com/article/4913527.html?f=rss</link>
+      <guid isPermaLink="false">bn-d451eed28b0c</guid>
+      <category>商业与金融</category>
+      <description>国家医保局表态，个账可以买商保了，1.5万亿元的个账资金能给健康险放量多少？</description>
+      <pubDate>Tue, 15 Dec 2026 00:06:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>2万+大学生涌入CANN开源社区搞开发</title>
+      <link>https://www.qbitai.com/2026/12/517230.html</link>
+      <guid isPermaLink="false">bn-11dd55c50593</guid>
       <category>人工智能</category>
-      <description>2026年度AI十大趋势发布｜量子位智库</description>
-      <pubDate>Sun, 13 Dec 2026 14:40:54 +0000</pubDate>
+      <description>2万+大学生涌入CANN开源社区搞开发</description>
+      <pubDate>Mon, 14 Dec 2026 08:29:25 +0000</pubDate>
     </item>
     <item>
-      <title>迈克尔·辛称国家剧院无钱维持运营</title>
-      <link>https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4ce9d1137ebc</guid>
-      <category>艺术</category>
-      <description>Michael Sheen's theatre company has 'no money' to carry on without extra help</description>
-      <pubDate>Mon, 14 Dec 2026 06:11:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI证明π与e代数独立，只用21页</title>
-      <link>https://www.qbitai.com/2026/12/516837.html</link>
-      <guid isPermaLink="false">bn-1bd890979664</guid>
+      <title>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</title>
+      <link>https://www.qbitai.com/2026/12/517224.html</link>
+      <guid isPermaLink="false">bn-4ba7dcad9a36</guid>
       <category>人工智能</category>
-      <description>OpenAI证明π与e代数独立，只用21页</description>
-      <pubDate>Sun, 13 Dec 2026 06:30:06 +0000</pubDate>
+      <description>00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力</description>
+      <pubDate>Mon, 14 Dec 2026 07:38:20 +0000</pubDate>
     </item>
     <item>
-      <title>BBC台长谈全民出资与市政税设想</title>
-      <link>https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-89480683e259</guid>
-      <category>艺术</category>
-      <description>Merit in BBC being funded by everyone but council tax idea not 'great', director general says</description>
-      <pubDate>Sun, 13 Dec 2026 22:00:49 +0000</pubDate>
+      <title>英伟达丑闻会帮到竞争对手吗</title>
+      <link>https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-8f5298d21854</guid>
+      <category>科技</category>
+      <description>Will the Nvidia scandal help rival chip makers?</description>
+      <pubDate>Tue, 15 Dec 2026 00:03:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>《咒术回战》在美国11月成人漫画榜排第三</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775</link>
+      <guid isPermaLink="false">bn-918c6af6f31c</guid>
+      <category>动漫</category>
+      <description>Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>热刺前锋问题凸显，德泽尔比一月面临难题</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-64191d20feda</guid>
+      <category>新闻</category>
+      <description>De Zerbi's January dilemma as Tottenham striker problems laid bare</description>
+      <pubDate>Mon, 14 Dec 2026 23:43:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
