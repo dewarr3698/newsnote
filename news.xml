@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:15:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:15:06 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指-0.15%，深成指+0.32%，创业板指+1.29%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -29,14 +29,6 @@
       <category>科技</category>
       <description>Watch: Trying out South Korea's free official AI chatbot</description>
       <pubDate>Tue, 15 Dec 2026 23:08:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>《龙之家族》演员将主演1970年代犯罪剧</title>
-      <link>https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-9449b28e0cd4</guid>
-      <category>艺术</category>
-      <description>House of the Dragon actor to star in new 'gripping' 1970s crime drama</description>
-      <pubDate>Tue, 15 Dec 2026 18:00:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
