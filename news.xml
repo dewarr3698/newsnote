@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:05:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:15:06 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指-0.15%，深成指+0.32%，创业板指+1.29%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -13,14 +13,6 @@
       <category>股票与经济</category>
       <description>上证指数3622.14点（-0.15%）；深证成指10806.19点（+0.32%）；创业板指2359.21点（+1.29%）；全市场1513只上涨、3943只下跌、125只平盘；沪深两市成交1.40万亿元。</description>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>纽约肯尼迪机场飞机相撞，至少3人受伤</title>
-      <link>https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html</link>
-      <guid isPermaLink="false">bn-09c3f0607567</guid>
-      <category>股票与经济</category>
-      <description>Plane Collision at JFK Airport Leaves at Least 3 Injured</description>
-      <pubDate>Wed, 16 Dec 2026 03:18:25 +0000</pubDate>
     </item>
     <item>
       <title>物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车</title>
@@ -45,14 +37,6 @@
       <category>艺术</category>
       <description>House of the Dragon actor to star in new 'gripping' 1970s crime drama</description>
       <pubDate>Tue, 15 Dec 2026 18:00:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>凯蒂·普莱斯悼念74岁去世的母亲</title>
-      <link>https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-c20c6ae23a5e</guid>
-      <category>艺术</category>
-      <description>Katie Price pays tribute to mum Amy, 74, after her death</description>
-      <pubDate>Tue, 15 Dec 2026 15:23:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
