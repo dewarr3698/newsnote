@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:15:31 +0000</lastBuildDate>
     <item>
       <title>纽约肯尼迪机场飞机相撞，至少3人受伤</title>
       <link>https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html</link>
@@ -13,14 +13,6 @@
       <category>股票与经济</category>
       <description>Plane Collision at JFK Airport Leaves at Least 3 Injured</description>
       <pubDate>Wed, 16 Dec 2026 03:18:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国移民执法人员因枪杀案被控谋杀</title>
-      <link>https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-a74e7a38afa2</guid>
-      <category>新闻</category>
-      <description>US immigration agent charged with murder over Alex Pretti shooting</description>
-      <pubDate>Wed, 16 Dec 2026 00:07:01 +0000</pubDate>
     </item>
     <item>
       <title>物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车</title>
@@ -31,20 +23,20 @@
       <pubDate>Tue, 15 Dec 2026 11:05:05 +0000</pubDate>
     </item>
     <item>
-      <title>《龙之家族》演员将主演1970年代犯罪剧</title>
-      <link>https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-9449b28e0cd4</guid>
-      <category>艺术</category>
-      <description>House of the Dragon actor to star in new 'gripping' 1970s crime drama</description>
-      <pubDate>Tue, 15 Dec 2026 18:00:45 +0000</pubDate>
-    </item>
-    <item>
       <title>试用韩国免费官方AI聊天机器人</title>
       <link>https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-5815e680c09f</guid>
       <category>科技</category>
       <description>Watch: Trying out South Korea's free official AI chatbot</description>
       <pubDate>Tue, 15 Dec 2026 23:08:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>《龙之家族》演员将主演1970年代犯罪剧</title>
+      <link>https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-9449b28e0cd4</guid>
+      <category>艺术</category>
+      <description>House of the Dragon actor to star in new 'gripping' 1970s crime drama</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:45 +0000</pubDate>
     </item>
     <item>
       <title>凯蒂·普莱斯悼念74岁去世的母亲</title>
