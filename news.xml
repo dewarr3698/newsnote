@@ -5,30 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:15:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:15:43 +0000</lastBuildDate>
     <item>
-      <title>A股收评：沪指-0.15%，深成指+0.32%，创业板指+1.29%</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-f1b642a57331</guid>
+      <title>12月17日石油市场最新消息与分析</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17</link>
+      <guid isPermaLink="false">bn-cc95af697ccf</guid>
       <category>股票与经济</category>
-      <description>上证指数3622.14点（-0.15%）；深证成指10806.19点（+0.32%）；创业板指2359.21点（+1.29%）；全市场1513只上涨、3943只下跌、125只平盘；沪深两市成交1.40万亿元。</description>
-      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Latest Oil Market News and Analysis for Dec. 17</description>
+      <pubDate>Wed, 16 Dec 2026 23:01:30 +0000</pubDate>
     </item>
     <item>
-      <title>物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车</title>
-      <link>https://www.qbitai.com/2026/12/517395.html</link>
-      <guid isPermaLink="false">bn-4a688ecfa686</guid>
-      <category>人工智能</category>
-      <description>物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车</description>
-      <pubDate>Tue, 15 Dec 2026 11:05:05 +0000</pubDate>
+      <title>收益率跌破1.5%后中国债券发行或创新高</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed</link>
+      <guid isPermaLink="false">bn-d72430f8adb3</guid>
+      <category>股票与经济</category>
+      <description>Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%</description>
+      <pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>试用韩国免费官方AI聊天机器人</title>
-      <link>https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-5815e680c09f</guid>
+      <title>年轻球员为安菲尔德重新带来活力</title>
+      <link>https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-3f0cca0e6c2f</guid>
+      <category>新闻</category>
+      <description>'Special' Nyoni impresses as youngsters bring excitement back to Anfield</description>
+      <pubDate>Wed, 16 Dec 2026 23:56:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>英国报纸关注BBC双层收费与伯纳姆的重要决定</title>
+      <link>https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-dea61ccc0572</guid>
+      <category>新闻</category>
+      <description>'Two-tier BBC tax' and 'Burnham's Big Call'</description>
+      <pubDate>Wed, 16 Dec 2026 23:23:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>飞书连降2级背后，是字节看透了中国ToB的真相</title>
+      <link>https://www.huxiu.com/article/4914149.html?f=rss</link>
+      <guid isPermaLink="false">bn-92ec5024a7fb</guid>
+      <category>商业与金融</category>
+      <description>飞书连降2级背后，是字节看透了中国ToB的真相</description>
+      <pubDate>Thu, 17 Dec 2026 00:08:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>信仰、泡沫与赌局：关于AI制药的一切</title>
+      <link>https://www.huxiu.com/article/4914148.html?f=rss</link>
+      <guid isPermaLink="false">bn-7a7c99fafa4e</guid>
+      <category>商业与金融</category>
+      <description>信仰、泡沫与赌局：关于AI制药的一切</description>
+      <pubDate>Thu, 17 Dec 2026 00:07:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>谷歌因向儿童推广AI工具被罚10亿美元</title>
+      <link>https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4494dbe0692a</guid>
       <category>科技</category>
-      <description>Watch: Trying out South Korea's free official AI chatbot</description>
-      <pubDate>Tue, 15 Dec 2026 23:08:57 +0000</pubDate>
+      <description>Google to pay record $1bn over 'pushing' AI tools on children and schools</description>
+      <pubDate>Wed, 16 Dec 2026 21:15:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</title>
+      <link>https://www.qbitai.com/2026/12/517585.html</link>
+      <guid isPermaLink="false">bn-8e5e5fdfd5ad</guid>
+      <category>人工智能</category>
+      <description>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</description>
+      <pubDate>Wed, 16 Dec 2026 10:42:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI迈向持续在线，模思智能发布MOSS-Live 1.1</title>
+      <link>https://www.qbitai.com/2026/12/517531.html</link>
+      <guid isPermaLink="false">bn-ed0c767e01fe</guid>
+      <category>人工智能</category>
+      <description>AI迈向持续在线，模思智能发布MOSS-Live 1.1</description>
+      <pubDate>Wed, 16 Dec 2026 07:33:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>黄仁勋在闭门听证中谈及与外国人交往</title>
+      <link>https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-193de4c2c4b1</guid>
+      <category>科技</category>
+      <description>Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing</description>
+      <pubDate>Wed, 16 Dec 2026 22:33:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
