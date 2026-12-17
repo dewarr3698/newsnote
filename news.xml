@@ -5,62 +5,14 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:15:12 +0000</lastBuildDate>
     <item>
-      <title>12月17日石油市场最新消息与分析</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17</link>
-      <guid isPermaLink="false">bn-cc95af697ccf</guid>
-      <category>股票与经济</category>
-      <description>Latest Oil Market News and Analysis for Dec. 17</description>
-      <pubDate>Wed, 16 Dec 2026 23:01:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>收益率跌破1.5%后中国债券发行或创新高</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed</link>
-      <guid isPermaLink="false">bn-d72430f8adb3</guid>
-      <category>股票与经济</category>
-      <description>Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%</description>
-      <pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>年轻球员为安菲尔德重新带来活力</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-3f0cca0e6c2f</guid>
+      <title>海外观察：美国便利店里的“天然”止痛品卖爆了</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-17.md</link>
+      <guid isPermaLink="false">bn-ea65a60ab0a3</guid>
       <category>新闻</category>
-      <description>'Special' Nyoni impresses as youngsters bring excitement back to Anfield</description>
-      <pubDate>Wed, 16 Dec 2026 23:56:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>英国报纸关注BBC双层收费与伯纳姆的重要决定</title>
-      <link>https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-dea61ccc0572</guid>
-      <category>新闻</category>
-      <description>'Two-tier BBC tax' and 'Burnham's Big Call'</description>
-      <pubDate>Wed, 16 Dec 2026 23:23:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>飞书连降2级背后，是字节看透了中国ToB的真相</title>
-      <link>https://www.huxiu.com/article/4914149.html?f=rss</link>
-      <guid isPermaLink="false">bn-92ec5024a7fb</guid>
-      <category>商业与金融</category>
-      <description>飞书连降2级背后，是字节看透了中国ToB的真相</description>
-      <pubDate>Thu, 17 Dec 2026 00:08:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>信仰、泡沫与赌局：关于AI制药的一切</title>
-      <link>https://www.huxiu.com/article/4914148.html?f=rss</link>
-      <guid isPermaLink="false">bn-7a7c99fafa4e</guid>
-      <category>商业与金融</category>
-      <description>信仰、泡沫与赌局：关于AI制药的一切</description>
-      <pubDate>Thu, 17 Dec 2026 00:07:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>谷歌因向儿童推广AI工具被罚10亿美元</title>
-      <link>https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4494dbe0692a</guid>
-      <category>科技</category>
-      <description>Google to pay record $1bn over 'pushing' AI tools on children and schools</description>
-      <pubDate>Wed, 16 Dec 2026 21:15:58 +0000</pubDate>
+      <description>美国便利店里的“天然”止痛品卖爆了</description>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</title>
@@ -79,12 +31,12 @@
       <pubDate>Wed, 16 Dec 2026 07:33:27 +0000</pubDate>
     </item>
     <item>
-      <title>黄仁勋在闭门听证中谈及与外国人交往</title>
-      <link>https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-193de4c2c4b1</guid>
+      <title>谷歌因向儿童推广AI工具被罚10亿美元</title>
+      <link>https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4494dbe0692a</guid>
       <category>科技</category>
-      <description>Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing</description>
-      <pubDate>Wed, 16 Dec 2026 22:33:13 +0000</pubDate>
+      <description>Google to pay record $1bn over 'pushing' AI tools on children and schools</description>
+      <pubDate>Wed, 16 Dec 2026 21:15:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
