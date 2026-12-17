@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:17:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:17:29 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1116,6 +1116,30 @@
       <category>股票与经济</category>
       <guid>feed:86bfa07d-c8ed-4d1b-91f3-f2514812be05</guid>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>佛手柑先认 FCF，冷压版上限只有 0.4%</title>
+      <link>https://www.herbalwala.in/blog/how-to-make-perfume-at-home</link>
+      <description>佛手柑先认 FCF，冷压版上限只有 0.4%</description>
+      <category>新闻</category>
+      <guid>feed:fe4c33c1-e516-4331-abcf-a9539873f07a</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国零售销售喜忧参半，金银价格下滑</title>
+      <link>https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am</link>
+      <description>美国零售销售喜忧参半，金银价格下滑</description>
+      <category>股票与经济</category>
+      <guid>feed:60b63c02-72f3-45f4-ab58-6daa9d287b04</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Pintxs 用 Claude 生成事实式 RSS 标题和短摘要</title>
+      <link>https://github.com/janw76/pintxos</link>
+      <description>Pintxs 用 Claude 生成事实式 RSS 标题和短摘要</description>
+      <category>新闻</category>
+      <guid>feed:20af0712-1c8f-44e2-aacb-f75c4f80caff</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
