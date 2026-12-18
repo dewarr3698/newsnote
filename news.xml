@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:16:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:15:29 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指+0.10%，深成指-0.84%，创业板指-1.19%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -31,20 +31,20 @@
       <pubDate>Fri, 18 Dec 2026 06:03:26 +0000</pubDate>
     </item>
     <item>
-      <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-8da0d7688135</guid>
-      <category>科学</category>
-      <description>At least 13 killed by mudslide in Peruvian Andes</description>
-      <pubDate>Thu, 17 Dec 2026 20:51:07 +0000</pubDate>
-    </item>
-    <item>
       <title>亚马逊与沃尔玛竞逐更快配送</title>
       <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-808f45b522c0</guid>
       <category>科技</category>
       <description>Amazon versus Walmart – the race for faster delivery</description>
       <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
+      <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-8da0d7688135</guid>
+      <category>科学</category>
+      <description>At least 13 killed by mudslide in Peruvian Andes</description>
+      <pubDate>Thu, 17 Dec 2026 20:51:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
