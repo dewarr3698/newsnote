@@ -5,46 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:15:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:16:31 +0000</lastBuildDate>
     <item>
-      <title>A股收评：沪指-0.17%，深成指+0.07%，创业板指+0.31%</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-f5c1f9b6a4d7</guid>
-      <category>股票与经济</category>
-      <description>上证指数3616.04点（-0.17%）；深证成指10813.23点（+0.07%）；创业板指2366.47点（+0.31%）；全市场2725只上涨、2615只下跌、241只平盘；沪深两市成交1.35万亿元。</description>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>海外观察：美国便利店里的“天然”止痛品卖爆了</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-17.md</link>
-      <guid isPermaLink="false">bn-ea65a60ab0a3</guid>
+      <title>纽约地铁袭击案15岁嫌疑女孩获法官释放</title>
+      <link>https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html</link>
+      <guid isPermaLink="false">bn-3b641dfbf476</guid>
       <category>新闻</category>
-      <description>美国便利店里的“天然”止痛品卖爆了</description>
-      <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack</description>
+      <pubDate>Thu, 17 Dec 2026 23:49:46 +0000</pubDate>
     </item>
     <item>
-      <title>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</title>
-      <link>https://www.qbitai.com/2026/12/517585.html</link>
-      <guid isPermaLink="false">bn-8e5e5fdfd5ad</guid>
-      <category>人工智能</category>
-      <description>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</description>
-      <pubDate>Wed, 16 Dec 2026 10:42:32 +0000</pubDate>
+      <title>美元走软风险偏好回升，金价守住涨幅</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns</link>
+      <guid isPermaLink="false">bn-54c191843263</guid>
+      <category>股票与经济</category>
+      <description>Gold Holds Gain as Dollar Softens and Risk Appetite Returns</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:50 +0000</pubDate>
     </item>
     <item>
-      <title>谷歌因向儿童推广AI工具被罚10亿美元</title>
-      <link>https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4494dbe0692a</guid>
+      <title>东京核心公寓价格下跌，日央行加息预期承压</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs</link>
+      <guid isPermaLink="false">bn-df0fe074385b</guid>
+      <category>股票与经济</category>
+      <description>Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs</description>
+      <pubDate>Thu, 17 Dec 2026 23:47:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>阿肯色州最高法院停职首席大法官</title>
+      <link>https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html</link>
+      <guid isPermaLink="false">bn-e9a5f86fed37</guid>
+      <category>新闻</category>
+      <description>Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’</description>
+      <pubDate>Thu, 17 Dec 2026 23:22:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。</title>
+      <link>https://www.huxiu.com/article/4914470.html?f=rss</link>
+      <guid isPermaLink="false">bn-7fee17a9f514</guid>
+      <category>商业与金融</category>
+      <description>毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。</description>
+      <pubDate>Fri, 18 Dec 2026 00:14:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>张勇有了新工作，年薪1000万</title>
+      <link>https://www.huxiu.com/article/4914468.html?f=rss</link>
+      <guid isPermaLink="false">bn-efdf26422144</guid>
+      <category>商业与金融</category>
+      <description>张勇有了新工作，年薪1000万</description>
+      <pubDate>Fri, 18 Dec 2026 00:08:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>亚马逊与沃尔玛竞逐更快配送</title>
+      <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-808f45b522c0</guid>
       <category>科技</category>
-      <description>Google to pay record $1bn over 'pushing' AI tools on children and schools</description>
-      <pubDate>Wed, 16 Dec 2026 21:15:58 +0000</pubDate>
+      <description>Amazon versus Walmart – the race for faster delivery</description>
+      <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
     </item>
     <item>
-      <title>AI迈向持续在线，模思智能发布MOSS-Live 1.1</title>
-      <link>https://www.qbitai.com/2026/12/517531.html</link>
-      <guid isPermaLink="false">bn-ed0c767e01fe</guid>
-      <category>人工智能</category>
-      <description>AI迈向持续在线，模思智能发布MOSS-Live 1.1</description>
-      <pubDate>Wed, 16 Dec 2026 07:33:27 +0000</pubDate>
+      <title>威尔士塑料湿巾禁令生效，执法仍受限</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-af5dff75495d</guid>
+      <category>科学</category>
+      <description>Plastic wet wipes ban begins in Wales despite legal limits on enforcement</description>
+      <pubDate>Thu, 17 Dec 2026 22:52:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
+      <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-8da0d7688135</guid>
+      <category>科学</category>
+      <description>At least 13 killed by mudslide in Peruvian Andes</description>
+      <pubDate>Thu, 17 Dec 2026 20:51:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Live Aid主办人哈维·戈德史密斯逝世，享年80岁</title>
+      <link>https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-2dfce3c48ba5</guid>
+      <category>艺术</category>
+      <description>Live Aid promoter Harvey Goldsmith dies aged 80</description>
+      <pubDate>Thu, 17 Dec 2026 14:33:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
