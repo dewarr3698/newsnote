@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:05:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:16:21 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指+0.10%，深成指-0.84%，创业板指-1.19%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -27,7 +27,7 @@
       <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-af5dff75495d</guid>
       <category>科学</category>
-      <description>Plastic wet wipes ban begins in Wales despite legal limits on enforcement</description>
+      <description>UK's first plastic wet wipes ban begins in Wales but enforcement is limited</description>
       <pubDate>Fri, 18 Dec 2026 06:03:26 +0000</pubDate>
     </item>
     <item>
@@ -45,14 +45,6 @@
       <category>科技</category>
       <description>Amazon versus Walmart – the race for faster delivery</description>
       <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Live Aid主办人哈维·戈德史密斯逝世，享年80岁</title>
-      <link>https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-2dfce3c48ba5</guid>
-      <category>艺术</category>
-      <description>Live Aid promoter Harvey Goldsmith dies aged 80</description>
-      <pubDate>Thu, 17 Dec 2026 14:33:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
