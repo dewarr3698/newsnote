@@ -5,30 +5,14 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:16:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:15:36 +0000</lastBuildDate>
     <item>
-      <title>纽约地铁袭击案15岁嫌疑女孩获法官释放</title>
-      <link>https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html</link>
-      <guid isPermaLink="false">bn-3b641dfbf476</guid>
+      <title>海外观察：法国立法写明结婚不等于同意性生活</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-18.md</link>
+      <guid isPermaLink="false">bn-a15589cc0a52</guid>
       <category>新闻</category>
-      <description>Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack</description>
-      <pubDate>Thu, 17 Dec 2026 23:49:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>美元走软风险偏好回升，金价守住涨幅</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns</link>
-      <guid isPermaLink="false">bn-54c191843263</guid>
-      <category>股票与经济</category>
-      <description>Gold Holds Gain as Dollar Softens and Risk Appetite Returns</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>东京核心公寓价格下跌，日央行加息预期承压</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs</link>
-      <guid isPermaLink="false">bn-df0fe074385b</guid>
-      <category>股票与经济</category>
-      <description>Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs</description>
-      <pubDate>Thu, 17 Dec 2026 23:47:15 +0000</pubDate>
+      <description>法国立法写明结婚不等于同意性生活</description>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>阿肯色州最高法院停职首席大法官</title>
@@ -36,23 +20,7 @@
       <guid isPermaLink="false">bn-e9a5f86fed37</guid>
       <category>新闻</category>
       <description>Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’</description>
-      <pubDate>Thu, 17 Dec 2026 23:22:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。</title>
-      <link>https://www.huxiu.com/article/4914470.html?f=rss</link>
-      <guid isPermaLink="false">bn-7fee17a9f514</guid>
-      <category>商业与金融</category>
-      <description>毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。</description>
-      <pubDate>Fri, 18 Dec 2026 00:14:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>张勇有了新工作，年薪1000万</title>
-      <link>https://www.huxiu.com/article/4914468.html?f=rss</link>
-      <guid isPermaLink="false">bn-efdf26422144</guid>
-      <category>商业与金融</category>
-      <description>张勇有了新工作，年薪1000万</description>
-      <pubDate>Fri, 18 Dec 2026 00:08:07 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 01:11:04 +0000</pubDate>
     </item>
     <item>
       <title>亚马逊与沃尔玛竞逐更快配送</title>
@@ -61,14 +29,6 @@
       <category>科技</category>
       <description>Amazon versus Walmart – the race for faster delivery</description>
       <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>威尔士塑料湿巾禁令生效，执法仍受限</title>
-      <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-af5dff75495d</guid>
-      <category>科学</category>
-      <description>Plastic wet wipes ban begins in Wales despite legal limits on enforcement</description>
-      <pubDate>Thu, 17 Dec 2026 22:52:38 +0000</pubDate>
     </item>
     <item>
       <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
@@ -85,6 +45,14 @@
       <category>艺术</category>
       <description>Live Aid promoter Harvey Goldsmith dies aged 80</description>
       <pubDate>Thu, 17 Dec 2026 14:33:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>威尔士塑料湿巾禁令生效，执法仍受限</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-af5dff75495d</guid>
+      <category>科学</category>
+      <description>Plastic wet wipes ban begins in Wales despite legal limits on enforcement</description>
+      <pubDate>Thu, 17 Dec 2026 22:52:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
