@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:15:08 +0000</lastBuildDate>
     <item>
       <title>海外观察：法国立法写明结婚不等于同意性生活</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-18.md</link>
@@ -13,6 +13,14 @@
       <category>新闻</category>
       <description>法国立法写明结婚不等于同意性生活</description>
       <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>纽约地铁袭击案15岁嫌疑女孩获法官释放</title>
+      <link>https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html</link>
+      <guid isPermaLink="false">bn-3b641dfbf476</guid>
+      <category>新闻</category>
+      <description>Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack</description>
+      <pubDate>Thu, 17 Dec 2026 23:49:46 +0000</pubDate>
     </item>
     <item>
       <title>阿肯色州最高法院停职首席大法官</title>
@@ -23,14 +31,6 @@
       <pubDate>Fri, 18 Dec 2026 01:11:04 +0000</pubDate>
     </item>
     <item>
-      <title>亚马逊与沃尔玛竞逐更快配送</title>
-      <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-808f45b522c0</guid>
-      <category>科技</category>
-      <description>Amazon versus Walmart – the race for faster delivery</description>
-      <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
-    </item>
-    <item>
       <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
       <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-8da0d7688135</guid>
@@ -39,12 +39,12 @@
       <pubDate>Thu, 17 Dec 2026 20:51:07 +0000</pubDate>
     </item>
     <item>
-      <title>Live Aid主办人哈维·戈德史密斯逝世，享年80岁</title>
-      <link>https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-2dfce3c48ba5</guid>
-      <category>艺术</category>
-      <description>Live Aid promoter Harvey Goldsmith dies aged 80</description>
-      <pubDate>Thu, 17 Dec 2026 14:33:15 +0000</pubDate>
+      <title>亚马逊与沃尔玛竞逐更快配送</title>
+      <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-808f45b522c0</guid>
+      <category>科技</category>
+      <description>Amazon versus Walmart – the race for faster delivery</description>
+      <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
     </item>
     <item>
       <title>威尔士塑料湿巾禁令生效，执法仍受限</title>
@@ -53,6 +53,14 @@
       <category>科学</category>
       <description>Plastic wet wipes ban begins in Wales despite legal limits on enforcement</description>
       <pubDate>Thu, 17 Dec 2026 22:52:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Live Aid主办人哈维·戈德史密斯逝世，享年80岁</title>
+      <link>https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-2dfce3c48ba5</guid>
+      <category>艺术</category>
+      <description>Live Aid promoter Harvey Goldsmith dies aged 80</description>
+      <pubDate>Thu, 17 Dec 2026 14:33:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
