@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Thu, 17 Dec 2026 06:17:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:18:56 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1148,6 +1148,30 @@
       <category>股票与经济</category>
       <guid>feed:efc61962-db7c-4a36-b9dd-0037823644c7</guid>
       <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Flower Knows 把草莓蛋糕做成了固体香水挂件</title>
+      <link>https://flowerknows.co/de-de/products/strawberry-cupid-solid-perfume</link>
+      <description>Flower Knows 把草莓蛋糕做成了固体香水挂件</description>
+      <category>新闻</category>
+      <guid>feed:1f3f2354-5891-4e87-b670-cbc983ee5352</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>英国央行下调通胀峰值预期，金价主要跟着美元走</title>
+      <link>http://pipocket.com/news/boe-peak-cut-ecb-2029-gold-prices-dollar</link>
+      <description>英国央行下调通胀峰值预期，金价主要跟着美元走</description>
+      <category>股票与经济</category>
+      <guid>feed:b4a0f9e2-501a-4b05-a9f4-6de827176df5</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Schiff 说金价可涨三倍，确认要看两个条件</title>
+      <link>https://www.instagram.com/reel/DhDRtCOTbYI/</link>
+      <description>Schiff 说金价可涨三倍，确认要看两个条件</description>
+      <category>股票与经济</category>
+      <guid>feed:38d7fc77-a363-4020-b5f9-e071789c92cf</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
