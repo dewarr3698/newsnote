@@ -5,23 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:16:22 +0000</lastBuildDate>
-    <item>
-      <title>007将回归，詹姆斯·邦德游戏续作公布</title>
-      <link>https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-26a5e940dbef</guid>
-      <category>科技</category>
-      <description>007 will return - James Bond game sequel revealed to be in the works</description>
-      <pubDate>Fri, 18 Dec 2026 18:08:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>秘鲁安第斯山区泥石流致至少21人死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-8da0d7688135</guid>
-      <category>科学</category>
-      <description>At least 21 killed by mudslide in Peruvian Andes</description>
-      <pubDate>Fri, 18 Dec 2026 17:01:26 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 06:15:37 +0000</lastBuildDate>
     <item>
       <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
       <link>https://www.qbitai.com/2026/12/517972.html</link>
@@ -37,6 +21,22 @@
       <category>艺术</category>
       <description>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</description>
       <pubDate>Sat, 19 Dec 2026 00:33:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>007将回归，詹姆斯·邦德游戏续作公布</title>
+      <link>https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-26a5e940dbef</guid>
+      <category>科技</category>
+      <description>007 will return - James Bond game sequel revealed to be in the works</description>
+      <pubDate>Fri, 18 Dec 2026 18:08:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>秘鲁安第斯山区泥石流致至少21人死亡</title>
+      <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-8da0d7688135</guid>
+      <category>科学</category>
+      <description>At least 21 killed by mudslide in Peruvian Andes</description>
+      <pubDate>Fri, 18 Dec 2026 17:01:26 +0000</pubDate>
     </item>
     <item>
       <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
