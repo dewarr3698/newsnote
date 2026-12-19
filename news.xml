@@ -5,46 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:15:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:30:12 +0000</lastBuildDate>
     <item>
-      <title>A股收评：沪指+0.10%，深成指-0.84%，创业板指-1.19%</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-5a9263361b08</guid>
-      <category>股票与经济</category>
-      <description>上证指数3619.74点（+0.10%）；深证成指10722.55点（-0.84%）；创业板指2338.39点（-1.19%）；全市场1631只上涨、3725只下跌、226只平盘；沪深两市成交1.35万亿元。</description>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>海外观察：法国立法写明结婚不等于同意性生活</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-18.md</link>
-      <guid isPermaLink="false">bn-a15589cc0a52</guid>
+      <title>芒焦内因杀害医保高管获刑超35年</title>
+      <link>https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4b35dddc92d3</guid>
       <category>新闻</category>
-      <description>法国立法写明结婚不等于同意性生活</description>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</description>
+      <pubDate>Fri, 18 Dec 2026 23:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>威尔士塑料湿巾禁令生效，执法仍受限</title>
-      <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-af5dff75495d</guid>
-      <category>科学</category>
-      <description>UK's first plastic wet wipes ban begins in Wales but enforcement is limited</description>
-      <pubDate>Fri, 18 Dec 2026 06:03:26 +0000</pubDate>
+      <title>芒焦内因杀害医保公司高管获刑35年</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video</link>
+      <guid isPermaLink="false">bn-ab6a2e3103f2</guid>
+      <category>股票与经济</category>
+      <description>Mangione Gets 35 Years in Prison for Killing Healthcare CEO</description>
+      <pubDate>Fri, 18 Dec 2026 23:28:20 +0000</pubDate>
     </item>
     <item>
-      <title>亚马逊与沃尔玛竞逐更快配送</title>
-      <link>https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-808f45b522c0</guid>
+      <title>赛诺菲支持的生物科技公司申请美国上市</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo</link>
+      <guid isPermaLink="false">bn-c0b6c2f83b33</guid>
+      <category>股票与经济</category>
+      <description>Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO</description>
+      <pubDate>Fri, 18 Dec 2026 23:56:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>蕾哈娜讲述洛杉矶住所遭枪击时的经历</title>
+      <link>https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-9d3aae27a893</guid>
+      <category>新闻</category>
+      <description>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</description>
+      <pubDate>Fri, 18 Dec 2026 23:55:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>不要温良地走入“模范亚裔”的陷阱</title>
+      <link>https://www.huxiu.com/article/4914290.html?f=rss</link>
+      <guid isPermaLink="false">bn-24f8c0401794</guid>
+      <category>商业与金融</category>
+      <description>不要温良地走入“模范亚裔”的陷阱</description>
+      <pubDate>Fri, 18 Dec 2026 23:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线</title>
+      <link>https://www.huxiu.com/article/4914796.html?f=rss</link>
+      <guid isPermaLink="false">bn-afc47c5bd3ec</guid>
+      <category>商业与金融</category>
+      <description>Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线</description>
+      <pubDate>Fri, 18 Dec 2026 22:31:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
+      <link>https://www.qbitai.com/2026/12/517972.html</link>
+      <guid isPermaLink="false">bn-cb926cb8e6fe</guid>
+      <category>人工智能</category>
+      <description>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</description>
+      <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>007将回归，詹姆斯·邦德游戏续作公布</title>
+      <link>https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-26a5e940dbef</guid>
       <category>科技</category>
-      <description>Amazon versus Walmart – the race for faster delivery</description>
-      <pubDate>Fri, 18 Dec 2026 00:02:50 +0000</pubDate>
+      <description>007 will return - James Bond game sequel revealed to be in the works</description>
+      <pubDate>Fri, 18 Dec 2026 18:08:57 +0000</pubDate>
     </item>
     <item>
       <title>秘鲁安第斯山区泥石流致至少13人死亡</title>
       <link>https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-8da0d7688135</guid>
       <category>科学</category>
-      <description>At least 13 killed by mudslide in Peruvian Andes</description>
-      <pubDate>Thu, 17 Dec 2026 20:51:07 +0000</pubDate>
+      <description>At least 21 killed by mudslide in Peruvian Andes</description>
+      <pubDate>Fri, 18 Dec 2026 17:01:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+      <link>https://www.qbitai.com/2026/12/517984.html</link>
+      <guid isPermaLink="false">bn-d9ee6f1891c2</guid>
+      <category>人工智能</category>
+      <description>创造奇迹！腾势Z量产电车纽北圈速第一</description>
+      <pubDate>Fri, 18 Dec 2026 14:40:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
