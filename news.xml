@@ -5,31 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:15:30 +0000</lastBuildDate>
-    <item>
-      <title>芒焦内因杀害医保公司高管获刑35年</title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video</link>
-      <guid isPermaLink="false">bn-ab6a2e3103f2</guid>
-      <category>股票与经济</category>
-      <description>Mangione Gets 35 Years in Prison for Killing Healthcare CEO</description>
-      <pubDate>Fri, 18 Dec 2026 23:28:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>赛诺菲支持的生物科技公司申请美国上市</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo</link>
-      <guid isPermaLink="false">bn-c0b6c2f83b33</guid>
-      <category>股票与经济</category>
-      <description>Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO</description>
-      <pubDate>Fri, 18 Dec 2026 23:56:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>蕾哈娜讲述洛杉矶住所遭枪击时的经历</title>
-      <link>https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-9d3aae27a893</guid>
-      <category>艺术</category>
-      <description>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</description>
-      <pubDate>Sat, 19 Dec 2026 00:33:50 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 04:16:22 +0000</lastBuildDate>
     <item>
       <title>007将回归，詹姆斯·邦德游戏续作公布</title>
       <link>https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -47,20 +23,28 @@
       <pubDate>Fri, 18 Dec 2026 17:01:26 +0000</pubDate>
     </item>
     <item>
-      <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
-      <link>https://www.qbitai.com/2026/12/517984.html</link>
-      <guid isPermaLink="false">bn-d9ee6f1891c2</guid>
-      <category>人工智能</category>
-      <description>创造奇迹！腾势Z量产电车纽北圈速第一</description>
-      <pubDate>Fri, 18 Dec 2026 14:40:25 +0000</pubDate>
-    </item>
-    <item>
       <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
       <link>https://www.qbitai.com/2026/12/517972.html</link>
       <guid isPermaLink="false">bn-cb926cb8e6fe</guid>
       <category>人工智能</category>
       <description>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</description>
       <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>蕾哈娜讲述洛杉矶住所遭枪击时的经历</title>
+      <link>https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-9d3aae27a893</guid>
+      <category>艺术</category>
+      <description>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</description>
+      <pubDate>Sat, 19 Dec 2026 00:33:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+      <link>https://www.qbitai.com/2026/12/517984.html</link>
+      <guid isPermaLink="false">bn-d9ee6f1891c2</guid>
+      <category>人工智能</category>
+      <description>创造奇迹！腾势Z量产电车纽北圈速第一</description>
+      <pubDate>Fri, 18 Dec 2026 14:40:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
