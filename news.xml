@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:14:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:15:12 +0000</lastBuildDate>
     <item>
       <title>探访康涅狄格州圣诞电影取景地</title>
       <link>https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html</link>
@@ -39,14 +39,6 @@
       <pubDate>Sat, 19 Dec 2026 15:56:44 +0000</pubDate>
     </item>
     <item>
-      <title>威尔士20年来最长干旱结束</title>
-      <link>https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-7a1e7e097f16</guid>
-      <category>科学</category>
-      <description>Wales' longest drought in 20 years comes to an end</description>
-      <pubDate>Sat, 19 Dec 2026 19:17:14 +0000</pubDate>
-    </item>
-    <item>
       <title>考生优异成绩引AI作弊怀疑，其后被发现死亡</title>
       <link>https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-85b987025d77</guid>
@@ -61,6 +53,14 @@
       <category>艺术</category>
       <description>Strictly Come Dancing crowns its latest winner</description>
       <pubDate>Sat, 19 Dec 2026 21:49:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>威尔士20年来最长干旱结束</title>
+      <link>https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-7a1e7e097f16</guid>
+      <category>科学</category>
+      <description>Wales' longest drought in 20 years comes to an end</description>
+      <pubDate>Sat, 19 Dec 2026 19:17:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
