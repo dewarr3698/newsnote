@@ -5,15 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:15:33 +0000</lastBuildDate>
-    <item>
-      <title>卡卡切险胜鲍尔，卫冕世界冠军头衔</title>
-      <link>https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-c4b0214ba1fe</guid>
-      <category>新闻</category>
-      <description>Cacace beats Ball in thriller to retain world title</description>
-      <pubDate>Sat, 19 Dec 2026 23:39:27 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 02:15:46 +0000</lastBuildDate>
     <item>
       <title>探访康涅狄格州圣诞电影取景地</title>
       <link>https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html</link>
@@ -29,22 +21,6 @@
       <category>股票与经济</category>
       <description>‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews</description>
       <pubDate>Sat, 19 Dec 2026 21:38:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住</title>
-      <link>https://www.huxiu.com/article/4914996.html?f=rss</link>
-      <guid isPermaLink="false">bn-0363d55f403d</guid>
-      <category>商业与金融</category>
-      <description>年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住</description>
-      <pubDate>Sun, 20 Dec 2026 00:08:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>照镜子，回看40年前日本厢式车的场景化造车</title>
-      <link>https://www.huxiu.com/article/4914994.html?f=rss</link>
-      <guid isPermaLink="false">bn-7bb32ac86315</guid>
-      <category>商业与金融</category>
-      <description>照镜子，回看40年前日本厢式车的场景化造车</description>
-      <pubDate>Sat, 19 Dec 2026 23:10:21 +0000</pubDate>
     </item>
     <item>
       <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
@@ -63,14 +39,6 @@
       <pubDate>Sat, 19 Dec 2026 15:56:44 +0000</pubDate>
     </item>
     <item>
-      <title>《舞动奇迹》新一季冠军揭晓</title>
-      <link>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-fbb9b2774f49</guid>
-      <category>艺术</category>
-      <description>Strictly Come Dancing crowns its latest winner</description>
-      <pubDate>Sat, 19 Dec 2026 21:49:01 +0000</pubDate>
-    </item>
-    <item>
       <title>威尔士20年来最长干旱结束</title>
       <link>https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-7a1e7e097f16</guid>
@@ -82,9 +50,17 @@
       <title>考生优异成绩引AI作弊怀疑，其后被发现死亡</title>
       <link>https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-85b987025d77</guid>
-      <category>新闻</category>
+      <category>科技</category>
       <description>His stunning exam results sparked suspicions of AI cheating - then he was found dead</description>
       <pubDate>Sat, 19 Dec 2026 23:05:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>《舞动奇迹》新一季冠军揭晓</title>
+      <link>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-fbb9b2774f49</guid>
+      <category>艺术</category>
+      <description>Strictly Come Dancing crowns its latest winner</description>
+      <pubDate>Sat, 19 Dec 2026 21:49:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
