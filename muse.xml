@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sun, 20 Dec 2026 04:17:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:16:13 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1219,6 +1219,14 @@
       <description>周三PCE与GDP同到，金价从3657美元进圣诞周</description>
       <category>股票与经济</category>
       <guid>feed:59c6d0f8-99b1-414f-92e6-6b243e8cac51</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>这版淡香精要陈化4到6周</title>
+      <link>https://formulachemistry.com/how-to-make-perfume/</link>
+      <description>这版淡香精要陈化4到6周</description>
+      <category>新闻</category>
+      <guid>feed:81444dbd-9d25-403b-9941-9dae791081be</guid>
       <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
