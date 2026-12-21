@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:05:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:15:31 +0000</lastBuildDate>
     <item>
       <title>A股收评：超4700只个股飘红，三大指数集体收涨</title>
       <link>https://quote.eastmoney.com/</link>
@@ -23,6 +23,14 @@
       <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
     </item>
     <item>
+      <title>乔纳森·普赖斯称痴呆症诊断需要的不只是一张传单</title>
+      <link>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-7bf2e8c67c48</guid>
+      <category>艺术</category>
+      <description>Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet</description>
+      <pubDate>Mon, 21 Dec 2026 06:31:12 +0000</pubDate>
+    </item>
+    <item>
       <title>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</title>
       <link>https://www.qbitai.com/2026/12/518186.html</link>
       <guid isPermaLink="false">bn-47b58e0c3f21</guid>
@@ -31,20 +39,12 @@
       <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
     </item>
     <item>
-      <title>乔纳森·普赖斯称痴呆症诊断需要的不只是一张传单</title>
-      <link>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-7bf2e8c67c48</guid>
+      <title>BBC气象员托马什播出其最后一期天气预报</title>
+      <link>https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-0f28758e8039</guid>
       <category>艺术</category>
-      <description>Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet</description>
-      <pubDate>Sun, 20 Dec 2026 22:03:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>《沙丘》与《复仇者联盟》助推美国周末票房创纪录</title>
-      <link>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4a76022e19c3</guid>
-      <category>艺术</category>
-      <description>'Dunesday' helps smash US box office record with $465m weekend</description>
-      <pubDate>Sun, 20 Dec 2026 20:05:13 +0000</pubDate>
+      <description>Watch: Tomasz Schafernaker presents his last forecast for BBC</description>
+      <pubDate>Sun, 20 Dec 2026 23:52:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
