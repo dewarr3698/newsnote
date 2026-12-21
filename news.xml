@@ -5,54 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:16:14 +0000</lastBuildDate>
     <item>
-      <title>《复仇者联盟：毁灭日》口碑不佳仍有望创票房纪录</title>
-      <link>https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html</link>
-      <guid isPermaLink="false">bn-0b3924c5f455</guid>
+      <title>布拉德·雅各布斯的CKX据报接近完成15亿美元私募</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement</link>
+      <guid isPermaLink="false">bn-644964847235</guid>
+      <category>股票与经济</category>
+      <description>Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement</description>
+      <pubDate>Mon, 21 Dec 2026 00:05:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>12月21日石油市场最新动态与分析</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21</link>
+      <guid isPermaLink="false">bn-d4a8298d76bb</guid>
+      <category>股票与经济</category>
+      <description>Latest Oil Market News and Analysis for Dec. 21</description>
+      <pubDate>Sun, 20 Dec 2026 23:05:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>运毒无人机让印度旁遮普邦陷入恐惧与成瘾问题</title>
+      <link>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-c9413b14385b</guid>
       <category>新闻</category>
-      <description>‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews</description>
-      <pubDate>Sat, 19 Dec 2026 21:38:35 +0000</pubDate>
+      <description>Drug-carrying drones leave India's Punjab gripped by fear and addiction</description>
+      <pubDate>Mon, 21 Dec 2026 00:12:22 +0000</pubDate>
     </item>
     <item>
-      <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
-      <link>https://www.qbitai.com/2026/12/518011.html</link>
-      <guid isPermaLink="false">bn-97ebb147f2c4</guid>
+      <title>BBC气象员托马什播出其最后一期天气预报</title>
+      <link>https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-0f28758e8039</guid>
+      <category>新闻</category>
+      <description>Watch: Tomasz Schafernaker presents his last forecast for BBC</description>
+      <pubDate>Sun, 20 Dec 2026 23:52:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026-2027，七大线下商机预测</title>
+      <link>https://www.huxiu.com/article/4915140.html?f=rss</link>
+      <guid isPermaLink="false">bn-641ce312eb43</guid>
+      <category>商业与金融</category>
+      <description>2026-2027，七大线下商机预测</description>
+      <pubDate>Sun, 20 Dec 2026 23:41:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/518200.html</link>
+      <guid isPermaLink="false">bn-7308d39b6427</guid>
       <category>人工智能</category>
-      <description>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</description>
-      <pubDate>Sat, 19 Dec 2026 15:59:08 +0000</pubDate>
+      <description>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</description>
+      <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
     </item>
     <item>
-      <title>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。</title>
-      <link>https://www.qbitai.com/2026/12/518009.html</link>
-      <guid isPermaLink="false">bn-b02263a62ba6</guid>
+      <title>AI正在校园里，制造一种新的不公平。</title>
+      <link>https://www.huxiu.com/article/4915144.html?f=rss</link>
+      <guid isPermaLink="false">bn-3a48e7bba5d5</guid>
+      <category>商业与金融</category>
+      <description>AI正在校园里，制造一种新的不公平。</description>
+      <pubDate>Mon, 21 Dec 2026 00:05:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</title>
+      <link>https://www.qbitai.com/2026/12/518186.html</link>
+      <guid isPermaLink="false">bn-47b58e0c3f21</guid>
       <category>人工智能</category>
-      <description>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。</description>
-      <pubDate>Sat, 19 Dec 2026 15:56:44 +0000</pubDate>
+      <description>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</description>
+      <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
     </item>
     <item>
-      <title>考生优异成绩引AI作弊怀疑，其后被发现死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-85b987025d77</guid>
-      <category>科技</category>
-      <description>His stunning exam results sparked suspicions of AI cheating - then he was found dead</description>
-      <pubDate>Sat, 19 Dec 2026 23:05:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>威尔士20年来最长干旱结束</title>
-      <link>https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-7a1e7e097f16</guid>
-      <category>科学</category>
-      <description>Wales' longest drought in 20 years comes to an end</description>
-      <pubDate>Sat, 19 Dec 2026 19:17:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>《舞动奇迹》新一季冠军揭晓</title>
-      <link>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-fbb9b2774f49</guid>
+      <title>乔纳森·普赖斯称痴呆症诊断需要的不只是一张传单</title>
+      <link>https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-7bf2e8c67c48</guid>
       <category>艺术</category>
-      <description>Strictly Come Dancing crowns its latest winner</description>
-      <pubDate>Sat, 19 Dec 2026 21:49:01 +0000</pubDate>
+      <description>Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet</description>
+      <pubDate>Sun, 20 Dec 2026 22:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>《沙丘》与《复仇者联盟》助推美国周末票房创纪录</title>
+      <link>https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4a76022e19c3</guid>
+      <category>艺术</category>
+      <description>'Dunesday' helps smash US box office record with $465m weekend</description>
+      <pubDate>Sun, 20 Dec 2026 20:05:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
