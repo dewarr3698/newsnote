@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:15:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:15:51 +0000</lastBuildDate>
     <item>
       <title>海外观察：用了别人剩的2美元，他被全州赌场禁入一年</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-23.md</link>
@@ -47,20 +47,20 @@
       <pubDate>Tue, 22 Dec 2026 23:38:47 +0000</pubDate>
     </item>
     <item>
-      <title>为什么电视价格涨得比通胀还快</title>
-      <link>https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-bccd49909817</guid>
-      <category>科技</category>
-      <description>Why TV prices are beating inflation</description>
-      <pubDate>Wed, 23 Dec 2026 00:01:37 +0000</pubDate>
-    </item>
-    <item>
       <title>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</title>
       <link>https://www.qbitai.com/2026/12/518852.html</link>
       <guid isPermaLink="false">bn-85451de35d0b</guid>
       <category>人工智能</category>
       <description>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</description>
       <pubDate>Tue, 22 Dec 2026 12:54:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>为什么电视价格涨得比通胀还快</title>
+      <link>https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-bccd49909817</guid>
+      <category>科技</category>
+      <description>Why TV prices are beating inflation</description>
+      <pubDate>Wed, 23 Dec 2026 00:01:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
