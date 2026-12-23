@@ -5,38 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:15:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:15:18 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超3900只个股飘绿，三大指数集体收跌</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-59391dc775bf</guid>
-      <category>股票与经济</category>
-      <description>上证指数3603.06点（-0.59%）；深证成指10621.37点（-1.95%）；创业板指2284.84点（-3.40%）；全市场1009只上涨、3983只下跌、90只平盘；沪深两市成交1.43万亿元。</description>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>海外观察：索尼怀旧圣诞帖被骂到删帖，光盘要没了</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-22.md</link>
-      <guid isPermaLink="false">bn-43bb03ed10a3</guid>
+      <title>流星雨与双彩虹：2026年最惊艳的天气照片</title>
+      <link>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-c4f14a746a1e</guid>
       <category>新闻</category>
-      <description>索尼怀旧圣诞帖被骂到删帖，光盘要没了</description>
-      <pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Meteor showers and a double rainbow - your most stunning weather photos of 2026</description>
+      <pubDate>Wed, 23 Dec 2026 00:10:34 +0000</pubDate>
     </item>
     <item>
-      <title>水电项目威胁印度一处生物多样性热点地区</title>
-      <link>https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-09bf2b588042</guid>
-      <category>科学</category>
-      <description>Hydropower project threatens one of India's richest biodiversity hotspots</description>
-      <pubDate>Mon, 21 Dec 2026 23:06:49 +0000</pubDate>
+      <title>以《铁草》闻名的小说家威廉·肯尼迪98岁去世</title>
+      <link>https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html</link>
+      <guid isPermaLink="false">bn-f2002b83b43d</guid>
+      <category>新闻</category>
+      <description>William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98</description>
+      <pubDate>Tue, 22 Dec 2026 23:58:23 +0000</pubDate>
     </item>
     <item>
-      <title>岛真也的漫画将于1月完结</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065</link>
-      <guid isPermaLink="false">bn-3f3650a384d2</guid>
+      <title>伍德赛德125亿美元斯卡伯勒项目首批液化气出运</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project</link>
+      <guid isPermaLink="false">bn-ba8630aac8d5</guid>
+      <category>股票与经济</category>
+      <description>Woodside Ships First LNG From $12.5 Billion Scarborough Project</description>
+      <pubDate>Tue, 22 Dec 2026 23:20:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>把U2打造成摇滚巨星的经纪人保罗·麦吉尼斯去世</title>
+      <link>https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html</link>
+      <guid isPermaLink="false">bn-15996fdb087e</guid>
+      <category>股票与经济</category>
+      <description>Paul McGuinness Has Died. He Made U2 a Rock Colossus.</description>
+      <pubDate>Tue, 22 Dec 2026 23:14:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。</title>
+      <link>https://www.huxiu.com/article/4915991.html?f=rss</link>
+      <guid isPermaLink="false">bn-c6997d68bd50</guid>
+      <category>商业与金融</category>
+      <description>分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。</description>
+      <pubDate>Wed, 23 Dec 2026 00:05:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>猪价暴跌，哈尔滨病猪肉事件，正冲击猪周期</title>
+      <link>https://www.huxiu.com/article/4915743.html?f=rss</link>
+      <guid isPermaLink="false">bn-4f98343f224d</guid>
+      <category>商业与金融</category>
+      <description>猪价暴跌，哈尔滨病猪肉事件，正冲击猪周期</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞</title>
+      <link>https://www.qbitai.com/2026/12/518892.html</link>
+      <guid isPermaLink="false">bn-38b445db8562</guid>
+      <category>人工智能</category>
+      <description>马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞</description>
+      <pubDate>Tue, 22 Dec 2026 23:38:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</title>
+      <link>https://www.qbitai.com/2026/12/518852.html</link>
+      <guid isPermaLink="false">bn-85451de35d0b</guid>
+      <category>人工智能</category>
+      <description>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</description>
+      <pubDate>Tue, 22 Dec 2026 12:54:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>为什么电视价格涨得比通胀还快</title>
+      <link>https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-bccd49909817</guid>
+      <category>科技</category>
+      <description>Why TV prices are beating inflation</description>
+      <pubDate>Wed, 23 Dec 2026 00:01:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>浅野一二O与安彦良和新漫画3月23日推出</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109</link>
+      <guid isPermaLink="false">bn-d1a481982422</guid>
       <category>动漫</category>
-      <description>Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January</description>
-      <pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+      <description>Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
