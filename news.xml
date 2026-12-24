@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:15:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:15:13 +0000</lastBuildDate>
     <item>
       <title>A股收评：超2900只个股飘红，三大指数集体收涨</title>
       <link>https://quote.eastmoney.com/</link>
@@ -23,20 +23,20 @@
       <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>英国150多处防务地点实施无人机限制</title>
+      <link>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-0255ffaf0efd</guid>
+      <category>新闻</category>
+      <description>Drone restrictions introduced at over 150 UK defence sites</description>
+      <pubDate>Thu, 24 Dec 2026 09:11:03 +0000</pubDate>
+    </item>
+    <item>
       <title>中美贸易休战延长至明年7月</title>
       <link>https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html</link>
       <guid isPermaLink="false">bn-d7b4d4d1d647</guid>
-      <category>股票与经济</category>
+      <category>新闻</category>
       <description>U.S. and China Extend Trade Truce to July</description>
       <pubDate>Thu, 24 Dec 2026 06:37:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</title>
-      <link>https://www.qbitai.com/2026/12/519073.html</link>
-      <guid isPermaLink="false">bn-4f3d1b468500</guid>
-      <category>人工智能</category>
-      <description>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</description>
-      <pubDate>Wed, 23 Dec 2026 14:10:35 +0000</pubDate>
     </item>
     <item>
       <title>圣诞前最繁忙出行日，恶劣天气席卷美国</title>
