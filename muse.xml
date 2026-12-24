@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Thu, 24 Dec 2026 00:17:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:17:55 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1299,6 +1299,14 @@
       <description>PCE公布后金价跌破3600美元，加息预期未退</description>
       <category>股票与经济</category>
       <guid>feed:72d49a8d-3d42-4d61-aa55-805cf087ef61</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>Air780EHV 能打电话，前提是 SIM 开通 VoLTE</title>
+      <link>https://docs.openluat.com/faq/2026-12-21/</link>
+      <description>Air780EHV 能打电话，前提是 SIM 开通 VoLTE</description>
+      <category>新闻</category>
+      <guid>feed:5c3f4c8a-2546-480c-9c67-dfbaff88112f</guid>
       <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
