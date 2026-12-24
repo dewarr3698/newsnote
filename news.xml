@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:15:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:15:45 +0000</lastBuildDate>
     <item>
       <title>海外观察：加州将允许把遗体堆肥成土壤</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-24.md</link>
@@ -13,14 +13,6 @@
       <category>新闻</category>
       <description>加州将允许把遗体堆肥成土壤</description>
       <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>圣诞前最繁忙出行日，恶劣天气席卷美国</title>
-      <link>https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-36e1d42fb9e7</guid>
-      <category>新闻</category>
-      <description>Severe weather sweeps across US on busiest travel day before Christmas</description>
-      <pubDate>Thu, 24 Dec 2026 01:46:12 +0000</pubDate>
     </item>
     <item>
       <title>中美贸易休战延长至明年7月</title>
@@ -31,20 +23,20 @@
       <pubDate>Wed, 23 Dec 2026 22:40:21 +0000</pubDate>
     </item>
     <item>
+      <title>圣诞前最繁忙出行日，恶劣天气席卷美国</title>
+      <link>https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-36e1d42fb9e7</guid>
+      <category>科学</category>
+      <description>Severe weather sweeps across US on busiest travel day before Christmas</description>
+      <pubDate>Thu, 24 Dec 2026 01:46:12 +0000</pubDate>
+    </item>
+    <item>
       <title>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</title>
       <link>https://www.qbitai.com/2026/12/519073.html</link>
       <guid isPermaLink="false">bn-4f3d1b468500</guid>
       <category>人工智能</category>
       <description>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</description>
       <pubDate>Wed, 23 Dec 2026 14:10:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>漫画《达尔文事变》第13卷完结</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157</link>
-      <guid isPermaLink="false">bn-5753c698ec42</guid>
-      <category>动漫</category>
-      <description>The Darwin Incident Manga Ends With 13th Volume</description>
-      <pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
