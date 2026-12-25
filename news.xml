@@ -5,46 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:15:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:15:05 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超2900只个股飘红，三大指数集体收涨</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-f0ac31728f25</guid>
+      <title>日本股市外资流入2026年料创13年新高</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026</link>
+      <guid isPermaLink="false">bn-3e3c8aaf1a2a</guid>
       <category>股票与经济</category>
-      <description>上证指数3583.72点（+0.14%）；深证成指10478.06点（+0.39%）；创业板指2238.04点（+0.48%）；全市场2943只上涨、2382只下跌、258只平盘；沪深两市成交1.20万亿元。</description>
-      <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Japan Stock Foreign Inflows Set for 13-Year High in 2026</description>
+      <pubDate>Thu, 24 Dec 2026 23:31:33 +0000</pubDate>
     </item>
     <item>
-      <title>海外观察：加州将允许把遗体堆肥成土壤</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-24.md</link>
-      <guid isPermaLink="false">bn-79a9c63f3e49</guid>
+      <title>墨西哥公用事业公司批准46个可再生能源项目</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects</link>
+      <guid isPermaLink="false">bn-00539f235795</guid>
+      <category>股票与经济</category>
+      <description>Mexico’s Utility Grants Approval To 46 Renewable Energy Projects</description>
+      <pubDate>Thu, 24 Dec 2026 22:48:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>英国医护人员讲述圣诞班次的工作日常</title>
+      <link>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-144c849b753e</guid>
       <category>新闻</category>
-      <description>加州将允许把遗体堆肥成土壤</description>
-      <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
+      <description>What it's like to work the Christmas shift - by those on the NHS front line</description>
+      <pubDate>Fri, 25 Dec 2026 00:06:55 +0000</pubDate>
     </item>
     <item>
-      <title>英国150多处防务地点实施无人机限制</title>
-      <link>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-0255ffaf0efd</guid>
+      <title>看似稳固的世界强权为何可能更脆弱</title>
+      <link>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-6759dfd7519b</guid>
       <category>新闻</category>
-      <description>Drone restrictions introduced at over 150 UK defence sites</description>
-      <pubDate>Thu, 24 Dec 2026 09:11:03 +0000</pubDate>
+      <description>Why the world's seemingly unshakeable powers may be more fragile than they look</description>
+      <pubDate>Fri, 25 Dec 2026 00:02:53 +0000</pubDate>
     </item>
     <item>
-      <title>中美贸易休战延长至明年7月</title>
-      <link>https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html</link>
-      <guid isPermaLink="false">bn-d7b4d4d1d647</guid>
-      <category>新闻</category>
-      <description>U.S. and China Extend Trade Truce to July</description>
-      <pubDate>Thu, 24 Dec 2026 06:37:53 +0000</pubDate>
+      <title>找个人工客服，越来越难了</title>
+      <link>https://www.huxiu.com/article/4916795.html?f=rss</link>
+      <guid isPermaLink="false">bn-15131a4100ea</guid>
+      <category>商业与金融</category>
+      <description>找个人工客服，越来越难了</description>
+      <pubDate>Fri, 25 Dec 2026 00:13:24 +0000</pubDate>
     </item>
     <item>
-      <title>圣诞前最繁忙出行日，恶劣天气席卷美国</title>
-      <link>https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-36e1d42fb9e7</guid>
+      <title>新药首发定价新规明年1月实施：满分150，企业怎么拿更高分？更高分能定更高价吗？</title>
+      <link>https://www.huxiu.com/article/4916794.html?f=rss</link>
+      <guid isPermaLink="false">bn-22bfce41fb0e</guid>
+      <category>商业与金融</category>
+      <description>新药首发定价新规明年1月实施：满分150，企业怎么拿更高分？更高分能定更高价吗？</description>
+      <pubDate>Fri, 25 Dec 2026 00:10:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>刚果（金）金沙萨洪水致至少115人死亡</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-6cc525514830</guid>
       <category>科学</category>
-      <description>Severe weather sweeps across US on busiest travel day before Christmas</description>
-      <pubDate>Thu, 24 Dec 2026 01:46:12 +0000</pubDate>
+      <description>DR Congo floods kill at least 115 in Kinshasa</description>
+      <pubDate>Thu, 24 Dec 2026 23:14:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化</title>
+      <link>https://www.qbitai.com/2026/12/519232.html</link>
+      <guid isPermaLink="false">bn-91e03c4b1a47</guid>
+      <category>人工智能</category>
+      <description>OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化</description>
+      <pubDate>Thu, 24 Dec 2026 06:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>在圣诞岛与上亿只螃蟹共度圣诞节</title>
+      <link>https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-87706ecd59bf</guid>
+      <category>科学</category>
+      <description>I'm spending Christmas Day on Christmas Island with 100 million crabs</description>
+      <pubDate>Thu, 24 Dec 2026 22:02:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>音乐人平安夜街头演出致敬格伦·汉萨德</title>
+      <link>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-bcb932ecac67</guid>
+      <category>艺术</category>
+      <description>Musicians' emotional tribute to Glen Hansard at Christmas Eve busk</description>
+      <pubDate>Thu, 24 Dec 2026 21:31:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
