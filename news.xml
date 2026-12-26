@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:15:42 +0000</lastBuildDate>
     <item>
       <title>英国玩家圣诞日中欧洲百万彩票4480万英镑</title>
       <link>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -39,36 +39,12 @@
       <pubDate>Fri, 25 Dec 2026 22:56:26 +0000</pubDate>
     </item>
     <item>
-      <title>贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</title>
-      <link>https://www.huxiu.com/article/4917134.html?f=rss</link>
-      <guid isPermaLink="false">bn-f4fb8e00562a</guid>
-      <category>商业与金融</category>
-      <description>贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</description>
-      <pubDate>Fri, 25 Dec 2026 23:11:36 +0000</pubDate>
-    </item>
-    <item>
       <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
       <link>https://www.qbitai.com/2026/12/519501.html</link>
       <guid isPermaLink="false">bn-a63f6d43c1a7</guid>
       <category>人工智能</category>
       <description>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</description>
       <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>安踏去NBA抢人</title>
-      <link>https://www.huxiu.com/article/4917133.html?f=rss</link>
-      <guid isPermaLink="false">bn-62b8c4902055</guid>
-      <category>商业与金融</category>
-      <description>安踏去NBA抢人</description>
-      <pubDate>Fri, 25 Dec 2026 23:06:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Seven Seas引进《大兔子看上我》等18部漫画</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636</link>
-      <guid isPermaLink="false">bn-2cb2de3db80d</guid>
-      <category>动漫</category>
-      <description>Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles</description>
-      <pubDate>Fri, 25 Dec 2026 21:55:34 +0000</pubDate>
     </item>
     <item>
       <title>Wham《Last Christmas》成第75首圣诞冠军单曲</title>
@@ -85,6 +61,14 @@
       <category>人工智能</category>
       <description>罕见，马斯克刚收购了一家德国公司</description>
       <pubDate>Fri, 25 Dec 2026 06:46:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seven Seas引进《大兔子看上我》等18部漫画</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636</link>
+      <guid isPermaLink="false">bn-2cb2de3db80d</guid>
+      <category>动漫</category>
+      <description>Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles</description>
+      <pubDate>Fri, 25 Dec 2026 21:55:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
