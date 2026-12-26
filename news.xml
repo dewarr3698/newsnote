@@ -5,38 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:15:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:15:30 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超4700只个股飘绿，三大指数集体收跌</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-42bb343aaf6d</guid>
+      <title>英国玩家圣诞日中欧洲百万彩票4480万英镑</title>
+      <link>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-d306f0801c61</guid>
+      <category>新闻</category>
+      <description>UK player wins EuroMillions £44.8m Christmas Day jackpot</description>
+      <pubDate>Sat, 26 Dec 2026 00:07:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>手头拮据的英国人靠节礼日促销买必需品</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials</link>
+      <guid isPermaLink="false">bn-1c9424a5f4a7</guid>
       <category>股票与经济</category>
-      <description>上证指数3557.74点（-0.73%）；深证成指10310.05点（-1.60%）；创业板指2189.33点（-2.18%）；全市场734只上涨、4788只下跌、62只平盘；沪深两市成交1.23万亿元。</description>
-      <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Cash-Strapped Britons Turn to Boxing Day Sales for Essentials</description>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 +0000</pubDate>
     </item>
     <item>
-      <title>刚果（金）金沙萨洪水致至少115人死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-6cc525514830</guid>
-      <category>科学</category>
-      <description>DR Congo floods kill at least 115 in Kinshasa</description>
-      <pubDate>Thu, 24 Dec 2026 23:14:26 +0000</pubDate>
+      <title>冰泳者失去耐寒力后又重新找回</title>
+      <link>https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-b27568227098</guid>
+      <category>新闻</category>
+      <description>The ice swimmer who lost her tolerance to cold... and then found it again</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:55 +0000</pubDate>
     </item>
     <item>
-      <title>在圣诞岛与上亿只螃蟹共度圣诞节</title>
-      <link>https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-87706ecd59bf</guid>
-      <category>科学</category>
-      <description>I'm spending Christmas Day on Christmas Island with 100 million crabs</description>
-      <pubDate>Thu, 24 Dec 2026 22:02:12 +0000</pubDate>
+      <title>卡塔尔坐拥巨量天然气仍向美国采购</title>
+      <link>https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</link>
+      <guid isPermaLink="false">bn-35cbd12e868a</guid>
+      <category>股票与经济</category>
+      <description>Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America</description>
+      <pubDate>Fri, 25 Dec 2026 22:56:26 +0000</pubDate>
     </item>
     <item>
-      <title>音乐人平安夜街头演出致敬格伦·汉萨德</title>
-      <link>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-bcb932ecac67</guid>
+      <title>贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</title>
+      <link>https://www.huxiu.com/article/4917134.html?f=rss</link>
+      <guid isPermaLink="false">bn-f4fb8e00562a</guid>
+      <category>商业与金融</category>
+      <description>贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</description>
+      <pubDate>Fri, 25 Dec 2026 23:11:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
+      <link>https://www.qbitai.com/2026/12/519501.html</link>
+      <guid isPermaLink="false">bn-a63f6d43c1a7</guid>
+      <category>人工智能</category>
+      <description>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</description>
+      <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>安踏去NBA抢人</title>
+      <link>https://www.huxiu.com/article/4917133.html?f=rss</link>
+      <guid isPermaLink="false">bn-62b8c4902055</guid>
+      <category>商业与金融</category>
+      <description>安踏去NBA抢人</description>
+      <pubDate>Fri, 25 Dec 2026 23:06:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seven Seas引进《大兔子看上我》等18部漫画</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636</link>
+      <guid isPermaLink="false">bn-2cb2de3db80d</guid>
+      <category>动漫</category>
+      <description>Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles</description>
+      <pubDate>Fri, 25 Dec 2026 21:55:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wham《Last Christmas》成第75首圣诞冠军单曲</title>
+      <link>https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-d6a07472e36e</guid>
       <category>艺术</category>
-      <description>Musicians' emotional tribute to Glen Hansard at Christmas Eve busk</description>
-      <pubDate>Thu, 24 Dec 2026 21:31:04 +0000</pubDate>
+      <description>Wham's Last Christmas makes history as the 75th Christmas number one</description>
+      <pubDate>Fri, 25 Dec 2026 15:19:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>罕见，马斯克刚收购了一家德国公司</title>
+      <link>https://www.qbitai.com/2026/12/519455.html</link>
+      <guid isPermaLink="false">bn-f94ea086e32e</guid>
+      <category>人工智能</category>
+      <description>罕见，马斯克刚收购了一家德国公司</description>
+      <pubDate>Fri, 25 Dec 2026 06:46:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
