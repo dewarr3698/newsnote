@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:15:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:14:55 +0000</lastBuildDate>
     <item>
       <title>手头拮据的英国人靠节礼日促销买必需品</title>
       <link>https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials</link>
@@ -18,17 +18,9 @@
       <title>卡塔尔坐拥巨量天然气仍向美国采购</title>
       <link>https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html</link>
       <guid isPermaLink="false">bn-35cbd12e868a</guid>
-      <category>股票与经济</category>
+      <category>新闻</category>
       <description>Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America</description>
       <pubDate>Fri, 25 Dec 2026 22:56:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Seven Seas引进《大兔子看上我》等18部漫画</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636</link>
-      <guid isPermaLink="false">bn-2cb2de3db80d</guid>
-      <category>动漫</category>
-      <description>Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles</description>
-      <pubDate>Fri, 25 Dec 2026 21:55:34 +0000</pubDate>
     </item>
     <item>
       <title>Wham《Last Christmas》成第75首圣诞冠军单曲</title>
@@ -37,6 +29,14 @@
       <category>艺术</category>
       <description>Wham's Last Christmas makes history as the 75th Christmas number one</description>
       <pubDate>Fri, 25 Dec 2026 15:19:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seven Seas引进《大兔子看上我》等18部漫画</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636</link>
+      <guid isPermaLink="false">bn-2cb2de3db80d</guid>
+      <category>动漫</category>
+      <description>Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles</description>
+      <pubDate>Fri, 25 Dec 2026 21:55:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
