@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:18:44 +0000</lastBuildDate>
     <item>
       <title>经济承压，尼日利亚人仍过热闹12月</title>
       <link>https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -23,36 +23,12 @@
       <pubDate>Sat, 26 Dec 2026 23:56:56 +0000</pubDate>
     </item>
     <item>
-      <title>2026年度问答第三期</title>
-      <link>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-6f1d6bdcd013</guid>
-      <category>新闻</category>
-      <description>Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?</description>
-      <pubDate>Sat, 26 Dec 2026 23:51:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>十余架空军加油机降落佛罗里达</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald</link>
-      <guid isPermaLink="false">bn-44c6f158d750</guid>
-      <category>股票与经济</category>
-      <description>More Than Dozen Air Force Tankers Land in Florida: Miami Herald</description>
-      <pubDate>Sat, 26 Dec 2026 15:56:42 +0000</pubDate>
-    </item>
-    <item>
       <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
       <link>https://www.qbitai.com/2026/12/519644.html</link>
       <guid isPermaLink="false">bn-2dd57b3e56cf</guid>
       <category>人工智能</category>
       <description>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</description>
       <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>哈利·波特新剧英国流媒体观看达270万</title>
-      <link>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4baef6d67c7d</guid>
-      <category>艺术</category>
-      <description>Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels</description>
-      <pubDate>Sat, 26 Dec 2026 16:34:51 +0000</pubDate>
     </item>
     <item>
       <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
@@ -69,6 +45,14 @@
       <category>动漫</category>
       <description>Horror Manga Creator Hideshi Hino Dies at 80</description>
       <pubDate>Sat, 26 Dec 2026 18:47:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>哈利·波特新剧英国流媒体观看达270万</title>
+      <link>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4baef6d67c7d</guid>
+      <category>艺术</category>
+      <description>Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels</description>
+      <pubDate>Sat, 26 Dec 2026 16:34:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
