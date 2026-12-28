@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Mon, 28 Dec 2026 02:19:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:16:08 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1363,6 +1363,14 @@
       <description>GitHub 密钥扫描新增 Anthropic 与 Baseten 检测器</description>
       <category>新闻</category>
       <guid>feed:cd1fac51-5935-445a-9dee-6c74d0ced17e</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>伦敦金周一失守3600美元</title>
+      <link>https://m.ccmn.cn/mnewsinfo/a0f09c59566f4dbca24709666e8fa4c4.html</link>
+      <description>伦敦金周一失守3600美元</description>
+      <category>股票与经济</category>
+      <guid>feed:9d5a1fb9-337c-4941-bb8a-7241b1e08c7b</guid>
       <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
