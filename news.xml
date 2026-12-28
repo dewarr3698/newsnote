@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:09:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:15:46 +0000</lastBuildDate>
     <item>
       <title>A股收评：沪指-0.11%，深成指-0.34%，创业板指+0.23%</title>
       <link>https://quote.eastmoney.com/</link>
@@ -45,14 +45,6 @@
       <category>科学</category>
       <description>Astronauts complete six-hour spacewalk to fix faulty pump on ISS</description>
       <pubDate>Sun, 27 Dec 2026 21:44:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
-      <link>https://www.qbitai.com/2026/12/519794.html</link>
-      <guid isPermaLink="false">bn-026135c38645</guid>
-      <category>人工智能</category>
-      <description>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</description>
-      <pubDate>Sun, 27 Dec 2026 04:35:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
