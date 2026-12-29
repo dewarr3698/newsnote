@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:15:01 +0000</lastBuildDate>
     <item>
       <title>A股收评：超3300只个股飘红，三大指数集体收涨</title>
       <link>https://quote.eastmoney.com/</link>
@@ -21,22 +21,6 @@
       <category>新闻</category>
       <description>索尼悄改隐私政策，玩家数据可用来训AI</description>
       <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
-      <link>https://www.qbitai.com/2026/12/519897.html</link>
-      <guid isPermaLink="false">bn-256f11e8a4ca</guid>
-      <category>人工智能</category>
-      <description>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</description>
-      <pubDate>Mon, 28 Dec 2026 05:51:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
-      <link>https://www.qbitai.com/2026/12/519893.html</link>
-      <guid isPermaLink="false">bn-1eb4b7be2329</guid>
-      <category>人工智能</category>
-      <description>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</description>
-      <pubDate>Mon, 28 Dec 2026 03:59:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
