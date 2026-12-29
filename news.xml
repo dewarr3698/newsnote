@@ -5,46 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:15:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:15:55 +0000</lastBuildDate>
     <item>
-      <title>A股收评：沪指-0.11%，深成指-0.34%，创业板指+0.23%</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-dcdb3c4000b2</guid>
+      <title>12月29日油市最新动态与分析</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29</link>
+      <guid isPermaLink="false">bn-429fa7e5b920</guid>
       <category>股票与经济</category>
-      <description>上证指数3553.67点（-0.11%）；深证成指10274.88点（-0.34%）；创业板指2194.40点（+0.23%）；全市场1907只上涨、3194只下跌、183只平盘；沪深两市成交1.13万亿元。</description>
-      <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Latest Oil Market News and Analysis for Dec. 29</description>
+      <pubDate>Mon, 28 Dec 2026 23:08:52 +0000</pubDate>
     </item>
     <item>
-      <title>海外观察：日本丙午年，六十年前少生四分之一孩子</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-28.md</link>
-      <guid isPermaLink="false">bn-6a3ea08adc1e</guid>
+      <title>年底复盘，一定要问自己的20个问题</title>
+      <link>https://www.huxiu.com/article/4917834.html?f=rss</link>
+      <guid isPermaLink="false">bn-3a01bd4b02d5</guid>
+      <category>商业与金融</category>
+      <description>年底复盘，一定要问自己的20个问题</description>
+      <pubDate>Tue, 29 Dec 2026 00:01:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>纳斯达克高管称世界处于转型时刻</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video</link>
+      <guid isPermaLink="false">bn-7a8774f50534</guid>
+      <category>股票与经济</category>
+      <description>World is in a transitional moment: NASDAQ’s Friedman</description>
+      <pubDate>Mon, 28 Dec 2026 20:39:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>软件报价低到离谱，连甲方都受不了了</title>
+      <link>https://www.huxiu.com/article/4917855.html?f=rss</link>
+      <guid isPermaLink="false">bn-c697e4058863</guid>
+      <category>商业与金融</category>
+      <description>软件报价低到离谱，连甲方都受不了了</description>
+      <pubDate>Tue, 29 Dec 2026 00:08:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
+      <link>https://www.qbitai.com/2026/12/519897.html</link>
+      <guid isPermaLink="false">bn-256f11e8a4ca</guid>
+      <category>人工智能</category>
+      <description>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</description>
+      <pubDate>Mon, 28 Dec 2026 05:51:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
+      <link>https://www.qbitai.com/2026/12/519893.html</link>
+      <guid isPermaLink="false">bn-1eb4b7be2329</guid>
+      <category>人工智能</category>
+      <description>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</description>
+      <pubDate>Mon, 28 Dec 2026 03:59:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>好莱坞演员兰斯·亨里克森去世，享年86岁</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290</link>
+      <guid isPermaLink="false">bn-466472b0d8d1</guid>
+      <category>动漫</category>
+      <description>Hollywood Actor Lance Henriksen Dies at 86</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tokyopop引进3部BL漫画等多部作品</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223</link>
+      <guid isPermaLink="false">bn-9e9e3a378757</guid>
+      <category>动漫</category>
+      <description>Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus</description>
+      <pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>强风暴将给美国东北部带来雨雪大风</title>
+      <link>https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html</link>
+      <guid isPermaLink="false">bn-336726e0cfcb</guid>
       <category>新闻</category>
-      <description>日本丙午年，六十年前少生四分之一孩子</description>
-      <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Nor’easter Batters the East Coast With Rain, Snow and High Winds</description>
+      <pubDate>Mon, 28 Dec 2026 23:34:58 +0000</pubDate>
     </item>
     <item>
-      <title>喀麦隆体育场演唱会前踩踏致20多人死亡</title>
-      <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-77a411f00231</guid>
-      <category>艺术</category>
-      <description>More than 20 killed in crush at Cameroon stadium before Tiakola concert</description>
-      <pubDate>Sun, 27 Dec 2026 21:55:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国东北部迎接又一场强冬季风暴</title>
-      <link>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-c1affd856d14</guid>
-      <category>科学</category>
-      <description>US northeast braces for another powerful winter storm</description>
-      <pubDate>Sun, 27 Dec 2026 22:04:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>宇航员完成六小时太空行走，修复空间站水泵</title>
-      <link>https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-9defaf17cb95</guid>
-      <category>科学</category>
-      <description>Astronauts complete six-hour spacewalk to fix faulty pump on ISS</description>
-      <pubDate>Sun, 27 Dec 2026 21:44:10 +0000</pubDate>
+      <title>加州本周风暴带来大雨、降雪和大风</title>
+      <link>https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html</link>
+      <guid isPermaLink="false">bn-362b4a58ef0f</guid>
+      <category>新闻</category>
+      <description>California Storms Bring Heavy Rain, Snow and Winds This Week</description>
+      <pubDate>Mon, 28 Dec 2026 23:25:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
