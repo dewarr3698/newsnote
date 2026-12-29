@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:15:23 +0000</lastBuildDate>
     <item>
       <title>海外观察：索尼悄改隐私政策，玩家数据可用来训AI</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-29.md</link>
@@ -13,22 +13,6 @@
       <category>新闻</category>
       <description>索尼悄改隐私政策，玩家数据可用来训AI</description>
       <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>强风暴将给美国东北部带来雨雪大风</title>
-      <link>https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html</link>
-      <guid isPermaLink="false">bn-336726e0cfcb</guid>
-      <category>新闻</category>
-      <description>Nor’easter Batters the East Coast With Rain, Snow and High Winds</description>
-      <pubDate>Tue, 29 Dec 2026 01:40:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>加州本周风暴带来大雨、降雪和大风</title>
-      <link>https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html</link>
-      <guid isPermaLink="false">bn-362b4a58ef0f</guid>
-      <category>新闻</category>
-      <description>California Storms Bring Heavy Rain, Snow and Winds This Week</description>
-      <pubDate>Mon, 28 Dec 2026 23:25:29 +0000</pubDate>
     </item>
     <item>
       <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
