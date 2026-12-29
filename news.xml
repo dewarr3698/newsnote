@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:15:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:15:00 +0000</lastBuildDate>
     <item>
       <title>海外观察：索尼悄改隐私政策，玩家数据可用来训AI</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-29.md</link>
@@ -31,14 +31,6 @@
       <pubDate>Mon, 28 Dec 2026 23:25:29 +0000</pubDate>
     </item>
     <item>
-      <title>12月29日油市最新动态与分析</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29</link>
-      <guid isPermaLink="false">bn-429fa7e5b920</guid>
-      <category>股票与经济</category>
-      <description>Latest Oil Market News and Analysis for Dec. 29</description>
-      <pubDate>Mon, 28 Dec 2026 23:08:52 +0000</pubDate>
-    </item>
-    <item>
       <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
       <link>https://www.qbitai.com/2026/12/519897.html</link>
       <guid isPermaLink="false">bn-256f11e8a4ca</guid>
@@ -53,22 +45,6 @@
       <category>人工智能</category>
       <description>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</description>
       <pubDate>Mon, 28 Dec 2026 03:59:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>好莱坞演员兰斯·亨里克森去世，享年86岁</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290</link>
-      <guid isPermaLink="false">bn-466472b0d8d1</guid>
-      <category>动漫</category>
-      <description>Hollywood Actor Lance Henriksen Dies at 86</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tokyopop引进3部BL漫画等多部作品</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223</link>
-      <guid isPermaLink="false">bn-9e9e3a378757</guid>
-      <category>动漫</category>
-      <description>Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus</description>
-      <pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
