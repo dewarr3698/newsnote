@@ -5,22 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:15:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:15:06 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超3300只个股飘红，三大指数集体收涨</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-0296689a4d75</guid>
+      <title>12月30日石油市场最新消息与分析</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30</link>
+      <guid isPermaLink="false">bn-03ef585309ff</guid>
       <category>股票与经济</category>
-      <description>上证指数3562.50点（+0.25%）；深证成指10317.81点（+0.42%）；创业板指2199.48点（+0.23%）；全市场3379只上涨、1853只下跌、152只平盘；沪深两市成交1.16万亿元。</description>
-      <pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Latest Oil Market News and Analysis for Dec. 30</description>
+      <pubDate>Tue, 29 Dec 2026 23:13:09 +0000</pubDate>
     </item>
     <item>
-      <title>海外观察：索尼悄改隐私政策，玩家数据可用来训AI</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-29.md</link>
-      <guid isPermaLink="false">bn-1ac99d58b79a</guid>
+      <title>2027年市场是继续上涨还是大幅波动</title>
+      <link>https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html</link>
+      <guid isPermaLink="false">bn-69d0b98055d8</guid>
+      <category>股票与经济</category>
+      <description>Rally or Roller Coaster? What Could Make or Break Markets in 2027.</description>
+      <pubDate>Tue, 29 Dec 2026 21:20:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>一艘船屋漂入波士顿洛根机场附近</title>
+      <link>https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</link>
+      <guid isPermaLink="false">bn-fbe342d9b6af</guid>
       <category>新闻</category>
-      <description>索尼悄改隐私政策，玩家数据可用来训AI</description>
-      <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
+      <description>A Houseboat Floated into Logan Airport in Boston</description>
+      <pubDate>Wed, 30 Dec 2026 00:05:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
+      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4bd7ddb8203d</guid>
+      <category>新闻</category>
+      <description>Four dead after storms in US northeast as West Coast braces for more severe weather</description>
+      <pubDate>Tue, 29 Dec 2026 23:46:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>谷歌两款Gemini4模型代码被盗，FBI 介入调查</title>
+      <link>https://www.huxiu.com/article/4918249.html?f=rss</link>
+      <guid isPermaLink="false">bn-f8efe85debe8</guid>
+      <category>商业与金融</category>
+      <description>谷歌两款Gemini4模型代码被盗，FBI 介入调查</description>
+      <pubDate>Wed, 30 Dec 2026 00:10:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>房价的“回本僵局”：买家等低点，卖家等反弹</title>
+      <link>https://www.huxiu.com/article/4918250.html?f=rss</link>
+      <guid isPermaLink="false">bn-86845efeef24</guid>
+      <category>商业与金融</category>
+      <description>房价的“回本僵局”：买家等低点，卖家等反弹</description>
+      <pubDate>Wed, 30 Dec 2026 00:11:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>高达W漫画《0.5 Point Half》完结</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283</link>
+      <guid isPermaLink="false">bn-5c135f3df9ef</guid>
+      <category>动漫</category>
+      <description>Gundam Wing 0.5 Point Half Preventer-7 Manga Ends</description>
+      <pubDate>Tue, 29 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
+      <link>https://www.qbitai.com/2026/12/520025.html</link>
+      <guid isPermaLink="false">bn-f221a9abf2e2</guid>
+      <category>人工智能</category>
+      <description>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</description>
+      <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
+      <link>https://www.qbitai.com/2026/12/520014.html</link>
+      <guid isPermaLink="false">bn-739ad02d4903</guid>
+      <category>人工智能</category>
+      <description>用iPhone直接开发App，OpenAI新功能把Mac省了</description>
+      <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>漫画《让我听听你的心跳》完结</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269</link>
+      <guid isPermaLink="false">bn-b139b7859598</guid>
+      <category>动漫</category>
+      <description>Let Me Listen to Your Heartbeat Manga Ends</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
