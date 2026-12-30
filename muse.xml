@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Tue, 29 Dec 2026 10:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:16:16 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1388,6 +1388,14 @@
       <category>股票与经济</category>
       <guid>feed:b784c2f7-80ad-4974-a906-d26c9d9d59d9</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>现货黄金在美联储纪要前跌超1%</title>
+      <link>https://english.ajel.sa/business/d9auxxi1u</link>
+      <description>现货黄金在美联储纪要前跌超1%</description>
+      <category>股票与经济</category>
+      <guid>feed:a2b60bdc-5450-4a00-a793-1875cbef9e19</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
