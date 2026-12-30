@@ -5,15 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:15:01 +0000</lastBuildDate>
-    <item>
-      <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
-      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4bd7ddb8203d</guid>
-      <category>新闻</category>
-      <description>Four dead after storms in US northeast as West Coast braces for severe weather</description>
-      <pubDate>Wed, 30 Dec 2026 02:28:36 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 06:14:51 +0000</lastBuildDate>
     <item>
       <title>一艘船屋漂入波士顿洛根机场附近</title>
       <link>https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</link>
@@ -31,12 +23,12 @@
       <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
     </item>
     <item>
-      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
-      <link>https://www.qbitai.com/2026/12/520014.html</link>
-      <guid isPermaLink="false">bn-739ad02d4903</guid>
-      <category>人工智能</category>
-      <description>用iPhone直接开发App，OpenAI新功能把Mac省了</description>
-      <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
+      <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
+      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4bd7ddb8203d</guid>
+      <category>科学</category>
+      <description>Four dead after storms in US northeast as West Coast braces for severe weather</description>
+      <pubDate>Wed, 30 Dec 2026 02:28:36 +0000</pubDate>
     </item>
     <item>
       <title>漫画《让我听听你的心跳》完结</title>
@@ -45,6 +37,14 @@
       <category>动漫</category>
       <description>Let Me Listen to Your Heartbeat Manga Ends</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
+      <link>https://www.qbitai.com/2026/12/520014.html</link>
+      <guid isPermaLink="false">bn-739ad02d4903</guid>
+      <category>人工智能</category>
+      <description>用iPhone直接开发App，OpenAI新功能把Mac省了</description>
+      <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
