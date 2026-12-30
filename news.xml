@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:14:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:05:30 +0000</lastBuildDate>
+    <item>
+      <title>A股收评：沪指+0.59%，深成指+0.06%，创业板指-0.19%</title>
+      <link>https://quote.eastmoney.com/</link>
+      <guid isPermaLink="false">bn-2c949d096b68</guid>
+      <category>股票与经济</category>
+      <description>上证指数3583.57点（+0.59%）；深证成指10324.18点（+0.06%）；创业板指2195.34点（-0.19%）；全市场1365只上涨、4130只下跌、89只平盘；沪深两市成交1.25万亿元。</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>一艘船屋漂入波士顿洛根机场附近</title>
       <link>https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</link>
@@ -13,14 +21,6 @@
       <category>新闻</category>
       <description>A Houseboat Floated into Logan Airport in Boston</description>
       <pubDate>Wed, 30 Dec 2026 00:14:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
-      <link>https://www.qbitai.com/2026/12/520025.html</link>
-      <guid isPermaLink="false">bn-f221a9abf2e2</guid>
-      <category>人工智能</category>
-      <description>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</description>
-      <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
     </item>
     <item>
       <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
@@ -37,6 +37,14 @@
       <category>动漫</category>
       <description>Let Me Listen to Your Heartbeat Manga Ends</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
+      <link>https://www.qbitai.com/2026/12/520025.html</link>
+      <guid isPermaLink="false">bn-f221a9abf2e2</guid>
+      <category>人工智能</category>
+      <description>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</description>
+      <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
     </item>
     <item>
       <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
