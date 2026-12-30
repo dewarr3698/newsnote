@@ -5,7 +5,15 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:15:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:15:01 +0000</lastBuildDate>
+    <item>
+      <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
+      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-4bd7ddb8203d</guid>
+      <category>新闻</category>
+      <description>Four dead after storms in US northeast as West Coast braces for severe weather</description>
+      <pubDate>Wed, 30 Dec 2026 02:28:36 +0000</pubDate>
+    </item>
     <item>
       <title>一艘船屋漂入波士顿洛根机场附近</title>
       <link>https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html</link>
@@ -13,30 +21,6 @@
       <category>新闻</category>
       <description>A Houseboat Floated into Logan Airport in Boston</description>
       <pubDate>Wed, 30 Dec 2026 00:14:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>12月30日石油市场最新消息与分析</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30</link>
-      <guid isPermaLink="false">bn-03ef585309ff</guid>
-      <category>股票与经济</category>
-      <description>Latest Oil Market News and Analysis for Dec. 30</description>
-      <pubDate>Tue, 29 Dec 2026 23:13:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>2027年市场是继续上涨还是大幅波动</title>
-      <link>https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html</link>
-      <guid isPermaLink="false">bn-69d0b98055d8</guid>
-      <category>股票与经济</category>
-      <description>Rally or Roller Coaster? What Could Make or Break Markets in 2027.</description>
-      <pubDate>Tue, 29 Dec 2026 21:20:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>美国东北部风暴致四人死亡，西海岸迎恶劣天气</title>
-      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-4bd7ddb8203d</guid>
-      <category>科学</category>
-      <description>Four dead after storms in US northeast as West Coast braces for more severe weather</description>
-      <pubDate>Tue, 29 Dec 2026 23:46:29 +0000</pubDate>
     </item>
     <item>
       <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
@@ -61,14 +45,6 @@
       <category>动漫</category>
       <description>Let Me Listen to Your Heartbeat Manga Ends</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>高达W漫画《0.5 Point Half》完结</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283</link>
-      <guid isPermaLink="false">bn-5c135f3df9ef</guid>
-      <category>动漫</category>
-      <description>Gundam Wing 0.5 Point Half Preventer-7 Manga Ends</description>
-      <pubDate>Tue, 29 Dec 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
