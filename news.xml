@@ -5,14 +5,14 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:16:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:15:20 +0000</lastBuildDate>
     <item>
-      <title>危机频发一年后，油市为2027年过剩做准备</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises</link>
-      <guid isPermaLink="false">bn-939d73f7c870</guid>
-      <category>股票与经济</category>
-      <description>Oil Market Braces for 2027 Surplus After a Year Beset by Crises</description>
-      <pubDate>Wed, 30 Dec 2026 23:01:59 +0000</pubDate>
+      <title>海外观察：科考船舵轴渗出黑黏液，竟藏未知微生物</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-31.md</link>
+      <guid isPermaLink="false">bn-5ccadf0d6fdc</guid>
+      <category>新闻</category>
+      <description>科考船舵轴渗出黑黏液，竟藏未知微生物</description>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>现代起亚因发动机易起火付8000万美元和解金</title>
@@ -20,39 +20,7 @@
       <guid isPermaLink="false">bn-3c9d7fa685d5</guid>
       <category>股票与经济</category>
       <description>Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines</description>
-      <pubDate>Wed, 30 Dec 2026 21:59:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>英格兰沿海步道因海水侵蚀面临改线</title>
-      <link>https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-ebf12dab47a2</guid>
-      <category>新闻</category>
-      <description>England's record-breaking coastal path facing rerouting in battle with sea</description>
-      <pubDate>Thu, 31 Dec 2026 00:10:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>成本上涨与停电担忧下，英国保供电之战</title>
-      <link>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-86d2688b078d</guid>
-      <category>新闻</category>
-      <description>Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on</description>
-      <pubDate>Thu, 31 Dec 2026 00:07:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>华尔街投行看多2027年的A股？理由是什么？</title>
-      <link>https://www.huxiu.com/article/4916883.html?f=rss</link>
-      <guid isPermaLink="false">bn-783323fa2ab9</guid>
-      <category>商业与金融</category>
-      <description>华尔街投行看多2027年的A股？理由是什么？</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>火车是如何落地近代中国的？（上）</title>
-      <link>https://www.huxiu.com/article/4918628.html?f=rss</link>
-      <guid isPermaLink="false">bn-e05635df2692</guid>
-      <category>商业与金融</category>
-      <description>火车是如何落地近代中国的？（上）</description>
-      <pubDate>Wed, 30 Dec 2026 23:54:47 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 01:42:44 +0000</pubDate>
     </item>
     <item>
       <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
@@ -69,6 +37,14 @@
       <category>人工智能</category>
       <description>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</description>
       <pubDate>Wed, 30 Dec 2026 06:13:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>英格兰沿海步道因海水侵蚀面临改线</title>
+      <link>https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-ebf12dab47a2</guid>
+      <category>科学</category>
+      <description>England's record-breaking coastal path facing rerouting in battle with sea</description>
+      <pubDate>Thu, 31 Dec 2026 00:10:50 +0000</pubDate>
     </item>
     <item>
       <title>尼克·帕克等领衔英国新年授勋名单</title>
