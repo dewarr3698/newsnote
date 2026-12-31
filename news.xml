@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:15:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:14:57 +0000</lastBuildDate>
     <item>
       <title>海外观察：科考船舵轴渗出黑黏液，竟藏未知微生物</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-31.md</link>
@@ -15,28 +15,20 @@
       <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>苏珊·博伊尔称想演唱詹姆斯·邦德主题曲</title>
+      <link>https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-1454993a5e4a</guid>
+      <category>新闻</category>
+      <description>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</description>
+      <pubDate>Thu, 31 Dec 2026 06:03:37 +0000</pubDate>
+    </item>
+    <item>
       <title>现代起亚因发动机易起火付8000万美元和解金</title>
       <link>https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html</link>
       <guid isPermaLink="false">bn-3c9d7fa685d5</guid>
       <category>股票与经济</category>
       <description>Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines</description>
       <pubDate>Thu, 31 Dec 2026 01:42:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
-      <link>https://www.qbitai.com/2026/12/520099.html</link>
-      <guid isPermaLink="false">bn-d0ce51669ea6</guid>
-      <category>人工智能</category>
-      <description>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</description>
-      <pubDate>Wed, 30 Dec 2026 07:52:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</title>
-      <link>https://www.qbitai.com/2026/12/520088.html</link>
-      <guid isPermaLink="false">bn-914088e2db73</guid>
-      <category>人工智能</category>
-      <description>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</description>
-      <pubDate>Wed, 30 Dec 2026 06:13:28 +0000</pubDate>
     </item>
     <item>
       <title>英格兰沿海步道因海水侵蚀面临改线</title>
@@ -53,14 +45,6 @@
       <category>艺术</category>
       <description>Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list</description>
       <pubDate>Wed, 30 Dec 2026 23:56:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>苏珊·博伊尔称想演唱詹姆斯·邦德主题曲</title>
-      <link>https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-1454993a5e4a</guid>
-      <category>艺术</category>
-      <description>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</description>
-      <pubDate>Wed, 30 Dec 2026 23:00:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
