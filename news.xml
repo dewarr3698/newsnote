@@ -5,7 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:15:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:16:08 +0000</lastBuildDate>
     <item>
       <title>海外观察：年轻人真不会用电脑文件，还是大人多虑了？</title>
       <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2027-01-01.md</link>
@@ -20,7 +20,7 @@
       <guid isPermaLink="false">bn-40cb711c383c</guid>
       <category>新闻</category>
       <description>New Year’s 2027: Celebrations Around the World</description>
-      <pubDate>Fri, 01 Jan 2027 05:22:07 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 07:28:07 +0000</pubDate>
     </item>
     <item>
       <title>股票投资者熬过2026年，年初预判多落空</title>
@@ -39,20 +39,20 @@
       <pubDate>Thu, 31 Dec 2026 23:08:29 +0000</pubDate>
     </item>
     <item>
-      <title>玫瑰花车游行志愿者谈历史性天气延期</title>
-      <link>https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-ce5153139e69</guid>
-      <category>科学</category>
-      <description>Watch: Rose Parade volunteers react to historic postponement due to weather</description>
-      <pubDate>Thu, 31 Dec 2026 19:11:20 +0000</pubDate>
-    </item>
-    <item>
       <title>演员起诉称《GTA6》角色与自己相像</title>
       <link>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-917879f5e614</guid>
       <category>艺术</category>
       <description>Actor sues over Grand Theft Auto 6 character's resemblance to him</description>
       <pubDate>Thu, 31 Dec 2026 17:09:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>玫瑰花车游行志愿者谈历史性天气延期</title>
+      <link>https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-ce5153139e69</guid>
+      <category>科学</category>
+      <description>Watch: Rose Parade volunteers react to historic postponement due to weather</description>
+      <pubDate>Thu, 31 Dec 2026 19:11:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
