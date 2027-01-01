@@ -5,46 +5,86 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:14:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:15:18 +0000</lastBuildDate>
     <item>
-      <title>A股收评：超4700只个股飘红，三大指数集体收涨</title>
-      <link>https://quote.eastmoney.com/</link>
-      <guid isPermaLink="false">bn-d5b4d1509981</guid>
-      <category>股票与经济</category>
-      <description>上证指数3610.97点（+0.76%）；深证成指10497.77点（+1.68%）；创业板指2227.20点（+1.45%）；全市场4758只上涨、711只下跌、117只平盘；沪深两市成交1.31万亿元。</description>
-      <pubDate>Thu, 31 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>海外观察：科考船舵轴渗出黑黏液，竟藏未知微生物</title>
-      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2026-12-31.md</link>
-      <guid isPermaLink="false">bn-5ccadf0d6fdc</guid>
+      <title>2027年新年：世界各地的庆祝活动</title>
+      <link>https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</link>
+      <guid isPermaLink="false">bn-40cb711c383c</guid>
       <category>新闻</category>
-      <description>科考船舵轴渗出黑黏液，竟藏未知微生物</description>
-      <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
+      <description>New Year’s 2027: Celebrations Around the World</description>
+      <pubDate>Thu, 31 Dec 2026 23:10:45 +0000</pubDate>
     </item>
     <item>
-      <title>苏珊·博伊尔称想演唱詹姆斯·邦德主题曲</title>
-      <link>https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-1454993a5e4a</guid>
+      <title>各地新年庆祝：烟花、无人机与钟声</title>
+      <link>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-3a5b7fcc3677</guid>
+      <category>新闻</category>
+      <description>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</description>
+      <pubDate>Thu, 31 Dec 2026 22:01:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>股票投资者熬过2026年，年初预判多落空</title>
+      <link>https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html</link>
+      <guid isPermaLink="false">bn-0a4be85b8448</guid>
+      <category>股票与经济</category>
+      <description>Stock Investors Survived 2026, but Few of Their Early Assumptions Did</description>
+      <pubDate>Thu, 31 Dec 2026 21:08:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>美国制药回流，GLP-1药物功不可没</title>
+      <link>https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html</link>
+      <guid isPermaLink="false">bn-e24a821e446a</guid>
+      <category>股票与经济</category>
+      <description>A Boom in Weight Loss Drugs Has U.S. Factories Humming</description>
+      <pubDate>Thu, 31 Dec 2026 16:06:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>《汽车商业评论》2027年新年献词</title>
+      <link>https://www.huxiu.com/article/4919003.html?f=rss</link>
+      <guid isPermaLink="false">bn-b25379bd9bb6</guid>
+      <category>商业与金融</category>
+      <description>《汽车商业评论》2027年新年献词</description>
+      <pubDate>Thu, 31 Dec 2026 23:10:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>祝愿腾讯，在2027年找到大航海时代的答案</title>
+      <link>https://www.huxiu.com/article/4918993.html?f=rss</link>
+      <guid isPermaLink="false">bn-de2ae70b7084</guid>
+      <category>商业与金融</category>
+      <description>祝愿腾讯，在2027年找到大航海时代的答案</description>
+      <pubDate>Thu, 31 Dec 2026 16:12:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>真人版《城市猎人2》4月10日上线Netflix</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365</link>
+      <guid isPermaLink="false">bn-19da335c7739</guid>
+      <category>动漫</category>
+      <description>Live-Action City Hunter 2 Film to Stream on Netflix on April 10</description>
+      <pubDate>Thu, 31 Dec 2026 23:08:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>演员起诉称《GTA6》角色与自己相像</title>
+      <link>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-917879f5e614</guid>
       <category>艺术</category>
-      <description>Susan Boyle: 'There's more to come - I want to sing the James Bond theme'</description>
-      <pubDate>Thu, 31 Dec 2026 06:03:37 +0000</pubDate>
+      <description>Actor sues over Grand Theft Auto 6 character's resemblance to him</description>
+      <pubDate>Thu, 31 Dec 2026 17:09:13 +0000</pubDate>
     </item>
     <item>
-      <title>英格兰沿海步道因海水侵蚀面临改线</title>
-      <link>https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-ebf12dab47a2</guid>
+      <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
+      <link>https://www.qbitai.com/2026/12/520277.html</link>
+      <guid isPermaLink="false">bn-e065e7e5da11</guid>
+      <category>人工智能</category>
+      <description>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</description>
+      <pubDate>Thu, 31 Dec 2026 03:41:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>玫瑰花车游行志愿者谈历史性天气延期</title>
+      <link>https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-ce5153139e69</guid>
       <category>科学</category>
-      <description>England's record-breaking coastal path facing rerouting in battle with sea</description>
-      <pubDate>Thu, 31 Dec 2026 00:10:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>尼克·帕克等领衔英国新年授勋名单</title>
-      <link>https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-8d19a4878fe3</guid>
-      <category>艺术</category>
-      <description>Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list</description>
-      <pubDate>Wed, 30 Dec 2026 23:56:58 +0000</pubDate>
+      <description>Watch: Rose Parade volunteers react to historic postponement due to weather</description>
+      <pubDate>Thu, 31 Dec 2026 19:11:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
