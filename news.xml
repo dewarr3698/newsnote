@@ -5,22 +5,22 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:15:15 +0000</lastBuildDate>
+    <item>
+      <title>海外观察：年轻人真不会用电脑文件，还是大人多虑了？</title>
+      <link>https://github.com/dewarr3698/newsnote/blob/main/summaries/2027-01-01.md</link>
+      <guid isPermaLink="false">bn-8b42b42d193d</guid>
+      <category>新闻</category>
+      <description>年轻人真不会用电脑文件，还是大人多虑了？</description>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>2027年新年：世界各地的庆祝活动</title>
       <link>https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</link>
       <guid isPermaLink="false">bn-40cb711c383c</guid>
       <category>新闻</category>
       <description>New Year’s 2027: Celebrations Around the World</description>
-      <pubDate>Thu, 31 Dec 2026 23:10:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>各地新年庆祝：烟花、无人机与钟声</title>
-      <link>https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-3a5b7fcc3677</guid>
-      <category>新闻</category>
-      <description>Watch: Fireworks, drones and bell tolling at new year celebrations across the world</description>
-      <pubDate>Thu, 31 Dec 2026 22:01:34 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 00:56:34 +0000</pubDate>
     </item>
     <item>
       <title>股票投资者熬过2026年，年初预判多落空</title>
@@ -39,30 +39,6 @@
       <pubDate>Thu, 31 Dec 2026 16:06:22 +0000</pubDate>
     </item>
     <item>
-      <title>《汽车商业评论》2027年新年献词</title>
-      <link>https://www.huxiu.com/article/4919003.html?f=rss</link>
-      <guid isPermaLink="false">bn-b25379bd9bb6</guid>
-      <category>商业与金融</category>
-      <description>《汽车商业评论》2027年新年献词</description>
-      <pubDate>Thu, 31 Dec 2026 23:10:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>祝愿腾讯，在2027年找到大航海时代的答案</title>
-      <link>https://www.huxiu.com/article/4918993.html?f=rss</link>
-      <guid isPermaLink="false">bn-de2ae70b7084</guid>
-      <category>商业与金融</category>
-      <description>祝愿腾讯，在2027年找到大航海时代的答案</description>
-      <pubDate>Thu, 31 Dec 2026 16:12:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>真人版《城市猎人2》4月10日上线Netflix</title>
-      <link>https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365</link>
-      <guid isPermaLink="false">bn-19da335c7739</guid>
-      <category>动漫</category>
-      <description>Live-Action City Hunter 2 Film to Stream on Netflix on April 10</description>
-      <pubDate>Thu, 31 Dec 2026 23:08:29 +0000</pubDate>
-    </item>
-    <item>
       <title>演员起诉称《GTA6》角色与自己相像</title>
       <link>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-917879f5e614</guid>
@@ -77,6 +53,14 @@
       <category>人工智能</category>
       <description>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</description>
       <pubDate>Thu, 31 Dec 2026 03:41:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>真人版《城市猎人2》4月10日上线Netflix</title>
+      <link>https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365</link>
+      <guid isPermaLink="false">bn-19da335c7739</guid>
+      <category>动漫</category>
+      <description>Live-Action City Hunter 2 Film to Stream on Netflix on April 10</description>
+      <pubDate>Thu, 31 Dec 2026 23:08:29 +0000</pubDate>
     </item>
     <item>
       <title>玫瑰花车游行志愿者谈历史性天气延期</title>
