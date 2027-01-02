@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Fri, 01 Jan 2027 06:16:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:17:43 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1436,6 +1436,14 @@
       <category>新闻</category>
       <guid>feed:c566487f-352d-4fea-8950-7bc874c8b6d3</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>花知晓「猫咪茶会」香水是心形猫盖瓶</title>
+      <link>https://www.threads.com/@xiao__xi_._/post/Dho6AAtGMeN</link>
+      <description>花知晓「猫咪茶会」香水是心形猫盖瓶</description>
+      <category>新闻</category>
+      <guid>feed:b08b8e37-f4f0-4896-9789-8ad28605fd5a</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
