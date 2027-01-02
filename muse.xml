@@ -4,7 +4,7 @@
     <title>新闻播报</title>
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/muse.xml</link>
     <description>新闻短句</description>
-    <lastBuildDate>Sat, 02 Jan 2027 04:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:15:45 +0000</lastBuildDate>
     <item>
       <title>美联储12月8日至9日料加息25个基点</title>
       <link>https://www.ajupress.com/view/20261207084070315</link>
@@ -1443,6 +1443,14 @@
       <description>花知晓「猫咪茶会」香水是心形猫盖瓶</description>
       <category>新闻</category>
       <guid>feed:b08b8e37-f4f0-4896-9789-8ad28605fd5a</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>GitHub 急修可危及 Actions 工作流的漏洞，服务一度受扰</title>
+      <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
+      <description>GitHub 急修可危及 Actions 工作流的漏洞，服务一度受扰</description>
+      <category>新闻</category>
+      <guid>feed:00c46537-51f2-42cc-b2e8-356fce654738</guid>
       <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
     </item>
   </channel>
