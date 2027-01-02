@@ -5,15 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:15:24 +0000</lastBuildDate>
-    <item>
-      <title>电影票房创七年新高，但热度或难持续</title>
-      <link>https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html</link>
-      <guid isPermaLink="false">bn-0b2626ee2b5e</guid>
-      <category>股票与经济</category>
-      <description>Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.</description>
-      <pubDate>Fri, 01 Jan 2027 21:45:26 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 10:15:09 +0000</lastBuildDate>
     <item>
       <title>D.E. Shaw多策略对冲基金2026年涨幅最高35.5%</title>
       <link>https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026</link>
@@ -31,20 +23,20 @@
       <pubDate>Fri, 01 Jan 2027 22:23:24 +0000</pubDate>
     </item>
     <item>
-      <title>龙卷风袭击洛杉矶，强风暴搅乱加州新年庆祝</title>
-      <link>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bn-f33bc3025718</guid>
-      <category>科学</category>
-      <description>Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles</description>
-      <pubDate>Fri, 01 Jan 2027 21:48:47 +0000</pubDate>
-    </item>
-    <item>
       <title>Los Lobos联合创始人Louie Pérez去世，享年73岁</title>
       <link>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-3b5642899ed2</guid>
       <category>艺术</category>
       <description>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</description>
       <pubDate>Fri, 01 Jan 2027 13:48:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>龙卷风袭击洛杉矶，强风暴搅乱加州新年庆祝</title>
+      <link>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bn-f33bc3025718</guid>
+      <category>科学</category>
+      <description>Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles</description>
+      <pubDate>Fri, 01 Jan 2027 21:48:47 +0000</pubDate>
     </item>
     <item>
       <title>Disney+ 2027韩国片单含三部网漫真人剧</title>
