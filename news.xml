@@ -5,15 +5,7 @@
     <link>https://cdn.jsdelivr.net/gh/dewarr3698/newsnote@main/news.xml</link>
     <description>新闻短句</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:15:48 +0000</lastBuildDate>
-    <item>
-      <title>D.E. Shaw多策略对冲基金2026年涨幅最高35.5%</title>
-      <link>https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026</link>
-      <guid isPermaLink="false">bn-18bd54b6272a</guid>
-      <category>股票与经济</category>
-      <description>D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026</description>
-      <pubDate>Fri, 01 Jan 2027 15:16:47 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 04:15:18 +0000</lastBuildDate>
     <item>
       <title>电影票房创七年新高，但热度或难持续</title>
       <link>https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html</link>
@@ -21,6 +13,14 @@
       <category>股票与经济</category>
       <description>Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.</description>
       <pubDate>Fri, 01 Jan 2027 21:45:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>D.E. Shaw多策略对冲基金2026年涨幅最高35.5%</title>
+      <link>https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026</link>
+      <guid isPermaLink="false">bn-18bd54b6272a</guid>
+      <category>股票与经济</category>
+      <description>D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026</description>
+      <pubDate>Fri, 01 Jan 2027 15:16:47 +0000</pubDate>
     </item>
     <item>
       <title>克什米尔当地人救助被大雪困住的游客</title>
@@ -39,20 +39,20 @@
       <pubDate>Fri, 01 Jan 2027 21:48:47 +0000</pubDate>
     </item>
     <item>
-      <title>Disney+ 2027韩国片单含三部网漫真人剧</title>
-      <link>https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356</link>
-      <guid isPermaLink="false">bn-a6877fdae0ac</guid>
-      <category>动漫</category>
-      <description>Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons</description>
-      <pubDate>Fri, 01 Jan 2027 15:15:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Los Lobos联合创始人Louie Pérez去世，享年73岁</title>
       <link>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">bn-3b5642899ed2</guid>
       <category>艺术</category>
       <description>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</description>
       <pubDate>Fri, 01 Jan 2027 13:48:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disney+ 2027韩国片单含三部网漫真人剧</title>
+      <link>https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356</link>
+      <guid isPermaLink="false">bn-a6877fdae0ac</guid>
+      <category>动漫</category>
+      <description>Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons</description>
+      <pubDate>Fri, 01 Jan 2027 15:15:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
